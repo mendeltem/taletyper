@@ -378,6 +378,36 @@ body.help-aus .kb { opacity: .28; }
 .szene { position: fixed; inset: 0; z-index: -1; background: center / cover no-repeat; opacity: 0; transition: opacity .9s ease; pointer-events: none;
   filter: sepia(.35) saturate(.8); }
 .szene.an { opacity: .22; }
+
+/* ---------- Statistik (Nutzer 08.12.): Tempo und Fehler über die Zeit ---------- */
+.stat-ov { position: fixed; inset: 0; z-index: 60; background: rgba(0,0,0,.55); display: grid; place-items: center; padding: 3vh 12px; }
+.stat-ov[hidden] { display: none; }
+.stat-box { --c1: #257de0; --c2: #f47230; --fl: #ffffff; --t1: #191919; --t2: #666666; --gr: #e6e6e6;
+  background: var(--fl); color: var(--t1); width: min(1000px, 100%); max-height: 94vh; overflow: auto; border-radius: 14px; padding: 18px 22px 22px; box-shadow: 0 20px 60px rgba(0,0,0,.45); font-family: system-ui, sans-serif; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .stat-box { --gut: #3ccf55; --schlecht: #eb6263; --c1: #338ced; --c2: #e76624; --fl: #191919; --t1: #efefef; --t2: #9c9c9c; --gr: #333; } }
+:root[data-theme="dark"] .stat-box { --gut: #3ccf55; --schlecht: #eb6263; --c1: #338ced; --c2: #e76624; --fl: #191919; --t1: #efefef; --t2: #9c9c9c; --gr: #333; }
+.stat-kopf { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.stat-kopf h2 { margin: 0; font-size: 22px; flex: 1; }
+.stat-kopf button, .stat-wahl button { font: inherit; font-size: 13px; padding: 4px 12px; border: 1px solid var(--t2); border-radius: 99px; background: none; color: var(--t1); cursor: pointer; }
+.stat-wahl { display: flex; gap: 6px; align-items: center; margin: 14px 0 4px; font-size: 13px; color: var(--t2); }
+.stat-wahl button[aria-pressed="true"] { background: var(--t1); color: var(--fl); border-color: var(--t1); }
+.stat-kacheln { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; }
+.kachel { border: 1px solid var(--gr); border-radius: 10px; padding: 10px 12px; }
+.kachel small { display: block; color: var(--t2); font-size: 12px; }
+.kachel b { display: block; font-size: 26px; font-variant-numeric: tabular-nums; margin: 2px 0; }
+.kachel span { font-size: 12px; color: var(--t2); }
+.kachel .besser { color: var(--gut, #0a8a23); } .kachel .schlechter { color: var(--schlecht, #c43a3b); }
+.stat-grafik { position: relative; margin-top: 16px; }
+.stat-grafik h3 { margin: 0 0 2px; font-size: 15px; } .stat-grafik p { margin: 0 0 4px; font-size: 12px; color: var(--t2); }
+.stat-grafik svg { width: 100%; height: auto; display: block; overflow: visible; }
+.stat-grafik svg text { fill: var(--t2); font-size: 11px; font-family: system-ui, sans-serif; }
+.stat-grafik .gitter { stroke: var(--gr); stroke-width: 1; }
+.stat-tip { position: absolute; pointer-events: none; background: var(--t1); color: var(--fl); font-size: 12px; line-height: 1.45; padding: 6px 9px; border-radius: 6px; white-space: nowrap; transform: translate(-50%, -100%); }
+.stat-tip[hidden] { display: none; }
+.stat-leer { color: var(--t2); padding: 30px 0; text-align: center; }
+.stat-box details { margin-top: 16px; font-size: 13px; } .stat-box summary { cursor: pointer; color: var(--t2); }
+.stat-box table { border-collapse: collapse; width: 100%; margin-top: 6px; font-variant-numeric: tabular-nums; }
+.stat-box th, .stat-box td { text-align: right; padding: 3px 8px; border-bottom: 1px solid var(--gr); } .stat-box th:first-child, .stat-box td:first-child, .stat-box td:nth-child(2) { text-align: left; }
 /* Strafrunde „Grube“ (Nutzer 08.12.): man fällt in ein Loch, oben das Licht */
 .grube-bild { position: fixed; inset: 0; z-index: -1; background: #05080a url("buecher/bilder/grube.jpg") center / cover no-repeat; opacity: 0; pointer-events: none;
   transform: translateY(-35%) scale(1.6); transition: opacity .5s ease, transform 1.3s cubic-bezier(.5,0,.9,.6); }
@@ -427,7 +457,7 @@ body.raus .grube-bild { opacity: 0; transform: translateY(40%) scale(.7); transi
 .text .c.reading { background: rgba(201, 162, 39, .18); }
 .vrow { display: grid; grid-template-columns: 64px 1fr; gap: 8px; align-items: center; margin-top: 10px; font-size: 13px; color: var(--muted); }
 /* Fehler statt Tempo: im Buch zählt, wie sauber getippt wird */
-body.in-book .live .speed { display: none; }
+body.in-book .live .speed.apm { display: none; }   /* im Buch: WPM und Anschläge pro Sekunde (Nutzer 08.12.) */
 body:not(.in-book) .live .book-only { display: none; }
 .nochmal-row { margin: 6px 0 2px; }
 body:not(.in-book) .nochmal-row { display: none; }
@@ -513,6 +543,10 @@ body:not(.in-book) .nochmal-row { display: none; }
 <body>
 
 
+<div class="stat-ov" id="statOv" hidden><div class="stat-box" role="dialog" aria-modal="true" aria-labelledby="statTitel">
+  <div class="stat-kopf"><h2 id="statTitel"></h2><button type="button" id="statZu"></button></div>
+  <div id="statInhalt"></div>
+</div></div>
 <div class="szene" id="szene" aria-hidden="true"></div><div class="grube-bild" id="grubeBild" aria-hidden="true"></div>
 <div class="dinge" id="dinge" aria-hidden="true"><img class="ding links" alt=""><img class="ding rechts" alt=""></div>
 <div class="app">
@@ -523,6 +557,7 @@ body:not(.in-book) .nochmal-row { display: none; }
       <span class="sub">Zehn-Finger-Hörspiel · QWERTZ</span>
       <a class="switch" href="https://mendeltem.github.io/defy-tipptrainer/klassisch/" title="Für Anfänger: erst lernen, wo die Buchstaben liegen">⌨ Tasten lernen</a>
       <a class="switch" id="btnBooksTop" href="#" data-buch>Hauptmenü</a>
+      <button type="button" class="settings-btn" id="btnStatistik" aria-haspopup="dialog">📈 Statistik</button>
       <button type="button" class="settings-btn" id="btnSettings" aria-expanded="false" aria-controls="sidePanels">Einstellungen</button>
     </div>
     <div class="today">
@@ -549,8 +584,9 @@ body:not(.in-book) .nochmal-row { display: none; }
         <span class="err-first">Fehler <b id="liveErr">0</b></span>
         <span>Genauigkeit <b id="liveAcc">100 %</b></span>
         <span class="book-only">Fehlerfreie Sätze <b id="livePerfect">0 von 0</b></span>
-        <span class="speed">Anschläge pro Minute <b id="liveApm">0</b></span>
+        <span class="speed apm">Anschläge pro Minute <b id="liveApm">0</b></span>
         <span class="speed">WPM <b id="liveWpm">0</b></span>
+        <span class="speed">Anschläge pro Sekunde <b id="liveAps">0</b></span>
         <span>Fortschritt <b id="liveProg">0 %</b></span>
         <span class="book-only">Enter: Abschnitt neu</span>
         <span>Esc: Menü und Pause</span>
@@ -820,7 +856,7 @@ function setUi(l) { if (l === UI) return; try { localStorage.setItem(UI_KEY, l);
 // Feste Texte der Seite (HTML oben) auf Englisch: Textknoten und Beschriftungen werden beim Start einmal ersetzt.
 const STATIC_EN = {
   "Zehn-Finger-Hörspiel · QWERTZ": "Touch typing with audio drama", "Bücher wählen (Esc, dann U)": "Choose a book (Esc, then U)", "Hauptmenü": "Main menu", "Zurück ins Buch": "Back to the book",
-  "Sprache der Seite": "Page language", "Einstellungen": "Settings", "Fortschritt sichern": "Save progress", "Eigener Text": "Your own text", "Leiser Ton bei Fehlern und beim Neustart": "Soft sound on errors and on restart", "Gegenstände der Zeit am Rand zeigen": "Show period objects at the edges", "Holzrahmen und Vertäfelung": "Wooden frames and panelling", "⌨ Tasten lernen": "⌨ Learn the keys", "🎯 Fehler üben": "🎯 Practise mistakes", "Für Anfänger: erst lernen, wo die Buchstaben liegen": "For beginners: first learn where the letters are", "Neu beim Zehn-Finger-Schreiben? Lerne im Tastatur-Trainer erst, wo die Buchstaben liegen, dann geht es hier mit den Geschichten weiter.": "New to touch typing? First learn where the letters are in the keyboard trainer, then come back for the stories.", "Auf Deutsch (↓)": "In German (↓)", "Bei zu vielen Fehlern sofort von vorn": "Start over at once after too many errors", "Fortschritt laden": "Load progress",
+  "Sprache der Seite": "Page language", "Einstellungen": "Settings", "Fortschritt sichern": "Save progress", "Eigener Text": "Your own text", "Leiser Ton bei Fehlern und beim Neustart": "Soft sound on errors and on restart", "Gegenstände der Zeit am Rand zeigen": "Show period objects at the edges", "Holzrahmen und Vertäfelung": "Wooden frames and panelling", "⌨ Tasten lernen": "⌨ Learn the keys", "📈 Statistik": "📈 Statistics", "Anschläge pro Sekunde": "Keystrokes per second", "🎯 Fehler üben": "🎯 Practise mistakes", "Für Anfänger: erst lernen, wo die Buchstaben liegen": "For beginners: first learn where the letters are", "Neu beim Zehn-Finger-Schreiben? Lerne im Tastatur-Trainer erst, wo die Buchstaben liegen, dann geht es hier mit den Geschichten weiter.": "New to touch typing? First learn where the letters are in the keyboard trainer, then come back for the stories.", "Auf Deutsch (↓)": "In German (↓)", "Bei zu vielen Fehlern sofort von vorn": "Start over at once after too many errors", "Fortschritt laden": "Load progress",
   "Lädt eine kleine Datei mit deinem Lesestand herunter. Wird der Browser gelöscht, spielst du sie hier wieder ein.": "Downloads a small file with your reading position. If the browser data gets deleted, load it here again.", "Heute geübt:": "Practised today:", "von 15 Minuten": "of 15 minutes", "Stufen": "Levels",
   "Übung": "Exercise", "Übungstext": "Exercise text", "Fehler": "Errors", "Genauigkeit": "Accuracy", "Fehlerfreie Sätze": "Error-free sentences",
   "Anschläge pro Minute": "Keystrokes per minute", "Fortschritt": "Progress", "Esc: Menü und Pause": "Esc: menu and pause", "Enter: Abschnitt neu": "Enter: restart passage", "▶ Abschnitt noch einmal anhören": "▶ Listen to the passage again",
@@ -1742,6 +1778,8 @@ function mergeStore(mine, other) {
   for (const [c, st] of Object.entries(other.keys || {})) if (!mine.keys[c] || (st.n || 0) > (mine.keys[c].n || 0)) mine.keys[c] = st;
   for (const [c, n] of Object.entries(other.errCats || {})) mine.errCats[c] = Math.max(mine.errCats[c] || 0, n);
   mine.geschafft = Math.max(mine.geschafft || 0, other.geschafft || 0);
+  if (other.verlauf) { const v = new Set((mine.verlauf || []).map((x) => x.t)); mine.verlauf = (mine.verlauf || []).concat(other.verlauf.filter((x) => !v.has(x.t))).sort((a, b) => a.t - b.t).slice(-3000); }
+  for (const [c, n] of Object.entries(other.fehlerZahl || {})) (mine.fehlerZahl || (mine.fehlerZahl = {}))[c] = Math.max(mine.fehlerZahl[c] || 0, n);
   for (const [id, st] of Object.entries(other.books || {})) if (!mine.books[id] || (st.t || 0) > (mine.books[id].t || 0)) mine.books[id] = st;   // Buchstand: der jüngere gilt
   return mine;
 }
@@ -2106,7 +2144,8 @@ function markCurrent() {
 }
 function updateLive(now) {
   const typed = R.pos;
-  const mins = R.start ? Math.max((now - R.start) / 60000, 1 / 600) : 0;
+  const mins = R.start ? Math.max((R.aktiv || now - R.start) / 60000, 1 / 600) : 0;   // aktive Tippzeit: Pausen über 3 s zählen nicht
+  $("#liveAps").textContent = R.start ? (typed / mins / 60).toLocaleString(LOC, { maximumFractionDigits: 1, minimumFractionDigits: 1 }) : "0";
   $("#liveApm").textContent = R.start ? Math.round(typed / mins) : 0;
   $("#liveWpm").textContent = R.start ? Math.round(typed / mins / 5) : 0;
   const acc = typed + R.wrong ? (typed / (typed + R.wrong)) * 100 : 100;
@@ -2170,6 +2209,7 @@ function handleChar(ch) {
   const now = performance.now();
   if (!R.start) { R.start = now; R.last = now; R.lastAny = now; }
   addPracticeTime(Math.min(now - R.lastAny, 3000));
+  R.aktiv = (R.aktiv || 0) + Math.min(now - R.lastAny, 3000);
   R.lastAny = now;
   const target = R.text[R.pos];
   // Nach einem Neustart zählen Fehler erst wieder ab dem ersten richtigen Zeichen (Schwung-Tasten werden ignoriert)
@@ -2196,12 +2236,21 @@ function handleChar(ch) {
     S.errCats[cat] = (S.errCats[cat] || 0) + 1;
     if (!R.err.has(R.pos)) { R.err.add(R.pos); recordResult(target, true); }
     if (inBook() && !R.uebung) wortFehler(R.pos);
+    if (inBook() && !R.uebung && target !== " ") { const fz = S.fehlerZahl || (S.fehlerZahl = {}), c = target.toLowerCase(); fz[c] = (fz[c] || 0) + 1; }
     if (inBook() && /\p{L}/u.test(target)) { S.letzte = (S.letzte || []).concat(target.toLowerCase()).slice(-80); uebenKnopf(); }   // die letzten 80 Fehltasten, für „Fehler üben“
     R.spans[R.pos].classList.add("err");
     textBox.classList.remove("shake"); void textBox.offsetWidth; textBox.classList.add("shake");
+    if (R.uebung && R.uebung.grube) {           // Grube: jeder Fehler – abgerutscht, wieder von unten (Nutzer 08.12.)
+      const u = R.uebung, weit = Math.min(10, R.text.slice(0, R.pos).split(" ").length - 1);
+      BK.uebung = u; newRound(); BK.uebung = null; R.wartet = true;
+      grubeRutsch();
+      $("#satzInfo").innerHTML = tr(`<b class="retry">Abgerutscht${weit ? ` nach ${weit} von 10` : ""}!</b> Wieder ganz unten, noch einmal von vorn.`, `<b class="retry">You slipped${weit ? ` after ${weit} of 10` : ""}!</b> Back at the bottom, start again.`);
+      return;
+    }
     // Zu viele Fehler: Standard ist sofort von vorn (abschaltbar in den Einstellungen)
     if (inBook() && !R.uebung && S.autoNeu !== false && R.wrong > erlaubtFuer(R.text.length)) {
       const w = R.wrong, e = erlaubtFuer(R.text.length);
+      verlaufMerken(1);
       neustartAbschnitt(true); const drei = gescheitert();
       if (drei) return;
       $("#satzInfo").innerHTML = STORY ? tr(`<b class="retry">Alle Herzen verloren.</b> Der Abschnitt beginnt von vorn.`, `<b class="retry">All hearts lost.</b> The passage starts over.`)
@@ -2976,6 +3025,14 @@ function grubeFall() {                           // Sturz: sausender Wind nach u
   pl.type = "lowpass"; pl.frequency.value = 900; pg.gain.setValueAtTime(0.0001, tA); pg.gain.exponentialRampToValueAtTime(0.35, tA + 0.01); pg.gain.exponentialRampToValueAtTime(0.0001, tA + 0.35);
   p.connect(pl).connect(pg); pg.connect(c.destination); pg.connect(GRUBE.hall); p.start(tA);
 }
+function grubeRutsch() {                         // Abrutschen: kurzes Schaben nach unten
+  if (S.fxTon === false) return;
+  const c = grubeKlang(); if (!c) return;
+  const t0 = c.currentTime, s = rauschen(c, 0.6), bp = c.createBiquadFilter(), g = c.createGain();
+  bp.type = "bandpass"; bp.Q.value = 4; bp.frequency.setValueAtTime(900, t0); bp.frequency.exponentialRampToValueAtTime(250, t0 + 0.5);
+  g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.35, t0 + 0.05); g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.55);
+  s.connect(bp).connect(g); g.connect(c.destination); g.connect(GRUBE.hall); s.start(t0);
+}
 function grubeRaus() {                           // Herausklettern: das Grubenbild fällt nach unten weg, aufsteigender Klang
   document.body.classList.add("raus"); setTimeout(() => document.body.classList.remove("raus"), 1500);
   if (S.fxTon === false) return;
@@ -2984,6 +3041,97 @@ function grubeRaus() {                           // Herausklettern: das Grubenbi
   [523, 659, 784, 1047].forEach((f, i) => { const o = c.createOscillator(), g = c.createGain(), t = t0 + i * 0.12;
     o.type = "triangle"; o.frequency.value = f; g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.18, t + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.4);
     o.connect(g).connect(c.destination); o.start(t); o.stop(t + 0.45); });
+}
+// ---------- Statistik: jeder Abschnitt wird gemerkt (Tempo, Anschläge, Fehler), die Ansicht zeigt den Verlauf ----------
+function verlaufMerken(e) {                      // e: 0 geschafft, 1 alle Herzen weg / zu viele Fehler, 2 Grube, 3 Fehler-Übung
+  if (!R || !R.start || R.pos < 5 || !inBook()) return;
+  const ms = Math.round(R.aktiv || performance.now() - R.start); if (ms < 500) return;
+  (S.verlauf || (S.verlauf = [])).push({ t: Date.now(), b: BK.cur.id, z: R.pos, f: R.wrong, ms, s: stufeNr(), e });
+  if (S.verlauf.length > 3000) S.verlauf.splice(0, S.verlauf.length - 3000);
+  saveStore();
+}
+const STAT = { x: "abschnitt" };
+const wpmVon = (z, ms) => (z / 5) / (ms / 60000), apsVon = (z, ms) => z / (ms / 1000), quoteVon = (z, f) => (z + f ? (f / (z + f)) * 100 : 0);
+const zahl = (x, n = 0) => x.toLocaleString(LOC, { maximumFractionDigits: n, minimumFractionDigits: n });
+function statOeffnen() { STAT.zuvor = document.activeElement; $("#statOv").hidden = false; statZeichnen(); $("#statZu").focus(); }
+function statSchliessen() { $("#statOv").hidden = true; if (STAT.zuvor && STAT.zuvor.focus) STAT.zuvor.focus(); }
+function statPunkte() {
+  const v = (S.verlauf || []).filter((x) => x.e <= 1);
+  if (STAT.x === "abschnitt") return v.map((x, i) => ({ i, lbl: tr(`Abschnitt ${i + 1}`, `Passage ${i + 1}`), dat: new Date(x.t), z: x.z, f: x.f, ms: x.ms, e: x.e, b: x.b, n: 1 }));
+  const tage = new Map();
+  for (const x of v) { const d = new Date(x.t), k = `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`; const g = tage.get(k) || { dat: new Date(d.getFullYear(), d.getMonth(), d.getDate()), z: 0, f: 0, ms: 0, n: 0, tode: 0 }; g.z += x.z; g.f += x.f; g.ms += x.ms; g.n += 1; g.tode += x.e === 1 ? 1 : 0; tage.set(k, g); }
+  return [...tage.values()].map((g, i) => ({ ...g, i, lbl: g.dat.toLocaleDateString(LOC, { weekday: "short", day: "numeric", month: "short" }) }));
+}
+function gleitend(werte, n) { return werte.map((_, i) => { const s = werte.slice(Math.max(0, i - n + 1), i + 1); return s.reduce((a, b) => a + b, 0) / s.length; }); }
+function schoeneAchse(max) { const roh = max / 4, p = Math.pow(10, Math.floor(Math.log10(roh || 1))), s = [1, 2, 5, 10].map((k) => k * p).find((k) => k >= roh) || roh; return { schritt: s, max: Math.max(s, Math.ceil(max / s) * s) }; }
+function linienGrafik(box, P, wert, o) {         // eine Größe je Grafik: Punkte je Abschnitt/Tag, dazu der gleitende Mittelwert
+  const W = 960, H = 230, L = 46, Rr = 70, T = 10, B = 26, w = W - L - Rr, h = H - T - B;
+  const ys = P.map(wert), max = Math.max(...ys, o.minMax || 1), ax = schoeneAchse(max * 1.05);
+  const X = (i) => L + (P.length < 2 ? w / 2 : (i / (P.length - 1)) * w), Y = (v) => T + h - (v / ax.max) * h;
+  const tag = STAT.x === "tag", glatt = tag ? ys : gleitend(ys, Math.min(10, Math.max(2, Math.round(P.length / 8))));
+  let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${escH(o.titel)}">`;
+  for (let v = 0; v <= ax.max + 1e-9; v += ax.schritt) s += `<line class="gitter" x1="${L}" x2="${L + w}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end">${zahl(v, ax.schritt < 1 ? 1 : 0)}</text>`;
+  const xl = [0, Math.floor((P.length - 1) / 2), P.length - 1].filter((v, i, a) => a.indexOf(v) === i);
+  for (const i of xl) s += `<text x="${X(i)}" y="${H - 6}" text-anchor="middle">${escH(tag ? P[i].dat.toLocaleDateString(LOC, { day: "numeric", month: "short" }) : String(i + 1))}</text>`;
+  if (!tag) for (const p of P) s += p.e === 1 ? `<circle cx="${X(p.i)}" cy="${Y(ys[p.i])}" r="3.5" fill="var(--fl)" stroke="${o.farbe}" stroke-width="1.5" opacity=".75"/>` : `<circle cx="${X(p.i)}" cy="${Y(ys[p.i])}" r="3.5" fill="${o.farbe}" opacity=".4"/>`;
+  s += `<path d="${glatt.map((v, i) => (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1)).join(" ")}" fill="none" stroke="${o.farbe}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+  if (tag) for (const p of P) s += `<circle cx="${X(p.i)}" cy="${Y(ys[p.i])}" r="4.5" fill="${o.farbe}" stroke="var(--fl)" stroke-width="2"/>`;
+  const lz = glatt[glatt.length - 1];
+  s += `<text x="${X(P.length - 1) + 8}" y="${Y(lz) + 4}" style="fill:var(--t1);font-weight:600">${escH(o.fmt(lz))}</text>`;
+  s += `<line class="hl" x1="0" x2="0" y1="${T}" y2="${T + h}" stroke="var(--t2)" stroke-dasharray="3 3" visibility="hidden"/><circle class="hp" r="5.5" fill="${o.farbe}" stroke="var(--fl)" stroke-width="2" visibility="hidden"/>`;
+  s += `<rect x="${L - 10}" y="0" width="${w + 20}" height="${H}" fill="transparent"/></svg><div class="stat-tip" hidden></div>`;
+  box.insertAdjacentHTML("beforeend", s);
+  const svg = box.querySelector("svg:last-of-type"), tip = box.querySelector(".stat-tip:last-of-type"), hl = svg.querySelector(".hl"), hp = svg.querySelector(".hp");
+  const zeig = (ev) => {
+    const r = svg.getBoundingClientRect(), mx = ((ev.clientX - r.left) / r.width) * W;
+    const i = Math.max(0, Math.min(P.length - 1, Math.round(((mx - L) / w) * (P.length - 1)))), p = P[i];
+    hl.setAttribute("x1", X(i)); hl.setAttribute("x2", X(i)); hl.setAttribute("visibility", "visible");
+    hp.setAttribute("cx", X(i)); hp.setAttribute("cy", Y(ys[i])); hp.setAttribute("visibility", "visible");
+    tip.hidden = false; tip.style.left = (X(i) / W) * r.width + "px"; const oben = Y(ys[i]) < H * 0.4; tip.style.top = (Y(ys[i]) / H) * r.height + (oben ? 14 : -10) + "px"; tip.style.transform = oben ? "translate(-50%, 0)" : "";
+    tip.innerHTML = statTipp(p);
+  };
+  svg.addEventListener("pointermove", zeig); svg.addEventListener("pointerleave", () => { tip.hidden = true; hl.setAttribute("visibility", "hidden"); hp.setAttribute("visibility", "hidden"); });
+}
+function statTipp(p) {
+  const kopf = STAT.x === "tag" ? `<b>${escH(p.lbl)}</b> · ${p.n} ${tr("Abschnitte", "passages")}${p.tode ? ` · ${p.tode} ${tr("gestorben", "lost")}` : ""}` : `<b>${escH(p.lbl)}</b> · ${escH(p.dat.toLocaleDateString(LOC, { day: "numeric", month: "short" }))} ${escH(p.dat.toLocaleTimeString(LOC, { hour: "2-digit", minute: "2-digit" }))}${p.e === 1 ? tr(" · alle Herzen verloren", " · all hearts lost") : ""}`;
+  return `${kopf}<br>${zahl(wpmVon(p.z, p.ms))} WPM · ${zahl(apsVon(p.z, p.ms), 1)} ${tr("Anschläge/s", "keys/s")}<br>${p.f} ${tr("Fehler", "errors")} · ${zahl(quoteVon(p.z, p.f), 1)} % ${tr("Fehlerrate", "error rate")}`;
+}
+function statZeichnen() {
+  $("#statTitel").textContent = tr("Deine Statistik", "Your statistics");
+  $("#statZu").textContent = tr("Schließen (Esc)", "Close (Esc)");
+  const box = $("#statInhalt"), alle = S.verlauf || [], buch = alle.filter((x) => x.e <= 1);
+  if (buch.length < 2) { box.innerHTML = `<p class="stat-leer">${tr("Noch zu wenig Daten. Nach ein paar Abschnitten siehst du hier, wie dein Tempo steigt und deine Fehler sinken.", "Not enough data yet. After a few passages you will see here how your speed rises and your errors fall.")}</p>`; return; }
+  const summe = (l) => l.reduce((a, x) => ({ z: a.z + x.z, f: a.f + x.f, ms: a.ms + x.ms }), { z: 0, f: 0, ms: 0 });
+  const k = Math.min(10, Math.floor(buch.length / 2)), jetzt = summe(buch.slice(-k)), vorher = summe(buch.slice(-2 * k, -k)), ges = summe(buch);
+  const diff = (a, b, gut, fmt) => { const d = a - b; if (Math.abs(d) < 1e-9) return tr("gleich wie davor", "same as before"); const besser = gut ? d > 0 : d < 0; return `<span class="${besser ? "besser" : "schlechter"}">${besser ? "▲" : "▼"} ${d > 0 ? "+" : "−"}${fmt(Math.abs(d))}</span> ${tr(`gegenüber den ${k} davor`, `vs the ${k} before`)}`; };
+  const minuten = Object.values(S.days || {}).reduce((a, b) => a + b, 0) / 60000;
+  const geschafft = alle.filter((x) => x.e === 0).length, tode = alle.filter((x) => x.e === 1).length, gruben = alle.filter((x) => x.e === 2).length;
+  let h = `<div class="stat-kacheln">
+    <div class="kachel"><small>${tr(`Tempo, letzte ${k} Abschnitte`, `Speed, last ${k} passages`)}</small><b>${zahl(wpmVon(jetzt.z, jetzt.ms))} WPM</b><span>${diff(wpmVon(jetzt.z, jetzt.ms), wpmVon(vorher.z, vorher.ms), true, (x) => zahl(x))}</span></div>
+    <div class="kachel"><small>${tr("Anschläge pro Sekunde", "Keystrokes per second")}</small><b>${zahl(apsVon(jetzt.z, jetzt.ms), 1)}</b><span>${diff(apsVon(jetzt.z, jetzt.ms), apsVon(vorher.z, vorher.ms), true, (x) => zahl(x, 1))}</span></div>
+    <div class="kachel"><small>${tr(`Fehlerrate, letzte ${k} Abschnitte`, `Error rate, last ${k} passages`)}</small><b>${zahl(quoteVon(jetzt.z, jetzt.f), 1)} %</b><span>${diff(quoteVon(jetzt.z, jetzt.f), quoteVon(vorher.z, vorher.f), false, (x) => zahl(x, 1) + tr(" Punkte", " pts"))}</span></div>
+    <div class="kachel"><small>${tr("Insgesamt", "In total")}</small><b>${geschafft} ✓</b><span>${tr(`${tode}× alle Herzen verloren · ${gruben}× in der Grube · ${zahl(minuten)} min geübt · Ø ${zahl(wpmVon(ges.z, ges.ms))} WPM`, `${tode}× all hearts lost · ${gruben}× in the pit · ${zahl(minuten)} min practised · avg ${zahl(wpmVon(ges.z, ges.ms))} WPM`)}</span></div>
+  </div>
+  <div class="stat-wahl">${tr("Verlauf nach", "Progress by")} <button type="button" data-statx="abschnitt" aria-pressed="${STAT.x === "abschnitt"}">${tr("Abschnitten", "passages")}</button><button type="button" data-statx="tag" aria-pressed="${STAT.x === "tag"}">${tr("Tagen", "days")}</button></div>`;
+  box.innerHTML = h;
+  const P = statPunkte(), tag = STAT.x === "tag";
+  const erkl = tag ? tr("Ein Punkt je Tag, alle Abschnitte des Tages zusammen.", "One point per day, all passages of the day together.")
+    : tr("Ein Punkt je Abschnitt (hohl: alle Herzen verloren), die Linie ist der gleitende Mittelwert.", "One dot per passage (hollow: all hearts lost); the line is the moving average.");
+  const g1 = document.createElement("div"); g1.className = "stat-grafik"; g1.innerHTML = `<h3>${tr("Tempo in WPM (Wörter pro Minute)", "Speed in WPM (words per minute)")}</h3><p>${erkl} ${tr("1 WPM = 5 Anschläge pro Minute.", "1 WPM = 5 keystrokes per minute.")}</p>`; box.append(g1);
+  linienGrafik(g1, P, (p) => wpmVon(p.z, p.ms), { farbe: "var(--c1)", titel: "WPM", fmt: (v) => zahl(v) + " WPM", minMax: 10 });
+  const g2 = document.createElement("div"); g2.className = "stat-grafik"; g2.innerHTML = `<h3>${tr("Fehlerrate in %", "Error rate in %")}</h3><p>${tr("Anteil der falschen Anschläge. Weniger ist besser.", "Share of wrong keystrokes. Lower is better.")}</p>`; box.append(g2);
+  linienGrafik(g2, P, (p) => quoteVon(p.z, p.f), { farbe: "var(--c2)", titel: tr("Fehlerrate", "Error rate"), fmt: (v) => zahl(v, 1) + " %", minMax: 2 });
+  const fz = Object.entries(S.fehlerZahl || {}).sort((a, b) => b[1] - a[1]).slice(0, 10);
+  if (fz.length) {
+    const g3 = document.createElement("div"); g3.className = "stat-grafik";
+    const W = 960, zeile = 24, H = fz.length * zeile + 6, L = 40, mx = fz[0][1], w = W - L - 60;
+    g3.innerHTML = `<h3>${tr("Häufigste Fehlertasten", "Most mistyped keys")}</h3><p>${tr("Wie oft du diese Taste insgesamt verfehlt hast.", "How often you missed this key in total.")}</p>
+      <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${tr("Häufigste Fehlertasten", "Most mistyped keys")}">${fz.map(([c, n], i) => { const bw = Math.max(4, (n / mx) * w), y = i * zeile + 3;
+        return `<g><title>${escH(c.toUpperCase())}: ${n}</title><text x="${L - 10}" y="${y + 15}" text-anchor="end" style="fill:var(--t1);font-weight:600;font-size:13px">${escH(c.toUpperCase())}</text><rect x="${L}" y="${y + 2}" width="${bw}" height="${zeile - 8}" rx="4" fill="var(--c2)"/><text x="${L + bw + 6}" y="${y + 15}">${n}</text></g>`; }).join("")}</svg>`;
+    box.append(g3);
+  }
+  const zeilen = buch.slice(-30).reverse().map((x) => `<tr><td>${escH(new Date(x.t).toLocaleString(LOC, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }))}</td><td>${x.e === 1 ? tr("Herzen weg", "hearts lost") : "✓"}</td><td>${zahl(wpmVon(x.z, x.ms))}</td><td>${zahl(apsVon(x.z, x.ms), 1)}</td><td>${x.f}</td><td>${zahl(quoteVon(x.z, x.f), 1)} %</td></tr>`).join("");
+  box.insertAdjacentHTML("beforeend", `<details><summary>${tr("Als Tabelle (letzte 30 Abschnitte)", "As a table (last 30 passages)")}</summary><table><thead><tr><th>${tr("Zeit", "Time")}</th><th>${tr("Ergebnis", "Result")}</th><th>WPM</th><th>${tr("Anschl./s", "Keys/s")}</th><th>${tr("Fehler", "Errors")}</th><th>${tr("Fehlerrate", "Error rate")}</th></tr></thead><tbody>${zeilen}</tbody></table></details>`);
 }
 function uebungStarten() {
   if (!inBook()) return;
@@ -3017,7 +3165,7 @@ function renderBookInfo() {
     const n = Math.min(10, R.text.slice(0, R.pos).split(" ").length - 1), w = escH(R.uebung.wort);
     $("#lvlTitle").textContent = tr("In der Grube", "In the pit");
     $("#lvlGoal").innerHTML = tr(`Dreimal gestürzt. Tippe <b>${w}</b> zehnmal, um herauszuklettern · ${Math.max(0, n)} von 10`, `Fell three times. Type <b>${w}</b> ten times to climb out · ${Math.max(0, n)} of 10`);
-    $("#lvlNote").textContent = tr("An diesem Wort hast du dich am häufigsten vertippt. Hier kostet kein Fehler ein Herz.", "This is the word you mistyped most. No mistake costs a heart down here.");
+    $("#lvlNote").textContent = tr("An diesem Wort hast du dich am häufigsten vertippt. Jeder Fehler lässt dich abrutschen: dann wieder von vorn.", "This is the word you mistyped most. Every mistake makes you slip: then start again.");
     return;
   }
   if (R && R.uebung) {
@@ -3043,6 +3191,7 @@ function renderBookInfo() {
 // Abschnitt fertig: Stand merken und ohne Ergebnisseite weiter, damit der Lesefluss bleibt
 function finishPassage(now) {
   if (R.uebung) {                        // Übung fertig: zurück zum Abschnitt, die Fehlversuche zählen neu
+    verlaufMerken(R.uebung.grube ? 2 : 3);
     const w = R.wrong, grube = R.uebung.grube; BK.uebung = null; BK.scheitern = null; BK.wortF = null; S.letzte = []; saveStore(); renderWeak(); renderToday();
     if (grube) grubeRaus();
     BK.neustart = true; newRound(); R.wartet = true;
@@ -3053,6 +3202,7 @@ function finishPassage(now) {
   const b = BK.cur, st = bookPos(b.id);
   const ms = Math.max(now - R.start, 100);
   const acc = (R.text.length / (R.text.length + R.wrong)) * 100, erlaubt = erlaubtFuer(R.text.length);
+  verlaufMerken(R.wrong > erlaubt ? 1 : 0);
   BK.last = { apm: Math.round(R.text.length / (ms / 60000)), acc, wrong: R.wrong, perfect: R.perfect, saetze: R.sents.length, erlaubt, nochmal: R.wrong > erlaubt };
   if (BK.last.nochmal) {                 // zu viele Fehler: derselbe Abschnitt noch einmal, der Stand bleibt
     S.books[b.id] = { ...st, n: (st.n || 0) + 1, z: (st.z || 0) + R.text.length, f: (st.f || 0) + R.wrong, ms: (st.ms || 0) + ms, t: Date.now() };
@@ -3828,6 +3978,10 @@ $("#btnOwn").addEventListener("click", (e) => {
   if (on) $("#ownTitle").scrollIntoView({ block: "center", behavior: "smooth" });
 });
 // Knopf: den aktuellen Abschnitt noch einmal hören (Aufnahmen), danach gleich weitertippen
+$("#btnStatistik").addEventListener("click", (e) => { e.currentTarget.blur(); statOeffnen(); });
+$("#statZu").addEventListener("click", statSchliessen);
+$("#statOv").addEventListener("click", (e) => { if (e.target.id === "statOv") statSchliessen(); const b = e.target.closest("[data-statx]"); if (b) { STAT.x = b.dataset.statx; statZeichnen(); } });
+window.addEventListener("keydown", (e) => { if ($("#statOv").hidden) return; if (e.key === "Escape") statSchliessen(); if (e.key !== "Tab" && !e.target.closest("#statOv button, #statOv summary")) e.preventDefault(); e.stopImmediatePropagation(); }, true);   // offen: das Spiel bekommt keine Tasten
 $("#btnUeben").addEventListener("click", (e) => { e.currentTarget.blur(); uebungStarten(); });
 $("#satzInfo").addEventListener("click", (e) => { if (e.target.closest("[data-ueben]")) { e.target.blur(); uebungStarten(); } });
 $("#btnNochmal").addEventListener("click", (e) => {

@@ -378,6 +378,18 @@ body.help-aus .kb { opacity: .28; }
 .szene { position: fixed; inset: 0; z-index: -1; background: center / cover no-repeat; opacity: 0; transition: opacity .9s ease; pointer-events: none;
   filter: sepia(.35) saturate(.8); }
 .szene.an { opacity: .22; }
+/* Strafrunde „Grube“ (Nutzer 08.12.): man fällt in ein Loch, oben das Licht */
+.grube-bild { position: fixed; inset: 0; z-index: -1; background: #05080a url("buecher/bilder/grube.jpg") center / cover no-repeat; opacity: 0; pointer-events: none;
+  transform: translateY(-35%) scale(1.6); transition: opacity .5s ease, transform 1.3s cubic-bezier(.5,0,.9,.6); }
+body.grube .grube-bild { opacity: 1; transform: none; }
+body.grube .szene, body.grube .dinge { opacity: 0 !important; }
+html body.grube .panel:not(.board), html body.holz.grube .panel:not(.board) { background: rgba(8, 12, 14, .72) !important; border-color: rgba(120, 150, 140, .35) !important;
+  color: #d8e2dc; box-shadow: 0 0 90px 30px rgba(0,0,0,.65); backdrop-filter: none; }
+html body.grube .panel:not(.board) :is(h1, .note, .goal, #lvlGoal, .live, .live b, .hint) { color: #c9d6cf !important; }
+html body.grube .text .c.todo { color: #e6eee9; } html body.grube .text .c.done { color: #7f9a8f; }
+body.grube .nochmal-row, body.grube #deRow { display: none !important; }
+body.raus .grube-bild { opacity: 0; transform: translateY(40%) scale(.7); transition: opacity 1.4s ease, transform 1.4s ease-in; }
+@media (prefers-reduced-motion: reduce) { .grube-bild { transition: opacity .3s; transform: none !important; } }
 .dinge { position: fixed; inset: 0; z-index: 5; pointer-events: none; --w: clamp(84px, calc(50vw - 640px), 260px); }
 /* nur im freien Rand neben dem Spielfeld (max. 1240 px breit), nie über dem Text */
 .ding { position: absolute; bottom: 4vh; width: var(--w); height: auto; opacity: 0; transform: translateY(8px);
@@ -501,7 +513,7 @@ body:not(.in-book) .nochmal-row { display: none; }
 <body>
 
 
-<div class="szene" id="szene" aria-hidden="true"></div>
+<div class="szene" id="szene" aria-hidden="true"></div><div class="grube-bild" id="grubeBild" aria-hidden="true"></div>
 <div class="dinge" id="dinge" aria-hidden="true"><img class="ding links" alt=""><img class="ding rechts" alt=""></div>
 <div class="app">
  <div class="work">
@@ -2039,6 +2051,7 @@ function newRound(restore) {
   const text = ueb ? ueb.text : ohne ? ohne.text : restore ? restore.text : inBook() ? bookText() : makeText(S.level);
   R = { text, pos: 0, wrong: 0, err: new Set(), start: 0, last: 0, lastAny: 0, spans: [], done: false, iv: [], pauseAt: 0, errs: [], sents: ohne ? ohne.sents : splitSentences(text), spoke: new Set(), sentWrong: [], perfect: 0, sentsDone: 0, origSents: ohne ? ohne.keys : null, teile: ohne && ohne.teile || 0, teil: ohne && ohne.teil || 0, alleKeys: ohne && ohne.alleKeys || null, uebung: ueb || null };
   if (ueb) R.sents = [];
+  grubeZustand();
   textBox.innerHTML = "";
   const words = text.split(" ");
   words.forEach((w, wi) => {
@@ -2172,6 +2185,7 @@ function handleChar(ch) {
     voiceAfterChar();
     if (R.pos >= R.text.length) { finishRound(now); return; }
     markCurrent();
+    if (R.uebung && R.uebung.grube && R.text[R.pos - 1] === " ") renderBookInfo();   // Zähler „x von 10“
   } else {
     if (pressed) pressed.ids.forEach((id) => flash(id, "miss"));
     R.wrong += 1;
@@ -2181,6 +2195,7 @@ function handleChar(ch) {
     R.errs.push({ pos: R.pos, exp: target, got: ch, cat });
     S.errCats[cat] = (S.errCats[cat] || 0) + 1;
     if (!R.err.has(R.pos)) { R.err.add(R.pos); recordResult(target, true); }
+    if (inBook() && !R.uebung) wortFehler(R.pos);
     if (inBook() && /\p{L}/u.test(target)) { S.letzte = (S.letzte || []).concat(target.toLowerCase()).slice(-80); uebenKnopf(); }   // die letzten 80 Fehltasten, für „Fehler üben“
     R.spans[R.pos].classList.add("err");
     textBox.classList.remove("shake"); void textBox.offsetWidth; textBox.classList.add("shake");
@@ -2889,11 +2904,86 @@ function gescheitert() {                            // ein Fehlversuch mehr in d
   const key = `${BK.cur.id}:${BK.at.k}:${BK.at.a}`;
   if (!BK.scheitern || BK.scheitern.key !== key) BK.scheitern = { key, n: 0 };
   BK.scheitern.n += 1; uebenKnopf();
-  if (BK.scheitern.n < 3 || !fehlerTasten(1).length) return false;
+  if (BK.scheitern.n < 3) return false;
+  if (grubeStarten()) return true;
+  if (!fehlerTasten(1).length) return false;
   const t = fehlerTasten(5);
   $("#satzInfo").innerHTML = tr(`<b class="retry">${BK.scheitern.n}. Versuch ohne Erfolg.</b> Deine häufigsten Fehlertasten: <b>${t.join(" ").toUpperCase()}</b>. <button type="button" class="kap-hoeren" data-ueben>🎯 Diese Tasten kurz üben</button>`,
     `<b class="retry">Attempt ${BK.scheitern.n} failed.</b> Your most frequent wrong keys: <b>${t.join(" ").toUpperCase()}</b>. <button type="button" class="kap-hoeren" data-ueben>🎯 Practise these keys</button>`);
   return true;
+}
+// ---------- Strafrunde „Grube“: nach dem dritten Tod das Wort mit den meisten Fehlern zehnmal ----------
+function wortFehler(pos) {
+  const key = `${BK.cur.id}:${BK.at.k}:${BK.at.a}`, t = R.text;
+  if (!BK.wortF || BK.wortF.key !== key) BK.wortF = { key, n: {} };
+  let a = pos; if (!/\p{L}/u.test(t[a] || "")) a = pos - 1;          // Fehler auf Leerzeichen/Zeichen: zählt zum Wort davor
+  if (!/\p{L}/u.test(t[a] || "")) return;
+  let b = a; while (a > 0 && /\p{L}/u.test(t[a - 1])) a--; while (b < t.length && /\p{L}/u.test(t[b])) b++;
+  const w = t.slice(a, b); BK.wortF.n[w] = (BK.wortF.n[w] || 0) + 1;
+}
+function grubeStarten() {
+  const key = `${BK.cur.id}:${BK.at.k}:${BK.at.a}`;
+  const n = BK.wortF && BK.wortF.key === key ? Object.entries(BK.wortF.n) : [];
+  if (!n.length) return false;
+  const wort = n.sort((a, b) => b[1] - a[1] || b[0].length - a[0].length)[0][0];
+  BK.uebung = { text: Array(10).fill(wort).join(" "), tasten: [], grube: true, wort };
+  stopAudio(); newRound(); BK.uebung = null;
+  grubeFall();
+  return true;
+}
+const GRUBE = {};
+function grubeZustand() {                        // Bild, Wind und Tropfen an, solange die Grube läuft
+  const an = !!(R && R.uebung && R.uebung.grube);
+  document.body.classList.toggle("grube", an);
+  if (an) document.body.classList.remove("raus");
+  clearTimeout(GRUBE.tropf);
+  if (an && S.voice.atmo && S.voice.mode !== "aus") { const tropf = () => { grubeTropfen(); GRUBE.tropf = setTimeout(tropf, 900 + Math.random() * 2600); }; GRUBE.tropf = setTimeout(tropf, 1600); }
+}
+function grubeKlang() {
+  const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return null;
+  const c = TON_FX.ctx || (TON_FX.ctx = new AC()); if (c.state === "suspended") c.resume();
+  if (!GRUBE.hall) {                             // einfacher Höhlenhall: Echo mit Rückkopplung
+    const d = c.createDelay(1), fb = c.createGain(), lp = c.createBiquadFilter(), out = c.createGain();
+    d.delayTime.value = 0.23; fb.gain.value = 0.45; lp.type = "lowpass"; lp.frequency.value = 1800; out.gain.value = 0.6;
+    d.connect(lp).connect(fb).connect(d); lp.connect(out).connect(c.destination); GRUBE.hall = d;
+  }
+  return c;
+}
+function rauschen(c, dauer) {
+  const b = c.createBuffer(1, Math.ceil(c.sampleRate * dauer), c.sampleRate), d = b.getChannelData(0);
+  for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+  const s = c.createBufferSource(); s.buffer = b; return s;
+}
+function grubeTropfen() {                        // ein Wassertropfen: kurzer, fallender Ton mit Hall
+  const c = grubeKlang(); if (!c) return;
+  const t0 = c.currentTime, o = c.createOscillator(), g = c.createGain(), f = 700 + Math.random() * 900;
+  o.type = "sine"; o.frequency.setValueAtTime(f * 1.8, t0); o.frequency.exponentialRampToValueAtTime(f, t0 + 0.05);
+  g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.09, t0 + 0.005); g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.12);
+  o.connect(g); g.connect(c.destination); g.connect(GRUBE.hall); o.start(t0); o.stop(t0 + 0.15);
+}
+function grubeFall() {                           // Sturz: sausender Wind nach unten, dann dumpfer Aufprall
+  if (S.fxTon === false) return;
+  const c = grubeKlang(); if (!c) return;
+  const t0 = c.currentTime, s = rauschen(c, 1.7), bp = c.createBiquadFilter(), g = c.createGain();
+  bp.type = "bandpass"; bp.Q.value = 2.5; bp.frequency.setValueAtTime(2200, t0); bp.frequency.exponentialRampToValueAtTime(180, t0 + 1.4);
+  g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(0.5, t0 + 1.0); g.gain.exponentialRampToValueAtTime(0.0001, t0 + 1.6);
+  s.connect(bp).connect(g).connect(c.destination); s.start(t0);
+  const o = c.createOscillator(), og = c.createGain(), tA = t0 + 1.4;
+  o.type = "sine"; o.frequency.setValueAtTime(110, tA); o.frequency.exponentialRampToValueAtTime(38, tA + 0.35);
+  og.gain.setValueAtTime(0.0001, tA); og.gain.exponentialRampToValueAtTime(0.7, tA + 0.01); og.gain.exponentialRampToValueAtTime(0.0001, tA + 0.5);
+  o.connect(og); og.connect(c.destination); og.connect(GRUBE.hall); o.start(tA); o.stop(tA + 0.55);
+  const p = rauschen(c, 0.4), pl = c.createBiquadFilter(), pg = c.createGain();   // Platschen
+  pl.type = "lowpass"; pl.frequency.value = 900; pg.gain.setValueAtTime(0.0001, tA); pg.gain.exponentialRampToValueAtTime(0.35, tA + 0.01); pg.gain.exponentialRampToValueAtTime(0.0001, tA + 0.35);
+  p.connect(pl).connect(pg); pg.connect(c.destination); pg.connect(GRUBE.hall); p.start(tA);
+}
+function grubeRaus() {                           // Herausklettern: das Grubenbild fällt nach unten weg, aufsteigender Klang
+  document.body.classList.add("raus"); setTimeout(() => document.body.classList.remove("raus"), 1500);
+  if (S.fxTon === false) return;
+  const c = grubeKlang(); if (!c) return;
+  const t0 = c.currentTime;
+  [523, 659, 784, 1047].forEach((f, i) => { const o = c.createOscillator(), g = c.createGain(), t = t0 + i * 0.12;
+    o.type = "triangle"; o.frequency.value = f; g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.18, t + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.4);
+    o.connect(g).connect(c.destination); o.start(t); o.stop(t + 0.45); });
 }
 function uebungStarten() {
   if (!inBook()) return;
@@ -2923,6 +3013,13 @@ function setBookPos(k, a, more) {
   saveStore();
 }
 function renderBookInfo() {
+  if (R && R.uebung && R.uebung.grube) {
+    const n = Math.min(10, R.text.slice(0, R.pos).split(" ").length - 1), w = escH(R.uebung.wort);
+    $("#lvlTitle").textContent = tr("In der Grube", "In the pit");
+    $("#lvlGoal").innerHTML = tr(`Dreimal gestürzt. Tippe <b>${w}</b> zehnmal, um herauszuklettern · ${Math.max(0, n)} von 10`, `Fell three times. Type <b>${w}</b> ten times to climb out · ${Math.max(0, n)} of 10`);
+    $("#lvlNote").textContent = tr("An diesem Wort hast du dich am häufigsten vertippt. Hier kostet kein Fehler ein Herz.", "This is the word you mistyped most. No mistake costs a heart down here.");
+    return;
+  }
   if (R && R.uebung) {
     $("#lvlTitle").textContent = tr("Fehler üben", "Practise mistakes");
     $("#lvlGoal").innerHTML = tr(`Wörter aus dem Buch mit deinen häufigsten Fehlertasten: <b>${R.uebung.tasten.join(" ").toUpperCase()}</b>`, `Words from the book with your most frequent wrong keys: <b>${R.uebung.tasten.join(" ").toUpperCase()}</b>`);
@@ -2946,8 +3043,10 @@ function renderBookInfo() {
 // Abschnitt fertig: Stand merken und ohne Ergebnisseite weiter, damit der Lesefluss bleibt
 function finishPassage(now) {
   if (R.uebung) {                        // Übung fertig: zurück zum Abschnitt, die Fehlversuche zählen neu
-    const w = R.wrong; BK.uebung = null; BK.scheitern = null; S.letzte = []; saveStore(); renderWeak(); renderToday();
+    const w = R.wrong, grube = R.uebung.grube; BK.uebung = null; BK.scheitern = null; BK.wortF = null; S.letzte = []; saveStore(); renderWeak(); renderToday();
+    if (grube) grubeRaus();
     BK.neustart = true; newRound(); R.wartet = true;
+    if (grube) { $("#satzInfo").innerHTML = tr(`<b class="ok">Du bist aus der Grube geklettert!</b> Weiter mit dem Abschnitt, die Herzen sind wieder voll.`, `<b class="ok">You climbed out of the pit!</b> Back to the passage, hearts are full again.`); return; }
     $("#satzInfo").innerHTML = tr(`<b class="ok">Übung geschafft (${w} Fehler).</b> Weiter mit dem Abschnitt, die Herzen sind wieder voll.`, `<b class="ok">Practice done (${w} errors).</b> Back to the passage, hearts are full again.`);
     return;
   }
@@ -3562,6 +3661,7 @@ function speakSentence(i, opts = {}) {
 const ATMO = { spielt: {} };
 function atmoWunsch() {
   if (!S.voice.atmo || S.voice.mode === "aus" || !inBook() || !BK.at) return [];
+  if (R && R.uebung && R.uebung.grube) return ["wind"];
   const t = TON[BK.cur.id], liste = t && t.atmo && t.atmo[BK.at.k];
   if (!liste) {                                   // ohne eigene Hörspiel-Atmosphäre: Geräusche des Schauplatzes
     if (ORT_TON.liste === null) {

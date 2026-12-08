@@ -408,6 +408,28 @@ body.help-aus .kb { opacity: .28; }
 .stat-box details { margin-top: 16px; font-size: 13px; } .stat-box summary { cursor: pointer; color: var(--t2); }
 .stat-box table { border-collapse: collapse; width: 100%; margin-top: 6px; font-variant-numeric: tabular-nums; }
 .stat-box th, .stat-box td { text-align: right; padding: 3px 8px; border-bottom: 1px solid var(--gr); } .stat-box th:first-child, .stat-box td:first-child, .stat-box td:nth-child(2) { text-align: left; }
+/* ---------- Etappen (Nutzer 08.12.): jedes Kapitel ein Feld, sichtbar wie viel geschafft ist ---------- */
+.etappen-box { margin: 8px 0 4px; }
+.etappen, .wegpunkt, .etappen-legende { --et: #3f8f5f; --et-gelb: #dba526; --et-rot: #c8443c; --et-leer: color-mix(in srgb, currentColor 14%, transparent); }
+.etappen { display: flex; gap: 2px; height: 12px; }
+.wegpunkt { margin-top: 6px; font-size: 13px; }
+.wegpunkt .punkte { display: inline-flex; gap: 4px; vertical-align: middle; margin: 0 8px; }
+.wegpunkt .punkte i { width: 13px; height: 13px; border-radius: 50%; background: var(--et-leer); display: inline-block; }
+.wegpunkt .punkte i.an { background: var(--et); } .wegpunkt .punkte i.an.gelb { background: var(--et-gelb); } .wegpunkt .punkte i.an.rot { background: var(--et-rot); }
+.wegpunkt .punkte i.jetzt { box-shadow: 0 0 0 2px var(--et); }
+.wegpunkt b { font-variant-numeric: tabular-nums; }
+.book .etappen.mini + b { font-weight: 600; }
+.etappe { flex: var(--g, 1) 1 0; min-width: 3px; border-radius: 3px; background: var(--et-leer); position: relative; overflow: hidden; }
+.etappe.fertig { background: var(--et); } .etappe.gelb { background: var(--et-gelb); } .etappe.rot { background: var(--et-rot); }
+.etappe.jetzt.gelb { background: var(--et-leer); box-shadow: 0 0 0 2px var(--et-gelb); } .etappe.jetzt.gelb i { background: var(--et-gelb); }
+.etappe.jetzt.rot { background: var(--et-leer); box-shadow: 0 0 0 2px var(--et-rot); } .etappe.jetzt.rot i { background: var(--et-rot); }
+.etappen-legende { font-size: 12px; opacity: .8; margin-left: 6px; } .etappen-legende i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin: 0 3px 0 8px; vertical-align: -1px; }
+.etappe.jetzt { box-shadow: 0 0 0 2px var(--et); } .etappe.jetzt i { position: absolute; inset: 0 auto 0 0; background: var(--et); opacity: .75; }
+.etappen-txt { margin: 5px 0 0; font-size: 13px; opacity: .85; } .etappen-txt b { font-variant-numeric: tabular-nums; }
+.etappen.mini { height: 7px; gap: 1px; margin: 2px 0 6px; } .etappen.mini .etappe { border-radius: 2px; min-width: 1px; }
+body.grube .etappen-box { display: none; }
+.etappe-ziel { border: 2px solid #3f8f5f; border-radius: 12px; padding: 10px 14px; margin: 6px 0; background: color-mix(in srgb, #3f8f5f 10%, transparent); }
+.etappe-ziel b.gross { display: block; font-size: 18px; margin-bottom: 2px; }
 /* Strafrunde „Grube“ (Nutzer 08.12.): man fällt in ein Loch, oben das Licht */
 .grube-bild { position: fixed; inset: 0; z-index: -1; background: #05080a url("buecher/bilder/grube.jpg") center / cover no-repeat; opacity: 0; pointer-events: none;
   transform: translateY(-35%) scale(1.6); transition: opacity .5s ease, transform 1.3s cubic-bezier(.5,0,.9,.6); }
@@ -574,6 +596,7 @@ body:not(.in-book) .nochmal-row { display: none; }
         <span class="herzen" id="herzen" role="img" aria-label="Leben"></span>
         <span class="goal" id="lvlGoal"></span>
       </div>
+      <div class="etappen-box" id="etappenBox" hidden><div class="etappen" id="etappen" role="img"></div><p class="etappen-txt" id="etappenTxt"></p><div class="wegpunkt" id="wegpunkt"></div></div>
       <p class="note" id="lvlNote"></p>
       <div class="text" id="text" aria-label="Übungstext"></div>
       <div class="de-row" id="deRow" hidden><button type="button" id="btnDe" aria-pressed="false">Auf Deutsch (↓)</button><p class="uebers" id="uebers" lang="de" hidden></p></div>
@@ -2879,7 +2902,7 @@ function tageInFolge() {
 function kapZaehler(id, k) { const e = erf(); const b = (e.kap[id] = e.kap[id] || {}); return (b[k] = b[k] || { f: 0, voll: BK.at && BK.at.a === 0 }); }
 function erfolgFehler() { const e = erf(); e.serie = 0; if (BK.at) kapZaehler(BK.cur.id, BK.at.k).f += 1; }
 function erfolgAbschnitt(fehlerfrei) {
-  const e = erf(); kapZaehler(BK.cur.id, BK.at.k);
+  const e = erf(), zk = kapZaehler(BK.cur.id, BK.at.k); zk.n = (zk.n || 0) + 1;
   if (fehlerfrei) { e.serie += 1; e.beste = Math.max(e.beste, e.serie); }
   for (const n of [10, 25, 50, 100]) if (e.serie >= n) erfolgGeben("serie-" + n);
   const t = tageInFolge(); for (const n of [3, 7, 30]) if (t >= n) erfolgGeben("tage-" + n);
@@ -2901,6 +2924,53 @@ function erfolgeHtml() {
     (hat.length ? "" : `<span>${tr("Noch keine Abzeichen: tippe fehlerfreie Abschnitte!", "No badges yet: type error-free passages!")}</span>`) + `</div>`;
 }
 // ---------- Kapitel als Hörspiel nachhören ----------
+// ---------- Etappen: ein Feld je Kapitel; geschafft, aktuell (mit Füllstand), offen; gold = ganz ohne Fehler ----------
+// Farbe eines Kapitels (Nutzer 08.12.): grün ohne Fehler, gelb mit Fehlern, rot mit vielen (im Schnitt mehr als 1 Fehler je Abschnitt)
+function kapFarbe(z) { if (!z || !z.f) return ""; return z.n && z.f / z.n > 1 ? "rot" : "gelb"; }
+function etappenHtml(n, fertig, jetzt, anteil, gewicht, farbe, titel, mini) {
+  let h = "";
+  for (let i = 0; i < n; i++) {
+    const kl = i < fertig ? "fertig " + farbe(i) : i === jetzt ? "jetzt " + farbe(i) : "";
+    h += `<span class="etappe ${kl}" style="--g:${gewicht(i)}" title="${escH(titel(i))}">${i === jetzt && i >= fertig ? `<i style="width:${Math.round(anteil * 100)}%"></i>` : ""}</span>`;
+  }
+  return mini ? `<span class="etappen mini">${h}</span>` : h;
+}
+function etappenZeigen() {
+  const box = $("#etappenBox"); if (!box) return;
+  if (!inBook() || !STORY || !BK.at) { box.hidden = true; return; }
+  const b = BK.cur, { k, a } = BK.at, st = bookPos(b.id), mk = st.mk ?? st.k ?? 0, n = b.kapitel.length, kap = b.kapitel[k], na = kap.abschnitte.length;
+  const ok = (erf().kap[b.id] || {}), fertig = Math.min(mk, n);
+  const titel = (i) => { const t = b.kapitel[i].titel, name = /^(Teil \d+|Text)$/.test(t) ? "" : `: ${t}`;
+    return tr(`Kapitel ${i + 1}${name} · ${i < fertig ? (ok[i] && ok[i].f ? `geschafft, ${ok[i].f} Fehler` : "geschafft, ohne Fehler") : i === k ? `${a} von ${b.kapitel[i].abschnitte.length} Abschnitten` : "noch offen"}`,
+      `Chapter ${i + 1}${name} · ${i < fertig ? (ok[i] && ok[i].f ? `done, ${ok[i].f} errors` : "done, no errors") : i === k ? `${a} of ${b.kapitel[i].abschnitte.length} passages` : "still ahead"}`); };
+  $("#etappen").innerHTML = etappenHtml(n, fertig, k, a / na, (i) => b.sizes[i], (i) => kapFarbe(ok[i]), titel);
+  $("#etappen").setAttribute("aria-label", tr(`${fertig} von ${n} Kapiteln geschafft`, `${fertig} of ${n} chapters done`));
+  const rest = na - a, abschnitteFertig = b.kapitel.slice(0, k).reduce((s, x) => s + x.abschnitte.length, 0) + a, alle = b.kapitel.reduce((s, x) => s + x.abschnitte.length, 0);
+  $("#etappenTxt").innerHTML = tr(`<b>${fertig}</b> von ${n} Kapiteln geschafft · Etappe ${k + 1}: <b>${a}</b> von ${na} Abschnitten, noch ${rest} bis zum Kapitelende · <b>${fmt(abschnitteFertig)}</b> von ${fmt(alle)} Abschnitten des Buchs`,
+    `<b>${fertig}</b> of ${n} chapters done · stage ${k + 1}: <b>${a}</b> of ${na} passages, ${rest} to the end of the chapter · <b>${fmt(abschnitteFertig)}</b> of ${fmt(alle)} passages in the book`) + `<span class="etappen-legende"><i style="background:var(--et)"></i>${tr("ohne Fehler", "no errors")}<i style="background:var(--et-gelb)"></i>${tr("mit Fehlern", "with errors")}<i style="background:var(--et-rot)"></i>${tr("viele Fehler", "many errors")}</span>`;
+  const wi = Math.floor(a / WEG), wn = Math.ceil(na / WEG), wl = Math.min(WEG, na - wi * WEG), drin = a - wi * WEG;   // Wegpunkt: kurzes Ziel innerhalb der Etappe
+  const fj = {}; for (const x of S.verlauf || []) if (x.b === b.id && x.k === k && x.e === 0 && x.a !== undefined) fj[x.a] = x.f;
+  let pk = ""; for (let i = 0; i < wl; i++) { const ai = wi * WEG + i, f = fj[ai];
+    pk += `<i class="${i < drin ? "an" + (f >= 2 ? " rot" : f === 1 ? " gelb" : "") : i === drin ? "jetzt" : ""}" title="${i < drin ? escH(f === undefined ? tr("geschafft", "done") : tr(`${f} Fehler`, `${f} errors`)) : ""}"></i>`; }
+  $("#wegpunkt").innerHTML = `📍 ${tr(`Wegpunkt <b>${wi + 1}</b> von ${wn}`, `Waypoint <b>${wi + 1}</b> of ${wn}`)} <span class="punkte" role="img" aria-label="${tr(`${drin} von ${wl}`, `${drin} of ${wl}`)}">${pk}</span> ${tr(`noch <b>${wl - drin}</b> ${wl - drin === 1 ? "Abschnitt" : "Abschnitte"}`, `<b>${wl - drin}</b> ${wl - drin === 1 ? "passage" : "passages"} to go`)}`;
+  box.hidden = false;
+}
+const WEG = 10;                                  // Abschnitte je Wegpunkt
+function wegpunktGeschafft(b, k, a) {            // alle 10 Abschnitte ein kleines Ziel mit Rückblick
+  const na = b.kapitel[k].abschnitte.length; if (!STORY || a % WEG !== 0 || a >= na) return;
+  const v = (S.verlauf || []).filter((x) => x.b === b.id && x.k === k).slice(-WEG * 3), letzte = v.filter((x) => x.e === 0).slice(-WEG), f = letzte.reduce((s, x) => s + x.f, 0);
+  toast(`📍 ${tr(`Wegpunkt ${a / WEG} von ${Math.ceil(na / WEG)} geschafft`, `Waypoint ${a / WEG} of ${Math.ceil(na / WEG)} reached`)}${letzte.length ? (letzte.length === 1 ? tr(` · ${f} Fehler im letzten Abschnitt`, ` · ${f} errors in the last passage`) : tr(` · ${f} Fehler in den letzten ${letzte.length} Abschnitten`, ` · ${f} errors in the last ${letzte.length} passages`)) : ""}`);
+  fxTon("erfolg");
+}
+function etappeGeschafft(b, k) {                 // Kapitelende: Rückblick auf die Etappe
+  if (!STORY) return;
+  const v = (S.verlauf || []).filter((x) => x.b === b.id && x.k === k && x.e <= 1);
+  const geschafft = v.filter((x) => x.e === 0).length, fehler = v.reduce((s, x) => s + x.f, 0), tode = v.filter((x) => x.e === 1).length, min = v.reduce((s, x) => s + x.ms, 0) / 60000;
+  const z = (erf().kap[b.id] || {})[k], gold = z && z.ok, noch = b.kapitel.length - k - 1;
+  const zeile = v.length ? tr(`${geschafft} ${geschafft === 1 ? "Abschnitt" : "Abschnitte"} · ${fehler} Fehler${tode ? ` · ${tode}× alle Herzen verloren` : ""} · ${fmt(Math.max(1, Math.round(min)))} min getippt`, `${geschafft} ${geschafft === 1 ? "passage" : "passages"} · ${fehler} errors${tode ? ` · lost all hearts ${tode}×` : ""} · ${fmt(Math.max(1, Math.round(min)))} min typed`) : "";
+  $("#satzInfo").insertAdjacentHTML("afterbegin", `<div class="etappe-ziel"><b class="gross">🏁 ${tr(`Etappe ${k + 1} geschafft`, `Stage ${k + 1} complete`)}${gold ? tr(" – ganz ohne Fehler!", " – without a single error!") : ""}</b>${zeile}${zeile ? "<br>" : ""}${noch ? tr(`Noch ${noch} ${noch === 1 ? "Etappe" : "Etappen"} bis zum Ende des Buchs.`, `${noch} more ${noch === 1 ? "stage" : "stages"} to the end of the book.`) : ""}</div>`);
+  fxTon("erfolg");
+}
 function kapitelAngebot(k) {
   if (!TON[BK.cur.id]) return;
   $("#satzInfo").innerHTML = `<button type="button" class="kap-hoeren" data-kap="${k}">▶ ${tr(`Kapitel ${k + 1} als Hörspiel anhören`, `Listen to chapter ${k + 1} as an audio drama`)}</button>`;
@@ -3046,7 +3116,7 @@ function grubeRaus() {                           // Herausklettern: das Grubenbi
 function verlaufMerken(e) {                      // e: 0 geschafft, 1 alle Herzen weg / zu viele Fehler, 2 Grube, 3 Fehler-Übung
   if (!R || !R.start || R.pos < 5 || !inBook()) return;
   const ms = Math.round(R.aktiv || performance.now() - R.start); if (ms < 500) return;
-  (S.verlauf || (S.verlauf = [])).push({ t: Date.now(), b: BK.cur.id, z: R.pos, f: R.wrong, ms, s: stufeNr(), e });
+  (S.verlauf || (S.verlauf = [])).push({ t: Date.now(), b: BK.cur.id, k: BK.at.k, a: BK.at.a, z: R.pos, f: R.wrong, ms, s: stufeNr(), e });
   if (S.verlauf.length > 3000) S.verlauf.splice(0, S.verlauf.length - 3000);
   saveStore();
 }
@@ -3186,6 +3256,7 @@ function renderBookInfo() {
       ` Level ${sn + 1} of ${STUFEN.length} (${STUFEN[sn].en})` + (letzte ? "." : `, next after ${noch} more passages.`)) : tr(` Erlaubt: ${e} Fehler.`, ` Allowed: ${e} ${e === 1 ? "error" : "errors"}.`);
   const letzter = !L0 ? "" : L0.nochmal ? tr("Noch einmal, die Fehler zählen von vorn.", "Once more; errors count from zero.")
     : L0.wrong === 0 ? tr("Letzter Abschnitt fehlerfrei ✓", "Last passage error-free ✓") : tr(`Letzter Abschnitt geschafft, ${L0.wrong} Fehler.`, `Last passage done, ${L0.wrong} ${L0.wrong === 1 ? "error" : "errors"}.`);
+  etappenZeigen();
   $("#lvlNote").textContent = (letzter || tr("Erst zuhören, dann tippen. Wer den Abschnitt schafft, hört den nächsten.", "Listen first, then type. Pass the passage and you hear the next one.")) + regel;
 }
 // Abschnitt fertig: Stand merken und ohne Ergebnisseite weiter, damit der Lesefluss bleibt
@@ -3231,7 +3302,7 @@ function finishPassage(now) {
     return;
   }
   newRound();
-  if (kapFertig) kapitelAngebot(kapAlt);
+  if (kapFertig) { kapitelAngebot(kapAlt); etappeGeschafft(b, kapAlt); } else wegpunktGeschafft(b, k, a);
 }
 function bookStep(d, chapter) {
   const b = BK.cur; let { k, a } = BK.at;
@@ -3273,7 +3344,7 @@ function renderBooks() {
         (b.hoerspiel ? tr(` · Hörspiel`, ` · audio drama`) : b.ton ? tr(` · eingesprochen`, ` · narrated`) : "") + (b.hinweis ? ` · ${escH(tr(b.hinweis, b.hinweis === "Maschinelle Übersetzung" ? "machine translation" : "modern translation"))}` : "") + (missingChars(b.sprache).length ? tr(` · <b>auf diesem Layout fehlen ${missingChars(b.sprache).join(" ")}</b>`, ` · <b>missing on this layout: ${missingChars(b.sprache).join(" ")}</b>`) : "");
     return `<li><button type="button" class="book" data-book="${escH(b.id)}" aria-current="${inBook() && BK.cur.id === b.id}">
       <span class="n">${STORY && BUCHBILD[b.basis || b.id] ? `<img class="cover" alt="" src="${BOOK_DIR}bilder/${b.basis || b.id}/${BUCHBILD[b.basis || b.id]}">` : i + 1}</span><span><b>${escH(b.titel)}</b><span class="meta">${meta}</span></span>
-      <span class="bar"><i style="width:${read ? 100 : p}%"></i></span><small>${stand}${STORY && erf().fehlerfrei[b.id] ? ` · 🏅 ${tr(`${erf().fehlerfrei[b.id]} Kapitel fehlerfrei`, `${erf().fehlerfrei[b.id]} chapters error-free`)}` : ""}</small></button>${
+      <span class="bar"><i style="width:${read ? 100 : p}%"></i></span><small>${STORY && st ? (() => { const fk = Math.min(st.mk ?? st.k ?? 0, b.kapitel), ok = erf().kap[b.id] || {}; return etappenHtml(b.kapitel, fk, read ? -1 : st.k, 0, () => 1, (i) => kapFarbe(ok[i]), (i) => tr(`Kapitel ${i + 1}`, `Chapter ${i + 1}`), true) + tr(`<b>${fk} von ${b.kapitel} Kapiteln geschafft</b> · `, `<b>${fk} of ${b.kapitel} chapters done</b> · `); })() : ""}${stand}${STORY && erf().fehlerfrei[b.id] ? ` · 🏅 ${tr(`${erf().fehlerfrei[b.id]} Kapitel fehlerfrei`, `${erf().fehlerfrei[b.id]} chapters error-free`)}` : ""}</small></button>${
       st && !isOwn(b.id) ? `<p class="reset-note"><button type="button" data-reset="${escH(b.id)}">${BK.resetArm === b.id ? tr("Wirklich von vorn? Noch einmal klicken", "Really start over? Click again") : tr("Von vorn beginnen", "Start over")}</button></p>` : ""}${
       isOwn(b.id) ? `<p class="own-note">${escH(b.fremd)} <button type="button" data-own-del="${escH(b.id)}">${tr("Entfernen", "Remove")}</button></p>` : ""}</li>`;
   };

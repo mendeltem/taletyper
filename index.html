@@ -3430,12 +3430,13 @@ function szeneUpdate() {
     fetch(BOOK_DIR + "bilder/gespraeche.json").then((r) => (r.ok ? r.json() : {})).then((j) => { BILDER.gespraeche = j || {}; szeneUpdate(); }, () => {});
     return;
   }
-  const l = BILDER.liste[basisId(BK.cur.id)]; let bild = null, objekt = false;
-  for (const e of l || []) if (e.ab < BK.at.k || (e.ab === BK.at.k && (e.a || 0) <= BK.at.a)) { bild = e.bild; objekt = e.art === "objekt"; }   // ab Kapitel und Abschnitt
+  const l = BILDER.liste[basisId(BK.cur.id)]; let bild = null, objekt = false, ton = null;
+  for (const e of l || []) if (e.ab < BK.at.k || (e.ab === BK.at.k && (e.a || 0) <= BK.at.a)) { bild = e.bild; objekt = e.art === "objekt"; if (!objekt) ton = e.ton || null; }   // ton: geprüfte Geräusche dieser Stelle (08.12.), sonst die des Bildorts   // ab Kapitel und Abschnitt
   el.classList.toggle("objekt", objekt);
   const ort = bild ? bild.replace(/\.jpg$/, "") : null;
   dingeUpdate(ort);
-  if (BILDER.ort !== ort) { const alt = BILDER.ort; BILDER.ort = ort; atmoUpdate(); if (alt && ort && !objekt) tuerTon(alt, ort); }
+  const tonNeu = JSON.stringify(ton) !== JSON.stringify(BILDER.ton); BILDER.ton = ton;
+  if (BILDER.ort !== ort || tonNeu) { const alt = BILDER.ort; BILDER.ort = ort; atmoUpdate(); if (alt !== ort && alt && ort && !objekt) tuerTon(alt, ort); }
   // Gesprächsbild (Nutzer 09.12.): solange ein Gespräch läuft, zeigt es die beteiligten Figuren; Geräusche bleiben die des Schauplatzes
   const gs = ((BILDER.gespraeche || {})[basisId(BK.cur.id)] || []).find((g) => g.k === BK.at.k && g.von <= BK.at.a && BK.at.a <= g.bis);
   if (gs) { bild = gs.bild; el.classList.remove("objekt"); }
@@ -3915,6 +3916,7 @@ function atmoWunsch() {
       fetch(BOOK_DIR + "geraeusche/orte.json").then((r) => (r.ok ? r.json() : {})).then((j) => { ORT_TON.liste = j || {}; atmoUpdate(); }, () => {});
       return [];
     }
+    if (BILDER.ton) return BILDER.ton.slice();      // geprüftes Geräusch dieser Stelle hat Vorrang vor dem Bildort
     return ((ORT_TON.liste[basisId(BK.cur.id)] || {})[BILDER.ort] || []).slice();
   }
   let loops = [];

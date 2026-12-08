@@ -513,12 +513,6 @@
      ]
     },
     {
-     "ab": 12,
-     "loops": [
-      "landschaft-voegel"
-     ]
-    },
-    {
      "ab": 27,
      "loops": [
       "ballsaal-stimmen"
@@ -532,7 +526,6 @@
     }
    ],
    "fx": {
-    "In a few days Mr. Bingley returned Mr. Bennet's visit": "kutsche",
     "An invitation to dinner was soon afterwards dispatched": "brief",
     "And when the party entered the assembly room": "tuer-auf",
     "She told the story however with great spirit": "lachen-gruppe",

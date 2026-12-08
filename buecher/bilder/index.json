@@ -1,0 +1,576 @@
+{
+ "austen-pride": [
+  {
+   "ab": 0,
+   "a": 0,
+   "bild": "longbourn-wohnzimmer.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 2,
+   "a": 0,
+   "bild": "meryton-ballsaal.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 3,
+   "a": 0,
+   "bild": "longbourn-wohnzimmer.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 5,
+   "a": 0,
+   "bild": "netherfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 6,
+   "a": 0,
+   "bild": "landstrasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 7,
+   "a": 0,
+   "bild": "netherfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 12,
+   "a": 0,
+   "bild": "longbourn-fruehstueck.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 14,
+   "a": 0,
+   "bild": "meryton-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 16,
+   "a": 0,
+   "bild": "longbourn-wohnzimmer.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 17,
+   "a": 0,
+   "bild": "netherfield-ballsaal.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 18,
+   "a": 0,
+   "bild": "longbourn-fruehstueck.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 19,
+   "a": 0,
+   "bild": "longbourn-wohnzimmer.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 26,
+   "a": 0,
+   "bild": "landstrasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 27,
+   "a": 0,
+   "bild": "hunsford-pfarrhaus.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 28,
+   "a": 0,
+   "bild": "rosings-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 29,
+   "a": 0,
+   "bild": "hunsford-pfarrhaus.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 30,
+   "a": 0,
+   "bild": "rosings-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 31,
+   "a": 0,
+   "bild": "hunsford-pfarrhaus.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 38,
+   "a": 0,
+   "bild": "gasthof.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 39,
+   "a": 0,
+   "bild": "longbourn-wohnzimmer.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 41,
+   "a": 0,
+   "bild": "landstrasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 42,
+   "a": 0,
+   "bild": "pemberley-aussen.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 42,
+   "a": 115,
+   "bild": "pemberley-galerie.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 42,
+   "a": 127,
+   "bild": "pemberley-aussen.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 42,
+   "a": 267,
+   "bild": "landstrasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 43,
+   "a": 0,
+   "bild": "gasthof.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 44,
+   "a": 0,
+   "bild": "pemberley-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 45,
+   "a": 0,
+   "bild": "gasthof.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 46,
+   "a": 0,
+   "bild": "london-stadthaus.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 47,
+   "a": 0,
+   "bild": "longbourn-wohnzimmer.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 48,
+   "a": 0,
+   "bild": "longbourn-garten.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 48,
+   "a": 87,
+   "bild": "longbourn-fruehstueck.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 49,
+   "a": 0,
+   "bild": "longbourn-wohnzimmer.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 51,
+   "a": 0,
+   "bild": "london-stadthaus.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 52,
+   "a": 0,
+   "bild": "longbourn-wohnzimmer.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 54,
+   "a": 57,
+   "bild": "longbourn-fruehstueck.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 55,
+   "a": 0,
+   "bild": "longbourn-garten.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 56,
+   "a": 0,
+   "bild": "longbourn-fruehstueck.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 57,
+   "a": 0,
+   "bild": "landstrasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 58,
+   "a": 0,
+   "bild": "longbourn-wohnzimmer.jpg",
+   "art": "raum"
+  }
+ ],
+ "doyle-sherlock": [
+  {
+   "ab": 0,
+   "a": 0,
+   "bild": "pipe-and-newspaper-1888.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 0,
+   "a": 0,
+   "bild": "baker-street.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 0,
+   "a": 245,
+   "bild": "strand-night-1899.jpg"
+  },
+  {
+   "ab": 0,
+   "a": 246,
+   "bild": "london-strasse-tag.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 0,
+   "a": 492,
+   "bild": "baker-street.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 1,
+   "a": 0,
+   "bild": "pocket-watch-1900.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 1,
+   "a": 216,
+   "bild": "ludgate-hill-traffic.jpg"
+  },
+  {
+   "ab": 1,
+   "a": 217,
+   "bild": "laden.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 1,
+   "a": 433,
+   "bild": "london-nebel-nacht.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 2,
+   "a": 0,
+   "bild": "teapot-1879.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 2,
+   "a": 0,
+   "bild": "baker-street.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 2,
+   "a": 160,
+   "bild": "blackman-street-night.jpg"
+  },
+  {
+   "ab": 2,
+   "a": 161,
+   "bild": "london-strasse-tag.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 2,
+   "a": 321,
+   "bild": "baker-street.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 3,
+   "a": 0,
+   "bild": "pipe-and-mug.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 3,
+   "a": 237,
+   "bild": "railway-station-frith.jpg"
+  },
+  {
+   "ab": 3,
+   "a": 238,
+   "bild": "zugabteil.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 3,
+   "a": 475,
+   "bild": "landhaus-aussen.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 4,
+   "a": 0,
+   "bild": "old-violin-1886.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 4,
+   "a": 0,
+   "bild": "baker-street.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 4,
+   "a": 177,
+   "bild": "london-bridge-moonlight.jpg"
+  },
+  {
+   "ab": 4,
+   "a": 355,
+   "bild": "themse-kai.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 5,
+   "a": 0,
+   "bild": "pocket-watch-1900.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 5,
+   "a": 0,
+   "bild": "east-end-gasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 5,
+   "a": 232,
+   "bild": "wet-moon-putney-1886.jpg"
+  },
+  {
+   "ab": 5,
+   "a": 233,
+   "bild": "landhaus-innen.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 5,
+   "a": 465,
+   "bild": "landhaus-aussen.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 6,
+   "a": 0,
+   "bild": "teapot-1879.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 6,
+   "a": 0,
+   "bild": "baker-street.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 6,
+   "a": 206,
+   "bild": "thames-westminster-1880.jpg"
+  },
+  {
+   "ab": 6,
+   "a": 207,
+   "bild": "london-nebel-nacht.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 6,
+   "a": 414,
+   "bild": "baker-street.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 7,
+   "a": 0,
+   "bild": "pipe-and-newspaper-1888.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 7,
+   "a": 233,
+   "bild": "nocturne-chelsea-1871.jpg"
+  },
+  {
+   "ab": 7,
+   "a": 234,
+   "bild": "landhaus-aussen.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 7,
+   "a": 339,
+   "bild": "bahnhof.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 7,
+   "a": 468,
+   "bild": "schlafzimmer.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 8,
+   "a": 0,
+   "bild": "old-violin-1886.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 8,
+   "a": 0,
+   "bild": "baker-street.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 8,
+   "a": 188,
+   "bild": "cabs-charing-cross-bridge.jpg"
+  },
+  {
+   "ab": 8,
+   "a": 189,
+   "bild": "zugabteil.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 8,
+   "a": 378,
+   "bild": "landhaus-innen.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 9,
+   "a": 0,
+   "bild": "pipe-and-mug.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 9,
+   "a": 0,
+   "bild": "baker-street.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 9,
+   "a": 205,
+   "bild": "parliament-fog-1900.jpg"
+  },
+  {
+   "ab": 9,
+   "a": 206,
+   "bild": "london-strasse-tag.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 9,
+   "a": 411,
+   "bild": "baker-street.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 10,
+   "a": 0,
+   "bild": "pocket-watch-1900.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 10,
+   "a": 228,
+   "bild": "charing-cross-bridge-1899.jpg"
+  },
+  {
+   "ab": 10,
+   "a": 229,
+   "bild": "landhaus-aussen.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 10,
+   "a": 457,
+   "bild": "landhaus-innen.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 11,
+   "a": 0,
+   "bild": "teapot-1879.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 11,
+   "a": 0,
+   "bild": "baker-street.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 11,
+   "a": 222,
+   "bild": "waterloo-bridge-fog.jpg"
+  },
+  {
+   "ab": 11,
+   "a": 223,
+   "bild": "zugabteil.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 11,
+   "a": 446,
+   "bild": "landhaus-aussen.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 11,
+   "a": 610,
+   "bild": "landhaus-innen.jpg",
+   "art": "raum"
+  }
+ ]
+}

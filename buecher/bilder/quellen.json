@@ -1,0 +1,322 @@
+[
+ {
+  "book": "austen-pride",
+  "file": "austen-pride/country-house-welbeck.jpg",
+  "title": "View of Welbeck Abbey (Red Book print)",
+  "author": "Humphry Repton (1752-1818)",
+  "date": "1790",
+  "licence": "PD-old-70",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:Welbeck_Abbey_-_Humphry_Repton_Red_Book_-_1790_Print.jpg",
+  "scene": "Country house park and approach, Regency landscape garden"
+ },
+ {
+  "book": "austen-pride",
+  "file": "austen-pride/carriage-party.jpg",
+  "title": "A carriage party",
+  "author": "Thomas Rowlandson (1757-1827)",
+  "date": "c. 1780-1825",
+  "licence": "PD-old-70-expired",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:A_carriage_party,_by_Thomas_Rowlandson,_watercolor,_c._1780-1825,_from_the_Digital_Commonwealth_-_commonwealth_tq57p698t.jpg",
+  "scene": "Open carriage with passengers"
+ },
+ {
+  "book": "austen-pride",
+  "file": "austen-pride/drawing-room-furniture-1809.jpg",
+  "title": "Drawing room furniture (Ackermann's Repository of Arts, vol. 1)",
+  "author": "Unknown (publ. Rudolph Ackermann)",
+  "date": "1809",
+  "licence": "PD-US",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:ARA_1809_V01_D499_Drawing_room_furniture.jpg",
+  "scene": "Regency drawing room furniture plate (Ackermann's Repository)"
+ },
+ {
+  "book": "austen-pride",
+  "file": "austen-pride/conservatory-carlton-house.jpg",
+  "title": "Carlton House, Conservatory (Ackermann's Repository of Arts)",
+  "author": "Rudolph Ackermann (publisher)",
+  "date": "1811-09-01",
+  "licence": "PD-scan (PD-old-100)",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:Carlton_House,_Conservatory,_from_Ackermann%27s_Repository_of_Arts,_1811.jpg",
+  "scene": "Regency interior: Carlton House conservatory"
+ },
+ {
+  "book": "doyle-sherlock",
+  "file": "doyle-sherlock/blackman-street-night.jpg",
+  "title": "Blackman Street, London",
+  "author": "John Atkinson Grimshaw (1836-1893)",
+  "date": "1885",
+  "licence": "PD-old-100",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:Grimshaw_John_Atkinson_Blackman_Street_London_1885_Oil_On_Canvas.jpg",
+  "scene": "Foggy London street at night, gaslight, Southwark 1885"
+ },
+ {
+  "book": "doyle-sherlock",
+  "file": "doyle-sherlock/strand-night-1899.jpg",
+  "title": "The Strand, London",
+  "author": "Arthur Edmund Grimshaw (1864-1913)",
+  "date": "1899",
+  "licence": "PD-Art",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:Arthur_E_Grimshaw_The_Strand_1899.jpg",
+  "scene": "The Strand by night, gaslight and traffic"
+ },
+ {
+  "book": "doyle-sherlock",
+  "file": "doyle-sherlock/cabs-charing-cross-bridge.jpg",
+  "title": "Wachtende rijtuigen onder de Charing Cross Bridge in Londen (waiting cabs, etching/aquatint)",
+  "author": "Willem Witsen (1860-1923)",
+  "date": "1890",
+  "licence": "CC-zero (Rijksmuseum scan; museum marks work 'Publiek domein')",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:Wachtende_rijtuigen_onder_de_Charing_Cross_Bridge_in_Londen,_RP-P-OB-25.714.jpg",
+  "scene": "Waiting cabs under Charing Cross Bridge, c. 1890"
+ },
+ {
+  "book": "doyle-sherlock",
+  "file": "doyle-sherlock/railway-station-frith.jpg",
+  "title": "The Railway Station",
+  "author": "William Powell Frith (1819-1909)",
+  "date": "1862",
+  "licence": "PD-Art",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:William_Powell_Frith_The_Railway_Station.jpg",
+  "scene": "Railway station platform (Paddington), crowd and trains"
+ },
+ {
+  "book": "doyle-sherlock",
+  "file": "doyle-sherlock/ludgate-hill-traffic.jpg",
+  "title": "Ludgate Hill - A block in the Street (London: A Pilgrimage)",
+  "author": "Gustave Doré (1832-1883)",
+  "date": "1872",
+  "licence": "PD-old",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:Gustave_Dor%C3%A9_-_Ludgate_Hill.jpg",
+  "scene": "Ludgate Hill: crowded London street with cabs and omnibuses"
+ },
+ {
+  "book": "doyle-sherlock",
+  "file": "doyle-sherlock/waterloo-bridge-fog.jpg",
+  "title": "Gezicht op Waterloo Bridge in de mist in Londen (etching/aquatint)",
+  "author": "Willem Witsen (1860-1923)",
+  "date": "c. 1890",
+  "licence": "CC-zero (Rijksmuseum scan; museum marks work 'Publiek domein')",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:Gezicht_op_Waterloo_Bridge_in_de_mist_in_Londen,_RP-P-1936-963.jpg",
+  "scene": "Waterloo Bridge in the fog"
+ },
+ {
+  "book": "austen-pride",
+  "file": "austen-pride/wivenhoe-park-1816.jpg",
+  "title": "Wivenhoe Park, Essex",
+  "author": "John Constable",
+  "date": "1816",
+  "licence": "CC0 (Wikimedia Commons: CC0)",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:John_Constable,_Wivenhoe_Park,_Essex,_1816,_NGA_1147.jpg",
+  "scene": "country house in its park, lake, cattle: Pemberley / Netherfield grounds"
+ },
+ {
+  "book": "austen-pride",
+  "file": "austen-pride/lane-near-dedham.jpg",
+  "title": "Lane near Dedham",
+  "author": "John Constable",
+  "date": "1802",
+  "licence": "Public domain (Wikimedia Commons: Public domain)",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:John_Constable_-_Lane_near_Dedham_-_Google_Art_Project.jpg",
+  "scene": "country lane: walks to Netherfield, Meryton, Lucas Lodge"
+ },
+ {
+  "book": "austen-pride",
+  "file": "austen-pride/flower-garden-1815.jpg",
+  "title": "Golding Constable's Flower Garden",
+  "author": "John Constable",
+  "date": "1815",
+  "licence": "Public domain (Wikimedia Commons: Public domain)",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:John_Constable_Golding_Constable%27s_Flower_Garden.jpg",
+  "scene": "village gardens and fields: Longbourn, Hunsford parsonage"
+ },
+ {
+  "book": "austen-pride",
+  "file": "austen-pride/chatsworth-park.jpg",
+  "title": "Chatsworth House and Park, Derbyshire",
+  "author": "attributed to William Marlow",
+  "date": "18th century (Commons: c. 1750-1770s)",
+  "licence": "Public domain (Wikimedia Commons: Public domain)",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:ChatsworthMarlow.JPG",
+  "scene": "great house in a wooded park: Pemberley (Chatsworth, Derbyshire)"
+ },
+ {
+  "book": "austen-pride",
+  "file": "austen-pride/royal-crescent-bath-1780.jpg",
+  "title": "The Royal Crescent, Bath",
+  "author": "Thomas Malton the Younger",
+  "date": "1780",
+  "licence": "Public domain (Wikimedia Commons: Public domain)",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:Royal_Crescent_Thomas_Malton_1780.jpg",
+  "scene": "Georgian town with carriages: Bath, Brighton, London visits"
+ },
+ {
+  "book": "austen-pride",
+  "file": "austen-pride/square-piano-1797.jpg",
+  "title": "Square Piano",
+  "author": "John Broadwood & Sons",
+  "date": "1797",
+  "licence": "CC0 (The Met Open Access, isPublicDomain=true)",
+  "commons_url": "https://www.metmuseum.org/art/collection/search/504241",
+  "scene": "pianoforte at Rosings / Netherfield evenings"
+ },
+ {
+  "book": "austen-pride",
+  "file": "austen-pride/pedal-harp-1800.jpg",
+  "title": "Pedal Harp",
+  "author": "unknown maker",
+  "date": "ca. 1800",
+  "licence": "CC0 (The Met Open Access, isPublicDomain=true)",
+  "commons_url": "https://www.metmuseum.org/art/collection/search/501663",
+  "scene": "Miss Bingley's / Georgiana's harp, drawing-room music"
+ },
+ {
+  "book": "austen-pride",
+  "file": "austen-pride/tea-service-1800.jpg",
+  "title": "Tea Service",
+  "author": "Anne, Peter and William Bateman (London silversmiths)",
+  "date": "c. 1790–1810",
+  "licence": "CC0 (Cleveland Museum of Art Open Access)",
+  "commons_url": "https://clevelandart.org/art/2012.290",
+  "scene": "tea after dinner, morning calls"
+ },
+ {
+  "book": "austen-pride",
+  "file": "austen-pride/inkstand-1802.jpg",
+  "title": "Inkstand",
+  "author": "John Plimmer",
+  "date": "1802",
+  "licence": "CC0 (The Met Open Access, isPublicDomain=true)",
+  "commons_url": "https://www.metmuseum.org/art/collection/search/206580",
+  "scene": "letter writing: Darcy's letter, Mr Collins, Lydia"
+ },
+ {
+  "book": "austen-pride",
+  "file": "austen-pride/folding-fan-1800.jpg",
+  "title": "Folding Fan with Representation of Birds and Flowers",
+  "author": "unknown maker",
+  "date": "late 18th–early 19th century",
+  "licence": "CC0 (The Met Open Access, isPublicDomain=true)",
+  "commons_url": "https://www.metmuseum.org/art/collection/search/209470",
+  "scene": "assembly ball at Meryton, Netherfield ball"
+ },
+ {
+  "book": "austen-pride",
+  "file": "austen-pride/bonnet-1820.jpg",
+  "title": "Bonnet",
+  "author": "unknown maker",
+  "date": "ca. 1820",
+  "licence": "CC0 (The Met Open Access, isPublicDomain=true)",
+  "commons_url": "https://www.metmuseum.org/art/collection/search/156349",
+  "scene": "Lydia's bonnet, walks to Meryton"
+ },
+ {
+  "book": "doyle-sherlock",
+  "file": "doyle-sherlock/london-bridge-moonlight.jpg",
+  "title": "London Bridge (moonlight on the Thames)",
+  "author": "John Atkinson Grimshaw",
+  "date": "c. 1880s (undated)",
+  "licence": "Public domain (Wikimedia Commons: Public domain)",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:John_atkinson_grimshaw_london_bridge_d6462312112406).jpg",
+  "scene": "Thames at night, bridge and moored barges"
+ },
+ {
+  "book": "doyle-sherlock",
+  "file": "doyle-sherlock/wet-moon-putney-1886.jpg",
+  "title": "A Wet Moon, Putney Road",
+  "author": "John Atkinson Grimshaw",
+  "date": "1886",
+  "licence": "Public domain (Wikimedia Commons: Public domain)",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_A_Wet_Moon,_Putney_Road_(1886).jpg",
+  "scene": "wet suburban road under gas lamps and moon, lone cab"
+ },
+ {
+  "book": "doyle-sherlock",
+  "file": "doyle-sherlock/thames-westminster-1880.jpg",
+  "title": "Reflections on the Thames, Westminster",
+  "author": "John Atkinson Grimshaw",
+  "date": "1880",
+  "licence": "Public domain (Wikimedia Commons: Public domain)",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:Reflections_on_the_Thames,_Westminster_-_Grimshaw,_John_Atkinson.jpg",
+  "scene": "Embankment gaslight, Westminster at night"
+ },
+ {
+  "book": "doyle-sherlock",
+  "file": "doyle-sherlock/parliament-fog-1900.jpg",
+  "title": "Houses of Parliament, London",
+  "author": "Claude Monet",
+  "date": "1900-1903",
+  "licence": "CC0 (Wikimedia Commons: CC0)",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet,_Houses_of_Parliament,_London,_1900-1903,_1933.1164,_Art_Institute_of_Chicago.jpg",
+  "scene": "London fog over Westminster"
+ },
+ {
+  "book": "doyle-sherlock",
+  "file": "doyle-sherlock/charing-cross-bridge-1899.jpg",
+  "title": "Charing Cross Bridge",
+  "author": "Claude Monet",
+  "date": "1899-1901",
+  "licence": "Public domain (Wikimedia Commons: Public domain)",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Charing_Cross_Bridge_-_Google_Art_Project.jpg",
+  "scene": "railway bridge in fog, river traffic"
+ },
+ {
+  "book": "doyle-sherlock",
+  "file": "doyle-sherlock/nocturne-chelsea-1871.jpg",
+  "title": "Nocturne: Blue and Silver - Chelsea",
+  "author": "James McNeill Whistler",
+  "date": "1871",
+  "licence": "Public domain (Wikimedia Commons: Public domain)",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:James_Abbott_McNeill_Whistler_-_Nocturne-_Blue_and_Silver_-_Chelsea_-_Google_Art_Project.jpg",
+  "scene": "Thames at dusk, quiet river night"
+ },
+ {
+  "book": "doyle-sherlock",
+  "file": "doyle-sherlock/pocket-watch-1900.jpg",
+  "title": "Pocket watch",
+  "author": "Firm of Breguet et Fils",
+  "date": "ca. 1900",
+  "licence": "CC0 (The Met Open Access, isPublicDomain=true)",
+  "commons_url": "https://www.metmuseum.org/art/collection/search/206812",
+  "scene": "Watson's watch, timetables, deductions"
+ },
+ {
+  "book": "doyle-sherlock",
+  "file": "doyle-sherlock/teapot-1879.jpg",
+  "title": "Teapot",
+  "author": "Christopher Dresser",
+  "date": "ca. 1879",
+  "licence": "CC0 (The Met Open Access, isPublicDomain=true)",
+  "commons_url": "https://www.metmuseum.org/art/collection/search/823191",
+  "scene": "Mrs Hudson's tea at Baker Street"
+ },
+ {
+  "book": "doyle-sherlock",
+  "file": "doyle-sherlock/pipe-and-newspaper-1888.jpg",
+  "title": "Table Top with Pitcher, Pipe and New York Herald",
+  "author": "William Michael Harnett",
+  "date": "1888",
+  "licence": "Public domain (Wikimedia Commons: Public domain)",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:William_Michael_Harnett_Table_Top_with_Pitcher,_Pipe_and_New_York_Herald_1888.jpeg",
+  "scene": "morning paper and pipe in the sitting room"
+ },
+ {
+  "book": "doyle-sherlock",
+  "file": "doyle-sherlock/pipe-and-mug.jpg",
+  "title": "Still-life with Pipe and Mug",
+  "author": "William Michael Harnett",
+  "date": "c. 1880s",
+  "licence": "CC0 (Wikimedia Commons: CC0)",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:%27Still-life_with_Pipe_and_Mug%27_by_William_Michael_Harnett,_Cincinnati_Art_Museum.JPG",
+  "scene": "meerschaum pipe, a three-pipe problem"
+ },
+ {
+  "book": "doyle-sherlock",
+  "file": "doyle-sherlock/old-violin-1886.jpg",
+  "title": "The Old Violin",
+  "author": "William Michael Harnett",
+  "date": "1886",
+  "licence": "CC0 (Wikimedia Commons: CC0)",
+  "commons_url": "https://commons.wikimedia.org/wiki/File:William_Michael_Harnett,_The_Old_Violin,_1886,_NGA_79531.jpg",
+  "scene": "Holmes's violin"
+ }
+]

@@ -1,0 +1,93 @@
+{
+ "austen-pride": {
+  "longbourn-wohnzimmer": [
+   "kaminfeuer"
+  ],
+  "longbourn-fruehstueck": [
+   "kaminfeuer"
+  ],
+  "longbourn-garten": [
+   "landschaft-voegel"
+  ],
+  "meryton-ballsaal": [
+   "ballsaal-stimmen"
+  ],
+  "meryton-strasse": [
+   "strasse-pferde"
+  ],
+  "netherfield-salon": [
+   "kaminfeuer"
+  ],
+  "netherfield-ballsaal": [
+   "ballsaal-stimmen"
+  ],
+  "hunsford-pfarrhaus": [
+   "kaminfeuer",
+   "landschaft-voegel"
+  ],
+  "rosings-salon": [
+   "kaminfeuer"
+  ],
+  "pemberley-aussen": [
+   "bach",
+   "landschaft-voegel"
+  ],
+  "pemberley-galerie": [
+   "kaminfeuer"
+  ],
+  "pemberley-salon": [
+   "kaminfeuer"
+  ],
+  "gasthof": [
+   "gasthaus",
+   "kaminfeuer"
+  ],
+  "london-stadthaus": [
+   "strasse-pferde"
+  ],
+  "landstrasse": [
+   "kutsche-fahrt",
+   "wind"
+  ]
+ },
+ "doyle-sherlock": {
+  "baker-street": [
+   "kaminfeuer"
+  ],
+  "london-nebel-nacht": [
+   "nebelhorn",
+   "regen-fenster"
+  ],
+  "london-strasse-tag": [
+   "strasse-pferde"
+  ],
+  "bahnhof": [
+   "bahnhof-dampf"
+  ],
+  "zugabteil": [
+   "zug-fahrt"
+  ],
+  "landhaus-innen": [
+   "kaminfeuer"
+  ],
+  "landhaus-aussen": [
+   "wind"
+  ],
+  "schlafzimmer": [
+   "kaminfeuer",
+   "regen-fenster"
+  ],
+  "themse-kai": [
+   "fluss-wasser",
+   "nebelhorn"
+  ],
+  "laden": [
+   "kaminfeuer",
+   "strasse-pferde"
+  ],
+  "east-end-gasse": [
+   "regen-fenster",
+   "nebelhorn"
+  ]
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "austen-pride": [
+  {
+   "ab": 0,
+   "a": 0,
+   "bild": "square-piano-1797.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 2,
+   "a": 0,
+   "bild": "tea-service-1800.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 4,
+   "a": 0,
+   "bild": "lane-near-dedham.jpg"
+  },
+  {
+   "ab": 6,
+   "a": 0,
+   "bild": "flower-garden-1815.jpg"
+  },
+  {
+   "ab": 9,
+   "a": 0,
+   "bild": "inkstand-1802.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 12,
+   "a": 0,
+   "bild": "folding-fan-1800.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 17,
+   "a": 0,
+   "bild": "pedal-harp-1800.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 19,
+   "a": 0,
+   "bild": "carriage-party.jpg"
+  },
+  {
+   "ab": 23,
+   "a": 0,
+   "bild": "wivenhoe-park-1816.jpg"
+  },
+  {
+   "ab": 27,
+   "a": 0,
+   "bild": "country-house-welbeck.jpg"
+  },
+  {
+   "ab": 31,
+   "a": 0,
+   "bild": "royal-crescent-bath-1780.jpg"
+  },
+  {
+   "ab": 33,
+   "a": 0,
+   "bild": "inkstand-1802.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 36,
+   "a": 0,
+   "bild": "bonnet-1820.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 40,
+   "a": 0,
+   "bild": "lane-near-dedham.jpg"
+  },
+  {
+   "ab": 42,
+   "a": 0,
+   "bild": "chatsworth-park.jpg"
+  },
+  {
+   "ab": 44,
+   "a": 0,
+   "bild": "conservatory-carlton-house.jpg"
+  },
+  {
+   "ab": 46,
+   "a": 0,
+   "bild": "tea-service-1800.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 50,
+   "a": 0,
+   "bild": "drawing-room-furniture-1809.jpg"
+  },
+  {
+   "ab": 53,
+   "a": 0,
+   "bild": "square-piano-1797.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 55,
+   "a": 0,
+   "bild": "wivenhoe-park-1816.jpg"
+  },
+  {
+   "ab": 58,
+   "a": 0,
+   "bild": "flower-garden-1815.jpg"
+  }
+ ],
+ "doyle-sherlock": [
+  {
+   "ab": 0,
+   "a": 0,
+   "bild": "pipe-and-newspaper-1888.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 0,
+   "a": 245,
+   "bild": "strand-night-1899.jpg"
+  },
+  {
+   "ab": 1,
+   "a": 0,
+   "bild": "pocket-watch-1900.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 1,
+   "a": 216,
+   "bild": "ludgate-hill-traffic.jpg"
+  },
+  {
+   "ab": 2,
+   "a": 0,
+   "bild": "teapot-1879.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 2,
+   "a": 160,
+   "bild": "blackman-street-night.jpg"
+  },
+  {
+   "ab": 3,
+   "a": 0,
+   "bild": "pipe-and-mug.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 3,
+   "a": 237,
+   "bild": "railway-station-frith.jpg"
+  },
+  {
+   "ab": 4,
+   "a": 0,
+   "bild": "old-violin-1886.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 4,
+   "a": 177,
+   "bild": "london-bridge-moonlight.jpg"
+  },
+  {
+   "ab": 5,
+   "a": 0,
+   "bild": "pocket-watch-1900.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 5,
+   "a": 232,
+   "bild": "wet-moon-putney-1886.jpg"
+  },
+  {
+   "ab": 6,
+   "a": 0,
+   "bild": "teapot-1879.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 6,
+   "a": 206,
+   "bild": "thames-westminster-1880.jpg"
+  },
+  {
+   "ab": 7,
+   "a": 0,
+   "bild": "pipe-and-newspaper-1888.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 7,
+   "a": 233,
+   "bild": "nocturne-chelsea-1871.jpg"
+  },
+  {
+   "ab": 8,
+   "a": 0,
+   "bild": "old-violin-1886.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 8,
+   "a": 188,
+   "bild": "cabs-charing-cross-bridge.jpg"
+  },
+  {
+   "ab": 9,
+   "a": 0,
+   "bild": "pipe-and-mug.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 9,
+   "a": 205,
+   "bild": "parliament-fog-1900.jpg"
+  },
+  {
+   "ab": 10,
+   "a": 0,
+   "bild": "pocket-watch-1900.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 10,
+   "a": 228,
+   "bild": "charing-cross-bridge-1899.jpg"
+  },
+  {
+   "ab": 11,
+   "a": 0,
+   "bild": "teapot-1879.jpg",
+   "art": "objekt"
+  },
+  {
+   "ab": 11,
+   "a": 222,
+   "bild": "waterloo-bridge-fog.jpg"
+  }
+ ]
+}

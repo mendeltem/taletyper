@@ -1,0 +1,671 @@
+{
+ "titel": "Pride and Prejudice, Hörspiel-Fassung (Kapitel 1 bis 3)",
+ "hinweis": "Der getippte Text bleibt der Romantext. Diese Datei sagt nur, wer spricht, wie (Emotion) und was man dabei hört. Rede-Stellen werden über ihren Anfang erkannt (rede), Geräusche über den Satzanfang (fx).",
+ "besetzung": {
+  "erzaehlerin": {
+   "stimme": "bf_isabella",
+   "hoehe": 1.0,
+   "tempo": 0.98
+  },
+  "mrs_bennet": {
+   "stimme": "bf_emma",
+   "hoehe": 1.05,
+   "tempo": 1.06
+  },
+  "mr_bennet": {
+   "stimme": "bm_george",
+   "hoehe": 0.95,
+   "tempo": 0.92
+  },
+  "elizabeth": {
+   "stimme": "bf_lily",
+   "hoehe": 1.0,
+   "tempo": 1.02
+  },
+  "kitty": {
+   "stimme": "bf_lily,bf_emma",
+   "hoehe": 1.08,
+   "tempo": 1.05
+  },
+  "lydia": {
+   "stimme": "bf_alice,bf_lily",
+   "hoehe": 1.1,
+   "tempo": 1.08
+  },
+  "bingley": {
+   "stimme": "bm_lewis",
+   "hoehe": 1.03,
+   "tempo": 1.08
+  },
+  "darcy": {
+   "stimme": "bm_daniel",
+   "hoehe": 0.92,
+   "tempo": 0.9
+  }
+ },
+ "gefuehle": {
+  "neutral": {
+   "tempo": 1.0,
+   "hoehe": 1.0,
+   "laut": 0
+  },
+  "aufgeregt": {
+   "tempo": 1.1,
+   "hoehe": 1.04,
+   "laut": 2
+  },
+  "begeistert": {
+   "tempo": 1.1,
+   "hoehe": 1.05,
+   "laut": 2
+  },
+  "ungeduldig": {
+   "tempo": 1.12,
+   "hoehe": 1.02,
+   "laut": 1
+  },
+  "draengend": {
+   "tempo": 1.06,
+   "hoehe": 1.02,
+   "laut": 1
+  },
+  "gereizt": {
+   "tempo": 1.06,
+   "hoehe": 1.03,
+   "laut": 2
+  },
+  "aergerlich": {
+   "tempo": 1.04,
+   "hoehe": 0.98,
+   "laut": 3
+  },
+  "gekraenkt": {
+   "tempo": 0.96,
+   "hoehe": 1.03,
+   "laut": 0
+  },
+  "leidend": {
+   "tempo": 0.9,
+   "hoehe": 1.02,
+   "laut": -1
+  },
+  "geschmeichelt": {
+   "tempo": 0.98,
+   "hoehe": 1.04,
+   "laut": 0
+  },
+  "sehnsuechtig": {
+   "tempo": 0.94,
+   "hoehe": 1.02,
+   "laut": -1
+  },
+  "froehlich": {
+   "tempo": 1.05,
+   "hoehe": 1.03,
+   "laut": 1
+  },
+  "trocken": {
+   "tempo": 0.95,
+   "hoehe": 0.98,
+   "laut": -1
+  },
+  "spoettisch": {
+   "tempo": 0.94,
+   "hoehe": 0.99,
+   "laut": 0
+  },
+  "kalt": {
+   "tempo": 0.9,
+   "hoehe": 0.96,
+   "laut": -1
+  }
+ },
+ "kapitel": {
+  "0": {
+   "atmo": [
+    {
+     "ab": 0,
+     "loops": [
+      "kaminfeuer"
+     ]
+    }
+   ],
+   "fx": {
+    "Mr. Bennet replied that he had not.": "zeitung",
+    "This was invitation enough.": "teetasse"
+   },
+   "rede": [
+    [
+     "My dear Mr. Bennet,\" said his lady",
+     "mrs_bennet",
+     "aufgeregt"
+    ],
+    [
+     "have you heard that Netherfield",
+     "mrs_bennet",
+     "aufgeregt"
+    ],
+    [
+     "But it is",
+     "mrs_bennet",
+     "ungeduldig"
+    ],
+    [
+     "for Mrs. Long has just been here",
+     "mrs_bennet",
+     "ungeduldig"
+    ],
+    [
+     "Do not you want to know",
+     "mrs_bennet",
+     "ungeduldig"
+    ],
+    [
+     "You want to tell me",
+     "mr_bennet",
+     "trocken"
+    ],
+    [
+     "Why, my dear, you must know",
+     "mrs_bennet",
+     "begeistert"
+    ],
+    [
+     "What is his name?",
+     "mr_bennet",
+     "trocken"
+    ],
+    [
+     "Bingley.",
+     "mrs_bennet",
+     "begeistert"
+    ],
+    [
+     "Is he married or single?",
+     "mr_bennet",
+     "trocken"
+    ],
+    [
+     "Oh! single, my dear",
+     "mrs_bennet",
+     "begeistert"
+    ],
+    [
+     "How so? how can it affect",
+     "mr_bennet",
+     "spoettisch"
+    ],
+    [
+     "My dear Mr. Bennet,\" replied his wife",
+     "mrs_bennet",
+     "gereizt"
+    ],
+    [
+     "how can you be so tiresome",
+     "mrs_bennet",
+     "gereizt"
+    ],
+    [
+     "Is that his design",
+     "mr_bennet",
+     "spoettisch"
+    ],
+    [
+     "Design! nonsense",
+     "mrs_bennet",
+     "gereizt"
+    ],
+    [
+     "I see no occasion for that",
+     "mr_bennet",
+     "spoettisch"
+    ],
+    [
+     "My dear, you flatter me",
+     "mrs_bennet",
+     "geschmeichelt"
+    ],
+    [
+     "In such cases, a woman",
+     "mr_bennet",
+     "trocken"
+    ],
+    [
+     "But, my dear, you must indeed go",
+     "mrs_bennet",
+     "draengend"
+    ],
+    [
+     "It is more than I engage for",
+     "mr_bennet",
+     "trocken"
+    ],
+    [
+     "But consider your daughters",
+     "mrs_bennet",
+     "draengend"
+    ],
+    [
+     "Indeed you must go",
+     "mrs_bennet",
+     "draengend"
+    ],
+    [
+     "You are over scrupulous",
+     "mr_bennet",
+     "spoettisch"
+    ],
+    [
+     "I dare say Mr. Bingley will be very glad",
+     "mr_bennet",
+     "spoettisch"
+    ],
+    [
+     "I desire you will do no such thing",
+     "mrs_bennet",
+     "gekraenkt"
+    ],
+    [
+     "They have none of them",
+     "mr_bennet",
+     "trocken"
+    ],
+    [
+     "they are all silly",
+     "mr_bennet",
+     "trocken"
+    ],
+    [
+     "Mr. Bennet, how can you abuse",
+     "mrs_bennet",
+     "gekraenkt"
+    ],
+    [
+     "You mistake me, my dear",
+     "mr_bennet",
+     "spoettisch"
+    ],
+    [
+     "Ah! you do not know what I suffer",
+     "mrs_bennet",
+     "leidend"
+    ],
+    [
+     "But I hope you will get over it",
+     "mr_bennet",
+     "spoettisch"
+    ],
+    [
+     "It will be no use to us",
+     "mrs_bennet",
+     "gekraenkt"
+    ],
+    [
+     "Depend upon it, my dear",
+     "mr_bennet",
+     "spoettisch"
+    ]
+   ]
+  },
+  "1": {
+   "atmo": [
+    {
+     "ab": 0,
+     "loops": [
+      "kaminfeuer"
+     ]
+    }
+   ],
+   "fx": {
+    "Mrs. Bennet deigned not to make any reply": "teetasse",
+    "\"Now, Kitty, you may cough as much as you choose,\"": "tuer-zu@nach",
+    "The girls stared at their father.": "zeitung"
+   },
+   "rede": [
+    [
+     "I hope Mr. Bingley will like it, Lizzy",
+     "mr_bennet",
+     "spoettisch"
+    ],
+    [
+     "We are not in a way to know",
+     "mrs_bennet",
+     "gekraenkt"
+    ],
+    [
+     "since we are not to visit",
+     "mrs_bennet",
+     "gekraenkt"
+    ],
+    [
+     "But you forget, mama",
+     "elizabeth",
+     "froehlich"
+    ],
+    [
+     "that we shall meet him at the assemblies",
+     "elizabeth",
+     "froehlich"
+    ],
+    [
+     "I do not believe Mrs. Long",
+     "mrs_bennet",
+     "aergerlich"
+    ],
+    [
+     "No more have I",
+     "mr_bennet",
+     "trocken"
+    ],
+    [
+     "and I am glad to find",
+     "mr_bennet",
+     "trocken"
+    ],
+    [
+     "Don't keep coughing so, Kitty",
+     "mrs_bennet",
+     "aergerlich"
+    ],
+    [
+     "Kitty has no discretion",
+     "mr_bennet",
+     "spoettisch"
+    ],
+    [
+     "she times them ill",
+     "mr_bennet",
+     "spoettisch"
+    ],
+    [
+     "I do not cough for my own amusement",
+     "kitty",
+     "gekraenkt"
+    ],
+    [
+     "When is your next ball to be, Lizzy?",
+     "kitty",
+     "neutral"
+    ],
+    [
+     "Tomorrow fortnight.",
+     "elizabeth",
+     "neutral"
+    ],
+    [
+     "Aye, so it is",
+     "mrs_bennet",
+     "aergerlich"
+    ],
+    [
+     "and Mrs. Long does not come back",
+     "mrs_bennet",
+     "aergerlich"
+    ],
+    [
+     "Then, my dear, you may have the advantage",
+     "mr_bennet",
+     "spoettisch"
+    ],
+    [
+     "Impossible, Mr. Bennet, impossible",
+     "mrs_bennet",
+     "gereizt"
+    ],
+    [
+     "I honour your circumspection",
+     "mr_bennet",
+     "spoettisch"
+    ],
+    [
+     "But if we do not venture",
+     "mr_bennet",
+     "spoettisch"
+    ],
+    [
+     "Nonsense, nonsense!",
+     "mrs_bennet",
+     "gereizt"
+    ],
+    [
+     "What can be the meaning",
+     "mr_bennet",
+     "spoettisch"
+    ],
+    [
+     "Do you consider the forms",
+     "mr_bennet",
+     "spoettisch"
+    ],
+    [
+     "What say you, Mary?",
+     "mr_bennet",
+     "spoettisch"
+    ],
+    [
+     "While Mary is adjusting her ideas",
+     "mr_bennet",
+     "trocken"
+    ],
+    [
+     "let us return to Mr. Bingley",
+     "mr_bennet",
+     "trocken"
+    ],
+    [
+     "I am sick of Mr. Bingley",
+     "mrs_bennet",
+     "gereizt"
+    ],
+    [
+     "I am sorry to hear that",
+     "mr_bennet",
+     "spoettisch"
+    ],
+    [
+     "It is very unlucky",
+     "mr_bennet",
+     "spoettisch"
+    ],
+    [
+     "How good it was in you",
+     "mrs_bennet",
+     "begeistert"
+    ],
+    [
+     "Now, Kitty, you may cough",
+     "mr_bennet",
+     "trocken"
+    ],
+    [
+     "What an excellent father you have",
+     "mrs_bennet",
+     "begeistert"
+    ],
+    [
+     "I do not know how you will ever make him amends",
+     "mrs_bennet",
+     "begeistert"
+    ],
+    [
+     "Lydia, my love",
+     "mrs_bennet",
+     "froehlich"
+    ],
+    [
+     "Oh!\" said Lydia",
+     "lydia",
+     "froehlich"
+    ],
+    [
+     "I am not afraid",
+     "lydia",
+     "froehlich"
+    ]
+   ]
+  },
+  "2": {
+   "atmo": [
+    {
+     "ab": 0,
+     "loops": [
+      "kaminfeuer"
+     ]
+    },
+    {
+     "ab": 12,
+     "loops": [
+      "landschaft-voegel"
+     ]
+    },
+    {
+     "ab": 27,
+     "loops": [
+      "ballsaal-stimmen"
+     ]
+    },
+    {
+     "ab": 83,
+     "loops": [
+      "kaminfeuer"
+     ]
+    }
+   ],
+   "fx": {
+    "In a few days Mr. Bingley returned Mr. Bennet's visit": "kutsche",
+    "An invitation to dinner was soon afterwards dispatched": "brief",
+    "And when the party entered the assembly room": "tuer-auf",
+    "She told the story however with great spirit": "lachen-gruppe",
+    "They returned therefore in good spirits to Longbourn": "kutsche",
+    "\"Oh! my dear Mr. Bennet,\" as she entered the room": "tuer-auf"
+   },
+   "rede": [
+    [
+     "If I can but see one of my daughters",
+     "mrs_bennet",
+     "sehnsuechtig"
+    ],
+    [
+     "and all the others equally well married",
+     "mrs_bennet",
+     "sehnsuechtig"
+    ],
+    [
+     "Come, Darcy",
+     "bingley",
+     "froehlich"
+    ],
+    [
+     "I must have you dance",
+     "bingley",
+     "froehlich"
+    ],
+    [
+     "I certainly shall not",
+     "darcy",
+     "kalt"
+    ],
+    [
+     "I would not be so fastidious",
+     "bingley",
+     "begeistert"
+    ],
+    [
+     "for a kingdom!",
+     "bingley",
+     "begeistert"
+    ],
+    [
+     "You are dancing with the only handsome girl",
+     "darcy",
+     "kalt"
+    ],
+    [
+     "Oh! she is the most beautiful creature",
+     "bingley",
+     "begeistert"
+    ],
+    [
+     "Do let me ask my partner",
+     "bingley",
+     "begeistert"
+    ],
+    [
+     "Which do you mean?",
+     "darcy",
+     "kalt"
+    ],
+    [
+     "She is tolerable",
+     "darcy",
+     "kalt"
+    ],
+    [
+     "You had better return to your partner",
+     "darcy",
+     "kalt"
+    ],
+    [
+     "Oh! my dear Mr. Bennet",
+     "mrs_bennet",
+     "begeistert"
+    ],
+    [
+     "we have had a most delightful evening",
+     "mrs_bennet",
+     "begeistert"
+    ],
+    [
+     "Only think of that, my dear",
+     "mrs_bennet",
+     "begeistert"
+    ],
+    [
+     "I was so vexed to see him",
+     "mrs_bennet",
+     "begeistert"
+    ],
+    [
+     "Then, the two third he danced",
+     "mrs_bennet",
+     "begeistert"
+    ],
+    [
+     "If he had had any compassion for me",
+     "mr_bennet",
+     "ungeduldig"
+    ],
+    [
+     "he would not have danced half so much",
+     "mr_bennet",
+     "ungeduldig"
+    ],
+    [
+     "Oh! my dear,\" continued",
+     "mrs_bennet",
+     "begeistert"
+    ],
+    [
+     "I am quite delighted with him",
+     "mrs_bennet",
+     "begeistert"
+    ],
+    [
+     "But I can assure you",
+     "mrs_bennet",
+     "aergerlich"
+    ],
+    [
+     "that Lizzy does not lose much",
+     "mrs_bennet",
+     "aergerlich"
+    ],
+    [
+     "Not handsome enough to dance with",
+     "mrs_bennet",
+     "aergerlich"
+    ]
+   ]
+  }
+ }
+}

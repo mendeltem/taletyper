@@ -4002,13 +4002,20 @@ function atmoWunsch() {
   for (const e of liste) if (e.ab <= BK.at.a) loops = e.loops;
   return loops;
 }
+const ATMO_EINMAL = new Set(["ballsaal-stimmen", "gasthaus"]);   // Stimmen vieler Menschen: einmal statt Dauerschleife
 function atmoUpdate() {
   const soll = new Set(atmoWunsch());
   for (const [name, a] of Object.entries(ATMO.spielt)) if (!soll.has(name)) { a.pause(); delete ATMO.spielt[name]; }
   for (const name of soll) {
     let a = ATMO.spielt[name];
-    if (!a) { a = new Audio(`${BOOK_DIR}geraeusche/${name}.ogg`); a.loop = true; a.volume = 0.16; ATMO.spielt[name] = a; }
+    const einmal = ATMO_EINMAL.has(name);
+    if (!a) { a = new Audio(`${BOOK_DIR}geraeusche/${name}.ogg`); a.loop = !einmal; a.volume = 0.16; ATMO.spielt[name] = a; }
+    if (einmal && a._fertig) continue;               // Menschenmenge: nur einmal beim Betreten der Szene (Nutzer 09.12.)
     if (a.paused) { const p = a.play(); if (p && p.catch) p.catch(() => {}); }    // vor dem ersten Tastendruck blockt der Browser: später erneut
+    if (einmal && !a._uhr) a._uhr = setTimeout(() => {           // nach ~20 s sanft aus, dann bleibt es still, bis die Szene wechselt
+      const leiser = setInterval(() => { a.volume = Math.max(0, a.volume - 0.016); if (a.volume <= 0) { clearInterval(leiser); a.pause(); a._fertig = true; } }, 300);
+    }, 20000);
+    if (einmal) a.onended = () => { a._fertig = true; };
   }
 }
 function setAtmo(on) { S.voice.atmo = on; saveStore(); renderVoice(); atmoUpdate(); toast(`${tr("Atmosphäre und Geräusche", "Atmosphere and sounds")}: ${on ? tr("an", "on") : tr("aus", "off")}`); }

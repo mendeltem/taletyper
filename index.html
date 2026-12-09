@@ -382,6 +382,7 @@ body.help-aus .kb { opacity: .28; }
 /* ---------- Statistik (Nutzer 08.12.): Tempo und Fehler über die Zeit ---------- */
 .stat-ov { position: fixed; inset: 0; z-index: 60; background: rgba(0,0,0,.55); display: grid; place-items: center; padding: 3vh 12px; }
 .stat-ov[hidden] { display: none; }
+.stat-fazit { font-size: 16px; margin: 0 0 12px; padding: 8px 12px; border-left: 4px solid var(--c2, #e76624); background: color-mix(in srgb, currentColor 6%, transparent); border-radius: 4px; }
 .comic { margin: 2px 0 8px 10px; padding: 6px; background: #fdfaf2; border: 3px solid #1d1712; border-radius: 4px; box-shadow: 4px 4px 0 #1d1712; transform: rotate(.4deg); }
 .comic[hidden] { display: none; }
 .comic img { display: block; width: 100%; aspect-ratio: 1344 / 768; object-fit: cover; border: 2px solid #1d1712; transition: opacity .5s; }
@@ -3199,14 +3200,15 @@ function gleitend(werte, n) { return werte.map((_, i) => { const s = werte.slice
 function schoeneAchse(max) { const roh = max / 4, p = Math.pow(10, Math.floor(Math.log10(roh || 1))), s = [1, 2, 5, 10].map((k) => k * p).find((k) => k >= roh) || roh; return { schritt: s, max: Math.max(s, Math.ceil(max / s) * s) }; }
 function linienGrafik(box, P, wert, o) {         // eine Größe je Grafik: Punkte je Abschnitt/Tag, dazu der gleitende Mittelwert
   const W = 960, H = 230, L = 46, Rr = 70, T = 10, B = 26, w = W - L - Rr, h = H - T - B;
-  const ys = P.map(wert), max = Math.max(...ys, o.minMax || 1), ax = schoeneAchse(max * 1.05);
-  const X = (i) => L + (P.length < 2 ? w / 2 : (i / (P.length - 1)) * w), Y = (v) => T + h - (v / ax.max) * h;
+  const ys = P.map(wert), max = Math.max(...ys, o.minMax || 1), ax = schoeneAchse(Math.min(max, o.deckel || Infinity) * 1.05);   // deckel: Ausreißer sprengen die Achse nicht (Nutzer 09.12.)
+  const X = (i) => L + (P.length < 2 ? w / 2 : (i / (P.length - 1)) * w), Y = (v) => T + h - (Math.min(v, ax.max) / ax.max) * h;
   const tag = STAT.x === "tag", glatt = tag ? ys : gleitend(ys, Math.min(10, Math.max(2, Math.round(P.length / 8))));
   let s = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${escH(o.titel)}">`;
   for (let v = 0; v <= ax.max + 1e-9; v += ax.schritt) s += `<line class="gitter" x1="${L}" x2="${L + w}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${L - 6}" y="${Y(v) + 4}" text-anchor="end">${zahl(v, ax.schritt < 1 ? 1 : 0)}</text>`;
   const xl = [0, Math.floor((P.length - 1) / 2), P.length - 1].filter((v, i, a) => a.indexOf(v) === i);
   for (const i of xl) s += `<text x="${X(i)}" y="${H - 6}" text-anchor="middle">${escH(tag ? P[i].dat.toLocaleDateString(LOC, { day: "numeric", month: "short" }) : String(i + 1))}</text>`;
-  if (!tag) for (const p of P) s += p.e === 1 ? `<circle cx="${X(p.i)}" cy="${Y(ys[p.i])}" r="3.5" fill="var(--fl)" stroke="${o.farbe}" stroke-width="1.5" opacity=".75"/>` : `<circle cx="${X(p.i)}" cy="${Y(ys[p.i])}" r="3.5" fill="${o.farbe}" opacity=".4"/>`;
+  const drueber = (v) => v > ax.max + 1e-9, dreieck = (x, f, hohl) => `<path d="M${x - 5} ${T + 7} L${x} ${T - 1} L${x + 5} ${T + 7} Z" fill="${hohl ? "var(--fl)" : f}" stroke="${f}" stroke-width="1.5" opacity=".8"/>`;
+  if (!tag) for (const p of P) s += drueber(ys[p.i]) ? dreieck(X(p.i), o.farbe, p.e === 1) : p.e === 1 ? `<circle cx="${X(p.i)}" cy="${Y(ys[p.i])}" r="3.5" fill="var(--fl)" stroke="${o.farbe}" stroke-width="1.5" opacity=".75"/>` : `<circle cx="${X(p.i)}" cy="${Y(ys[p.i])}" r="3.5" fill="${o.farbe}" opacity=".4"/>`;
   s += `<path d="${glatt.map((v, i) => (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1)).join(" ")}" fill="none" stroke="${o.farbe}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
   if (tag) for (const p of P) s += `<circle cx="${X(p.i)}" cy="${Y(ys[p.i])}" r="4.5" fill="${o.farbe}" stroke="var(--fl)" stroke-width="2"/>`;
   const lz = glatt[glatt.length - 1];
@@ -3240,20 +3242,30 @@ function statZeichnen() {
   const minuten = Object.values(S.days || {}).reduce((a, b) => a + b, 0) / 60000;
   const geschafft = alle.filter((x) => x.e === 0).length, tode = alle.filter((x) => x.e === 1).length, gruben = alle.filter((x) => x.e === 2).length;
   let h = `<div class="stat-kacheln">
+    <div class="kachel"><small>${tr(`Fehlerrate, letzte ${k} Abschnitte`, `Error rate, last ${k} passages`)}</small><b>${zahl(quoteVon(jetzt.z, jetzt.f), 1)} %</b><span>${diff(quoteVon(jetzt.z, jetzt.f), quoteVon(vorher.z, vorher.f), false, (x) => zahl(x, 1) + tr(" Punkte", " pts"))}</span></div>
     <div class="kachel"><small>${tr(`Tempo, letzte ${k} Abschnitte`, `Speed, last ${k} passages`)}</small><b>${zahl(wpmVon(jetzt.z, jetzt.ms))} WPM</b><span>${diff(wpmVon(jetzt.z, jetzt.ms), wpmVon(vorher.z, vorher.ms), true, (x) => zahl(x))}</span></div>
     <div class="kachel"><small>${tr("Anschläge pro Sekunde", "Keystrokes per second")}</small><b>${zahl(apsVon(jetzt.z, jetzt.ms), 1)}</b><span>${diff(apsVon(jetzt.z, jetzt.ms), apsVon(vorher.z, vorher.ms), true, (x) => zahl(x, 1))}</span></div>
-    <div class="kachel"><small>${tr(`Fehlerrate, letzte ${k} Abschnitte`, `Error rate, last ${k} passages`)}</small><b>${zahl(quoteVon(jetzt.z, jetzt.f), 1)} %</b><span>${diff(quoteVon(jetzt.z, jetzt.f), quoteVon(vorher.z, vorher.f), false, (x) => zahl(x, 1) + tr(" Punkte", " pts"))}</span></div>
     <div class="kachel"><small>${tr("Insgesamt", "In total")}</small><b>${geschafft} ✓</b><span>${tr(`${tode}× alle Herzen verloren · ${gruben}× in der Grube · ${zahl(minuten)} min geübt · Ø ${zahl(wpmVon(ges.z, ges.ms))} WPM`, `${tode}× all hearts lost · ${gruben}× in the pit · ${zahl(minuten)} min practised · avg ${zahl(wpmVon(ges.z, ges.ms))} WPM`)}</span></div>
   </div>
   <div class="stat-wahl">${tr("Verlauf nach", "Progress by")} <button type="button" data-statx="abschnitt" aria-pressed="${STAT.x === "abschnitt"}">${tr("Abschnitten", "passages")}</button><button type="button" data-statx="tag" aria-pressed="${STAT.x === "tag"}">${tr("Tagen", "days")}</button></div>`;
+  // Fazit in einem Satz (Nutzer 09.12.): wie sauber zuletzt, verglichen mit dem besten Block; Tempo nur als Folge
+  const q = quoteVon(jetzt.z, jetzt.f); let best = Infinity;
+  for (let i = 0; i + k <= buch.length - k; i++) { const b = summe(buch.slice(i, i + k)); best = Math.min(best, quoteVon(b.z, b.f)); }
+  const erst = summe(buch.slice(0, k)), wJetzt = wpmVon(jetzt.z, jetzt.ms), wErst = wpmVon(erst.z, erst.ms);
+  const satz1 = q <= best + 1e-9 ? tr(`Letzte ${k} Abschnitte: <b>${zahl(q, 1)} % Fehler</b> – dein bester Stand bisher.`, `Last ${k} passages: <b>${zahl(q, 1)} % errors</b> – your best so far.`)
+    : tr(`Letzte ${k} Abschnitte: <b>${zahl(q, 1)} % Fehler</b> (dein bester Block: ${zahl(best, 1)} %).`, `Last ${k} passages: <b>${zahl(q, 1)} % errors</b> (your best block: ${zahl(best, 1)} %).`);
+  const satz2 = wJetzt > wErst + 2 ? tr(` Dabei ist dein Tempo von selbst von ${zahl(wErst)} auf ${zahl(wJetzt)} WPM gestiegen.`, ` Meanwhile your speed rose by itself from ${zahl(wErst)} to ${zahl(wJetzt)} WPM.`) : "";
+  h = `<p class="stat-fazit">${satz1}${satz2}</p>` + h;
   box.innerHTML = h;
   const P = statPunkte(), tag = STAT.x === "tag";
   const erkl = tag ? tr("Ein Punkt je Tag, alle Abschnitte des Tages zusammen.", "One point per day, all passages of the day together.")
     : tr("Ein Punkt je Abschnitt (hohl: alle Herzen verloren), die Linie ist der gleitende Mittelwert.", "One dot per passage (hollow: all hearts lost); the line is the moving average.");
-  const g1 = document.createElement("div"); g1.className = "stat-grafik"; g1.innerHTML = `<h3>${tr("Tempo in WPM (Wörter pro Minute)", "Speed in WPM (words per minute)")}</h3><p>${erkl} ${tr("1 WPM = 5 Anschläge pro Minute.", "1 WPM = 5 keystrokes per minute.")}</p>`; box.append(g1);
+  // Nutzer 09.12.: Genauigkeit zuerst – Fehlerrate oben, Tempo darunter; Ausreißer über 15 % als Dreieck am oberen Rand
+  const DECKEL = 15, ueber = P.some((p) => quoteVon(p.z, p.f) > DECKEL);
+  const g2 = document.createElement("div"); g2.className = "stat-grafik"; g2.innerHTML = `<h3>${tr("Fehlerrate in %", "Error rate in %")}</h3><p>${tr("Anteil der falschen Anschläge. Weniger ist besser.", "Share of wrong keystrokes. Lower is better.")} ${erkl}${ueber ? tr(" Sehr hohe Werte stehen als ▲ am oberen Rand (meist abgebrochene Abschnitte mit wenigen Anschlägen).", " Very high values are shown as ▲ at the top (mostly broken-off passages with few keystrokes).") : ""}</p>`; box.append(g2);
+  linienGrafik(g2, P, (p) => quoteVon(p.z, p.f), { farbe: "var(--c2)", titel: tr("Fehlerrate", "Error rate"), fmt: (v) => zahl(v, 1) + " %", minMax: 2, deckel: DECKEL });
+  const g1 = document.createElement("div"); g1.className = "stat-grafik"; g1.innerHTML = `<h3>${tr("Tempo in WPM (Wörter pro Minute)", "Speed in WPM (words per minute)")}</h3><p>${tr("Kein Ziel, nur zum Zusehen: es steigt von selbst, wenn du sauber tippst.", "Not a goal, just to watch: it rises by itself when you type cleanly.")} ${tr("1 WPM = 5 Anschläge pro Minute.", "1 WPM = 5 keystrokes per minute.")}</p>`; box.append(g1);
   linienGrafik(g1, P, (p) => wpmVon(p.z, p.ms), { farbe: "var(--c1)", titel: "WPM", fmt: (v) => zahl(v) + " WPM", minMax: 10 });
-  const g2 = document.createElement("div"); g2.className = "stat-grafik"; g2.innerHTML = `<h3>${tr("Fehlerrate in %", "Error rate in %")}</h3><p>${tr("Anteil der falschen Anschläge. Weniger ist besser.", "Share of wrong keystrokes. Lower is better.")}</p>`; box.append(g2);
-  linienGrafik(g2, P, (p) => quoteVon(p.z, p.f), { farbe: "var(--c2)", titel: tr("Fehlerrate", "Error rate"), fmt: (v) => zahl(v, 1) + " %", minMax: 2 });
   const fz = Object.entries(S.fehlerZahl || {}).sort((a, b) => b[1] - a[1]).slice(0, 10);
   if (fz.length) {
     const g3 = document.createElement("div"); g3.className = "stat-grafik";

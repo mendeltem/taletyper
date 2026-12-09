@@ -393,6 +393,7 @@ body.mit-comic .stage > * { grid-column: 1; }
 body.mit-comic .stage > .stage-head, body.mit-comic .stage > .etappen-box, body.mit-comic .stage > .live { grid-column: 1 / -1; }
 body.mit-comic .stage > .comic { grid-column: 2; grid-row: 3 / span 6; align-self: start; }
 body.grube .comic { display: none; }
+body.grube #herzen { display: none; }   /* Nutzer 09.12.: in der Grube führt schon ein Fehler zurück an den Anfang, Herzen wären irreführend */
 @media (max-width: 900px) { body.mit-comic .stage { grid-template-columns: minmax(0, 1fr); } body.mit-comic .stage > .comic { grid-column: 1; grid-row: auto; margin: 0 0 8px; transform: none; } }
 .figuren { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; } .figuren figure { margin: 0; } .figuren img { width: 100%; height: auto; border-radius: 6px; display: block; } .figuren figcaption { font-size: 13px; margin-top: 4px; } .figuren figcaption span { display: block; opacity: .8; }
 .stat-box { --c1: #257de0; --c2: #f47230; --fl: #ffffff; --t1: #191919; --t2: #666666; --gr: #e6e6e6;

@@ -393,7 +393,8 @@ body.mit-comic .stage > * { grid-column: 1; }
 body.mit-comic .stage > .stage-head, body.mit-comic .stage > .etappen-box, body.mit-comic .stage > .live { grid-column: 1 / -1; }
 body.mit-comic .stage > .comic { grid-column: 2; grid-row: 3 / span 6; align-self: start; }
 body.grube .comic { display: none; }
-body.grube #herzen { display: none; }   /* Nutzer 09.12.: in der Grube führt schon ein Fehler zurück an den Anfang, Herzen wären irreführend */
+body.grube #herzen { display: none; }
+.grube-tipp { display: block; margin-top: 6px; font-size: 16px; color: #f6ead0; opacity: 1; } .grube-tipp kbd { font: 600 14px var(--font-mono); padding: 0 6px; border: 1px solid currentColor; border-radius: 4px; }   /* Nutzer 09.12.: in der Grube führt schon ein Fehler zurück an den Anfang, Herzen wären irreführend */
 @media (max-width: 900px) { body.mit-comic .stage { grid-template-columns: minmax(0, 1fr); } body.mit-comic .stage > .comic { grid-column: 1; grid-row: auto; margin: 0 0 8px; transform: none; } }
 .figuren { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; } .figuren figure { margin: 0; } .figuren img { width: 100%; height: auto; border-radius: 6px; display: block; } .figuren figcaption { font-size: 13px; margin-top: 4px; } .figuren figcaption span { display: block; opacity: .8; }
 .stat-box { --c1: #257de0; --c2: #f47230; --fl: #ffffff; --t1: #191919; --t2: #666666; --gr: #e6e6e6;
@@ -2104,6 +2105,22 @@ function keysForChar(ch) {
   const shiftId = m.altgr ? "AGR" : m.shift ? (m.key.left ? "RS" : "LS") : null;
   return { ids: [m.key.id], finger: m.key.f, shift: shiftId, hold: !!m.hold, altgr: !!m.altgr, label: m.key.l };
 }
+// Erklärt einen Tippfehler: was getippt wurde, welcher Finger die richtige Taste hat und wohin er von der Grundstellung geht
+function tastenWeg(soll, ist) {
+  const zeig = (c) => (c === " " ? tr("Leertaste", "space") : c);
+  const a = keysForChar(soll); if (!a) return "";
+  let wohin = "";
+  const k = CHARMAP[soll] && CHARMAP[soll].key, heim = { lp: "a", lr: "s", lm: "d", li: "f", ri: "j", rm: "k", rr: "l" }[a.finger], h = heim && CHARMAP[heim] && CHARMAP[heim].key;
+  if (k && h && k !== h) {
+    const dy = k.cy - h.cy, dx = k.cx - h.cx, teile = [];
+    if (dy < -10) teile.push(tr("nach oben", "up")); else if (dy > 10) teile.push(tr("nach unten", "down"));
+    if (/i$/.test(a.finger) && Math.abs(dx) > 20 && (a.finger === "li") === (dx > 0)) teile.push(tr("nach innen", "inwards"));
+    wohin = teile.length ? ", " + teile.join(tr(" und ", " and ")) : "";
+  } else if (k && h) wohin = tr(", auf der Grundstellung", ", on the home row");
+  const shift = a.altgr ? tr(" + Alt Gr", " + Alt Gr") : a.shift && !a.hold ? tr(` + Shift ${a.shift === "RS" ? "rechts" : "links"}`, ` + ${a.shift === "RS" ? "right" : "left"} Shift`) : "";
+  return tr(`Du hast <kbd>${escH(zeig(ist))}</kbd> statt <kbd>${escH(zeig(soll))}</kbd> getippt – <b>${escH(zeig(soll))}</b> ist ${FINGERS[a.finger].name}${wohin}${shift}.`,
+    `You typed <kbd>${escH(zeig(ist))}</kbd> instead of <kbd>${escH(zeig(soll))}</kbd> – <b>${escH(zeig(soll))}</b> is the ${FINGERS[a.finger].name}${wohin}${shift}.`);
+}
 function flash(id, cls) {
   const g = KEYEL[id]; if (!g) return;
   g.classList.remove("hit", "miss"); void g.getBBox; g.classList.add(cls);
@@ -2281,9 +2298,13 @@ function handleChar(ch) {
     textBox.classList.remove("shake"); void textBox.offsetWidth; textBox.classList.add("shake");
     if (R.uebung && R.uebung.grube) {           // Grube: jeder Fehler – abgerutscht, wieder von unten (Nutzer 08.12.)
       const u = R.uebung, weit = Math.min(10, R.text.slice(0, R.pos).split(" ").length - 1);
+      u.rutscher = (u.rutscher || 0) + 1;
       BK.uebung = u; newRound(); BK.uebung = null; R.wartet = true;
       grubeRutsch();
-      $("#satzInfo").innerHTML = tr(`<b class="retry">Abgerutscht${weit ? ` nach ${weit} von 10` : ""}!</b> Wieder ganz unten, noch einmal von vorn.`, `<b class="retry">You slipped${weit ? ` after ${weit} of 10` : ""}!</b> Back at the bottom, start again.`);
+      // ab dem 3. Abrutscher (Nutzer 09.12.): sagen, welche Taste daneben ging und mit welchem Finger die richtige liegt; die Regel bleibt
+      const weg = u.rutscher >= 3 ? tastenWeg(target, ch) : "";
+      $("#satzInfo").innerHTML = tr(`<b class="retry">Abgerutscht${weit ? ` nach ${weit} von 10` : ""}!</b> Wieder ganz unten, noch einmal von vorn.`, `<b class="retry">You slipped${weit ? ` after ${weit} of 10` : ""}!</b> Back at the bottom, start again.`) +
+        (weg ? `<span class="grube-tipp">💡 ${weg}</span>` : "");
       return;
     }
     // Zu viele Fehler: Standard ist sofort von vorn (abschaltbar in den Einstellungen)

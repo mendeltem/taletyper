@@ -1,0 +1,94 @@
+{
+ "austen-pride": [
+  {
+   "id": "elizabeth",
+   "name": "Elizabeth Bennet",
+   "de": "Die zweitälteste Tochter, lebhaft und schlagfertig.",
+   "en": "The second daughter, lively and quick-witted."
+  },
+  {
+   "id": "jane",
+   "name": "Jane Bennet",
+   "de": "Die älteste Tochter, sanft und die Schönste.",
+   "en": "The eldest daughter, gentle and the beauty."
+  },
+  {
+   "id": "mrsbennet",
+   "name": "Mrs. Bennet",
+   "de": "Die Mutter, nervös, will die Töchter verheiraten.",
+   "en": "The mother, nervous, wants her daughters married."
+  },
+  {
+   "id": "mrbennet",
+   "name": "Mr. Bennet",
+   "de": "Der Vater, trocken und spöttisch, liebt seine Bibliothek.",
+   "en": "The father, dry and ironic, loves his library."
+  },
+  {
+   "id": "lydia",
+   "name": "Lydia Bennet",
+   "de": "Die Jüngste, 15, wild und kokett.",
+   "en": "The youngest, 15, wild and flirtatious."
+  },
+  {
+   "id": "kitty",
+   "name": "Kitty Bennet",
+   "de": "Die Vierte, 17, folgt Lydia überallhin.",
+   "en": "The fourth, 17, follows Lydia everywhere."
+  },
+  {
+   "id": "mary",
+   "name": "Mary Bennet",
+   "de": "Die Dritte, ernst und belesen.",
+   "en": "The third, serious and bookish."
+  },
+  {
+   "id": "charlotte",
+   "name": "Charlotte Lucas",
+   "de": "Elizabeths Freundin, vernünftig und praktisch.",
+   "en": "Elizabeth's friend, sensible and practical."
+  },
+  {
+   "id": "missbingley",
+   "name": "Caroline Bingley",
+   "de": "Bingleys Schwester, stolz und herablassend.",
+   "en": "Bingley's sister, proud and condescending."
+  },
+  {
+   "id": "ladycatherine",
+   "name": "Lady Catherine de Bourgh",
+   "de": "Darcys Tante, herrisch und reich.",
+   "en": "Darcy's aunt, overbearing and rich."
+  },
+  {
+   "id": "darcy",
+   "name": "Mr. Darcy",
+   "de": "Reicher Gutsherr von Pemberley, stolz und verschlossen.",
+   "en": "Rich master of Pemberley, proud and reserved."
+  },
+  {
+   "id": "bingley",
+   "name": "Mr. Bingley",
+   "de": "Mieter von Netherfield, freundlich und heiter.",
+   "en": "Tenant of Netherfield, friendly and cheerful."
+  },
+  {
+   "id": "collins",
+   "name": "Mr. Collins",
+   "de": "Pfarrer und Erbe von Longbourn, steif und unterwürfig.",
+   "en": "Clergyman and heir of Longbourn, stiff and servile."
+  },
+  {
+   "id": "wickham",
+   "name": "Mr. Wickham",
+   "de": "Offizier, charmant und nicht ehrlich.",
+   "en": "Officer, charming and not honest."
+  },
+  {
+   "id": "gardiner",
+   "name": "Mr. Gardiner",
+   "de": "Mrs. Bennets Bruder, Kaufmann in London, klug und freundlich.",
+   "en": "Mrs. Bennet's brother, a London merchant, wise and kind."
+  }
+ ]
+}

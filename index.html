@@ -382,6 +382,7 @@ body.help-aus .kb { opacity: .28; }
 /* ---------- Statistik (Nutzer 08.12.): Tempo und Fehler über die Zeit ---------- */
 .stat-ov { position: fixed; inset: 0; z-index: 60; background: rgba(0,0,0,.55); display: grid; place-items: center; padding: 3vh 12px; }
 .stat-ov[hidden] { display: none; }
+.figuren { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; } .figuren figure { margin: 0; } .figuren img { width: 100%; height: auto; border-radius: 6px; display: block; } .figuren figcaption { font-size: 13px; margin-top: 4px; } .figuren figcaption span { display: block; opacity: .8; }
 .stat-box { --c1: #257de0; --c2: #f47230; --fl: #ffffff; --t1: #191919; --t2: #666666; --gr: #e6e6e6;
   background: var(--fl); color: var(--t1); width: min(1000px, 100%); max-height: 94vh; overflow: auto; border-radius: 14px; padding: 18px 22px 22px; box-shadow: 0 20px 60px rgba(0,0,0,.45); font-family: system-ui, sans-serif; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .stat-box { --gut: #3ccf55; --schlecht: #eb6263; --c1: #338ced; --c2: #e76624; --fl: #191919; --t1: #efefef; --t2: #9c9c9c; --gr: #333; } }
@@ -580,6 +581,7 @@ body:not(.in-book) .nochmal-row { display: none; }
       <a class="switch" href="https://mendeltem.github.io/defy-tipptrainer/klassisch/" title="Für Anfänger: erst lernen, wo die Buchstaben liegen">⌨ Tasten lernen</a>
       <a class="switch" id="btnBooksTop" href="#" data-buch>Hauptmenü</a>
       <button type="button" class="settings-btn" id="btnStatistik" aria-haspopup="dialog">📈 Statistik</button>
+      <button type="button" class="settings-btn" id="btnFiguren" aria-haspopup="dialog" hidden>👥 Figuren</button>
       <button type="button" class="settings-btn" id="btnSettings" aria-expanded="false" aria-controls="sidePanels">Einstellungen</button>
     </div>
     <div class="today">
@@ -879,7 +881,7 @@ function setUi(l) { if (l === UI) return; try { localStorage.setItem(UI_KEY, l);
 // Feste Texte der Seite (HTML oben) auf Englisch: Textknoten und Beschriftungen werden beim Start einmal ersetzt.
 const STATIC_EN = {
   "Zehn-Finger-Hörspiel · QWERTZ": "Touch typing with audio drama", "Bücher wählen (Esc, dann U)": "Choose a book (Esc, then U)", "Hauptmenü": "Main menu", "Zurück ins Buch": "Back to the book",
-  "Sprache der Seite": "Page language", "Einstellungen": "Settings", "Fortschritt sichern": "Save progress", "Eigener Text": "Your own text", "Leiser Ton bei Fehlern und beim Neustart": "Soft sound on errors and on restart", "Gegenstände der Zeit am Rand zeigen": "Show period objects at the edges", "Holzrahmen und Vertäfelung": "Wooden frames and panelling", "⌨ Tasten lernen": "⌨ Learn the keys", "📈 Statistik": "📈 Statistics", "Anschläge pro Sekunde": "Keystrokes per second", "🎯 Fehler üben": "🎯 Practise mistakes", "Für Anfänger: erst lernen, wo die Buchstaben liegen": "For beginners: first learn where the letters are", "Neu beim Zehn-Finger-Schreiben? Lerne im Tastatur-Trainer erst, wo die Buchstaben liegen, dann geht es hier mit den Geschichten weiter.": "New to touch typing? First learn where the letters are in the keyboard trainer, then come back for the stories.", "Auf Deutsch (↓)": "In German (↓)", "Bei zu vielen Fehlern sofort von vorn": "Start over at once after too many errors", "Fortschritt laden": "Load progress",
+  "Sprache der Seite": "Page language", "Einstellungen": "Settings", "Fortschritt sichern": "Save progress", "Eigener Text": "Your own text", "Leiser Ton bei Fehlern und beim Neustart": "Soft sound on errors and on restart", "Gegenstände der Zeit am Rand zeigen": "Show period objects at the edges", "Holzrahmen und Vertäfelung": "Wooden frames and panelling", "⌨ Tasten lernen": "⌨ Learn the keys", "📈 Statistik": "📈 Statistics", "👥 Figuren": "👥 Characters", "Anschläge pro Sekunde": "Keystrokes per second", "🎯 Fehler üben": "🎯 Practise mistakes", "Für Anfänger: erst lernen, wo die Buchstaben liegen": "For beginners: first learn where the letters are", "Neu beim Zehn-Finger-Schreiben? Lerne im Tastatur-Trainer erst, wo die Buchstaben liegen, dann geht es hier mit den Geschichten weiter.": "New to touch typing? First learn where the letters are in the keyboard trainer, then come back for the stories.", "Auf Deutsch (↓)": "In German (↓)", "Bei zu vielen Fehlern sofort von vorn": "Start over at once after too many errors", "Fortschritt laden": "Load progress",
   "Lädt eine kleine Datei mit deinem Lesestand herunter. Wird der Browser gelöscht, spielst du sie hier wieder ein.": "Downloads a small file with your reading position. If the browser data gets deleted, load it here again.", "Heute geübt:": "Practised today:", "von 15 Minuten": "of 15 minutes", "Stufen": "Levels",
   "Übung": "Exercise", "Übungstext": "Exercise text", "Fehler": "Errors", "Genauigkeit": "Accuracy", "Fehlerfreie Sätze": "Error-free sentences",
   "Anschläge pro Minute": "Keystrokes per minute", "Fortschritt": "Progress", "Esc: Menü und Pause": "Esc: menu and pause", "Enter: Abschnitt neu": "Enter: restart passage", "▶ Abschnitt noch einmal anhören": "▶ Listen to the passage again",
@@ -3125,6 +3127,24 @@ const STAT = { x: "abschnitt" };
 const wpmVon = (z, ms) => (z / 5) / (ms / 60000), apsVon = (z, ms) => z / (ms / 1000), quoteVon = (z, f) => (z + f ? (f / (z + f)) * 100 : 0);
 const zahl = (x, n = 0) => x.toLocaleString(LOC, { maximumFractionDigits: n, minimumFractionDigits: n });
 function statOeffnen() { STAT.zuvor = document.activeElement; $("#statOv").hidden = false; statZeichnen(); $("#statZu").focus(); }
+// Figurengalerie (Nutzer 09.12.): die Hauptfiguren eines Buchs, einmal gemalt; nach ihnen sind die Gesprächsbilder gemalt
+const FIGUREN = { liste: null };
+function figurenLaden(fertig) {
+  if (FIGUREN.liste) return fertig && fertig();
+  fetch(BOOK_DIR + "bilder/figuren.json").then((r) => (r.ok ? r.json() : {})).then((j) => { FIGUREN.liste = j || {}; figurenKnopf(); fertig && fertig(); }, () => {});
+}
+function figurenBuch() { return inBook() && BK.cur ? basisId(BK.cur.id) : Object.keys(FIGUREN.liste || {})[0]; }
+function figurenKnopf() { const b = $("#btnFiguren"); if (b) b.hidden = !((FIGUREN.liste || {})[figurenBuch()] || []).length; }
+function figurenOeffnen() {
+  figurenLaden(() => {
+    const bid = figurenBuch(), l = (FIGUREN.liste || {})[bid] || [];
+    STAT.zuvor = document.activeElement; $("#statOv").hidden = false;
+    $("#statTitel").textContent = tr("Die Figuren", "The characters"); $("#statZu").textContent = tr("Schließen", "Close");
+    $("#statInhalt").innerHTML = `<p class="stat-hinweis">${tr("Jede Hauptfigur ist einmal gemalt; nach diesen Bildern entstehen die Bilder der Gespräche.", "Each main character is painted once; the pictures of the conversations are painted from these.")}</p>` +
+      `<div class="figuren">${l.map((f) => `<figure><img src="${BOOK_DIR}bilder/${bid}/figuren/${f.id}.jpg" alt="${escH(f.name)}" loading="lazy" width="192" height="256"><figcaption><b>${escH(f.name)}</b><span>${escH(tr(f.de, f.en))}</span></figcaption></figure>`).join("")}</div>`;
+    $("#statZu").focus();
+  });
+}
 function statSchliessen() { $("#statOv").hidden = true; if (STAT.zuvor && STAT.zuvor.focus) STAT.zuvor.focus(); }
 function statPunkte() {
   const v = (S.verlauf || []).filter((x) => x.e <= 1);
@@ -3379,7 +3399,7 @@ function closeBooks(quiet) {
   if (!quiet) jump(".stage");
 }
 // Szenenbild je Kapitel: buecher/bilder/index.json {buch: [{ab: kapitel, bild}]}
-const BILDER = { liste: null }, ORT_TON = { liste: null };   // ORT_TON: Geräusche je Schauplatz
+const BILDER = { liste: null, gespraeche: null }, ORT_TON = { liste: null };   // ORT_TON: Geräusche je Schauplatz
 // Übersetzung: je Buch einmal laden; Knopf oder Pfeil nach unten blendet sie ein und aus
 const UEB = {};
 function uebersUpdate() {
@@ -3407,6 +3427,7 @@ function szeneUpdate() {
   if (BILDER.liste === null) {
     BILDER.liste = {};
     fetch(BOOK_DIR + "bilder/index.json").then((r) => (r.ok ? r.json() : {})).then((j) => { BILDER.liste = j || {}; szeneUpdate(); }, () => {});
+    fetch(BOOK_DIR + "bilder/gespraeche.json").then((r) => (r.ok ? r.json() : {})).then((j) => { BILDER.gespraeche = j || {}; szeneUpdate(); }, () => {});
     return;
   }
   const l = BILDER.liste[basisId(BK.cur.id)]; let bild = null, objekt = false;
@@ -3415,6 +3436,9 @@ function szeneUpdate() {
   const ort = bild ? bild.replace(/\.jpg$/, "") : null;
   dingeUpdate(ort);
   if (BILDER.ort !== ort) { const alt = BILDER.ort; BILDER.ort = ort; atmoUpdate(); if (alt && ort && !objekt) tuerTon(alt, ort); }
+  // Gesprächsbild (Nutzer 09.12.): solange ein Gespräch läuft, zeigt es die beteiligten Figuren; Geräusche bleiben die des Schauplatzes
+  const gs = ((BILDER.gespraeche || {})[basisId(BK.cur.id)] || []).find((g) => g.k === BK.at.k && g.von <= BK.at.a && BK.at.a <= g.bis);
+  if (gs) { bild = gs.bild; el.classList.remove("objekt"); }
   if (!bild) { el.classList.remove("an"); return; }
   const url = `${BOOK_DIR}bilder/${basisId(BK.cur.id)}/${bild}`;
   if (el.dataset.bild === url) { el.classList.add("an"); return; }
@@ -4051,6 +4075,8 @@ $("#btnOwn").addEventListener("click", (e) => {
 });
 // Knopf: den aktuellen Abschnitt noch einmal hören (Aufnahmen), danach gleich weitertippen
 $("#btnStatistik").addEventListener("click", (e) => { e.currentTarget.blur(); statOeffnen(); });
+$("#btnFiguren").addEventListener("click", (e) => { e.currentTarget.blur(); figurenOeffnen(); });
+figurenLaden();
 $("#statZu").addEventListener("click", statSchliessen);
 $("#statOv").addEventListener("click", (e) => { if (e.target.id === "statOv") statSchliessen(); const b = e.target.closest("[data-statx]"); if (b) { STAT.x = b.dataset.statx; statZeichnen(); } });
 window.addEventListener("keydown", (e) => { if ($("#statOv").hidden) return; if (e.key === "Escape") statSchliessen(); if (e.key !== "Tab" && !e.target.closest("#statOv button, #statOv summary")) e.preventDefault(); e.stopImmediatePropagation(); }, true);   // offen: das Spiel bekommt keine Tasten

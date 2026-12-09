@@ -924,6 +924,2177 @@
     "kitty"
    ],
    "titel": "Klage um Brightons Abreise"
+  },
+  {
+   "k": 40,
+   "von": 44,
+   "bis": 83,
+   "bild": "gespraeche/k40-a44.jpg",
+   "figuren": [
+    "elizabeth",
+    "mrbennet"
+   ],
+   "titel": "Elizabeth bittet Vater wegen Lydia"
+  },
+  {
+   "k": 40,
+   "von": 120,
+   "bis": 145,
+   "bild": "gespraeche/k40-a120.jpg",
+   "figuren": [
+    "elizabeth",
+    "wickham"
+   ],
+   "titel": "Wickhams Unruhe bei Elizabeths Worten"
+  },
+  {
+   "k": 42,
+   "von": 47,
+   "bis": 79,
+   "bild": "gespraeche/k42-a47.jpg",
+   "figuren": [
+    "elizabeth",
+    "gardiner",
+    "mrsbennet"
+   ],
+   "titel": "Die Haushälterin lobt Mr. Darcy"
+  },
+  {
+   "k": 42,
+   "von": 83,
+   "bis": 92,
+   "bild": "gespraeche/k42-a83.jpg",
+   "figuren": [
+    "elizabeth",
+    "gardiner"
+   ],
+   "titel": "Elizabeth staunt über Darcys Lob"
+  },
+  {
+   "k": 42,
+   "von": 98,
+   "bis": 106,
+   "bild": "gespraeche/k42-a98.jpg",
+   "figuren": [
+    "elizabeth",
+    "gardiner"
+   ],
+   "titel": "Zweifel auf der großen Treppe"
+  },
+  {
+   "k": 42,
+   "von": 110,
+   "bis": 114,
+   "bild": "gespraeche/k42-a110.jpg",
+   "figuren": [
+    "elizabeth"
+   ],
+   "titel": "Elizabeth im neuen Zimmer von Pemberley"
+  },
+  {
+   "k": 42,
+   "von": 249,
+   "bis": 254,
+   "bild": "gespraeche/k42-a249.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy"
+   ],
+   "titel": "Ein unerwartetes Wiedersehen in Pemberley"
+  },
+  {
+   "k": 42,
+   "von": 277,
+   "bis": 299,
+   "bild": "gespraeche/k42-a277.jpg",
+   "figuren": [
+    "elizabeth",
+    "gardiner"
+   ],
+   "titel": "Im Wagen nach Pemberley"
+  },
+  {
+   "k": 44,
+   "von": 98,
+   "bis": 103,
+   "bild": "gespraeche/k44-a98.jpg",
+   "figuren": [
+    "missbingley",
+    "darcy",
+    "elizabeth"
+   ],
+   "titel": "Miss Bingley neckt Darcy wegen Elizabeth"
+  },
+  {
+   "k": 45,
+   "von": 34,
+   "bis": 82,
+   "bild": "gespraeche/k45-a34.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy"
+   ],
+   "titel": "Elizabeth eilt mit dem Brief davon"
+  },
+  {
+   "k": 45,
+   "von": 87,
+   "bis": 92,
+   "bild": "gespraeche/k45-a87.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy"
+   ],
+   "titel": "Darcy tröstet die erschütterte Elizabeth"
+  },
+  {
+   "k": 45,
+   "von": 96,
+   "bis": 122,
+   "bild": "gespraeche/k45-a96.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy"
+   ],
+   "titel": "Lydias Flucht und Darcys Entsetzen"
+  },
+  {
+   "k": 45,
+   "von": 135,
+   "bis": 144,
+   "bild": "gespraeche/k45-a135.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy"
+   ],
+   "titel": "Darcys Anteilnahme im Gasthof"
+  },
+  {
+   "k": 45,
+   "von": 184,
+   "bis": 190,
+   "bild": "gespraeche/k45-a184.jpg",
+   "figuren": [
+    "elizabeth",
+    "gardiner"
+   ],
+   "titel": "Aufbruch vom Gasthof in Lambton"
+  },
+  {
+   "k": 46,
+   "von": 0,
+   "bis": 87,
+   "bild": "gespraeche/k46-a0.jpg",
+   "figuren": [
+    "elizabeth",
+    "gardiner"
+   ],
+   "titel": "Elizabeth hofft im Gespräch mit dem Onkel"
+  },
+  {
+   "k": 46,
+   "von": 101,
+   "bis": 118,
+   "bild": "gespraeche/k46-a101.jpg",
+   "figuren": [
+    "elizabeth",
+    "jane"
+   ],
+   "titel": "Wiedersehen in London"
+  },
+  {
+   "k": 46,
+   "von": 145,
+   "bis": 163,
+   "bild": "gespraeche/k46-a145.jpg",
+   "figuren": [
+    "mrsbennet",
+    "gardiner"
+   ],
+   "titel": "Mrs. Bennet fleht Mr. Gardiner an"
+  },
+  {
+   "k": 46,
+   "von": 188,
+   "bis": 279,
+   "bild": "gespraeche/k46-a188.jpg",
+   "figuren": [
+    "elizabeth",
+    "jane"
+   ],
+   "titel": "Jane zeigt Elizabeth Lydias Brief"
+  },
+  {
+   "k": 47,
+   "von": 111,
+   "bis": 138,
+   "bild": "gespraeche/k47-a111.jpg",
+   "figuren": [
+    "mrbennet",
+    "elizabeth",
+    "kitty"
+   ],
+   "titel": "Tee mit Mr. Bennet in Longbourn"
+  },
+  {
+   "k": 48,
+   "von": 2,
+   "bis": 7,
+   "bild": "gespraeche/k48-a2.jpg",
+   "figuren": [
+    "elizabeth",
+    "jane"
+   ],
+   "titel": "Hill bringt Nachricht vom Express"
+  },
+  {
+   "k": 48,
+   "von": 16,
+   "bis": 111,
+   "bild": "gespraeche/k48-a16.jpg",
+   "figuren": [
+    "elizabeth",
+    "jane",
+    "mrbennet"
+   ],
+   "titel": "Der Brief vom Onkel im Garten"
+  },
+  {
+   "k": 48,
+   "von": 115,
+   "bis": 117,
+   "bild": "gespraeche/k48-a115.jpg",
+   "figuren": [
+    "elizabeth",
+    "jane",
+    "mrbennet"
+   ],
+   "titel": "Im Arbeitszimmer des Vaters"
+  },
+  {
+   "k": 48,
+   "von": 127,
+   "bis": 150,
+   "bild": "gespraeche/k48-a127.jpg",
+   "figuren": [
+    "mrsbennet",
+    "jane",
+    "kitty"
+   ],
+   "titel": "Mrs. Bennet in freudiger Aufregung"
+  },
+  {
+   "k": 49,
+   "von": 47,
+   "bis": 54,
+   "bild": "gespraeche/k49-a47.jpg",
+   "figuren": [
+    "mrsbennet",
+    "mrbennet"
+   ],
+   "titel": "Mr. Bennet verweigert den Empfang"
+  },
+  {
+   "k": 50,
+   "von": 46,
+   "bis": 69,
+   "bild": "gespraeche/k50-a46.jpg",
+   "figuren": [
+    "lydia",
+    "mrsbennet",
+    "elizabeth"
+   ],
+   "titel": "Lydias Hochmut im Frühstückszimmer"
+  },
+  {
+   "k": 50,
+   "von": 84,
+   "bis": 123,
+   "bild": "gespraeche/k50-a84.jpg",
+   "figuren": [
+    "lydia",
+    "elizabeth",
+    "jane"
+   ],
+   "titel": "Lydias Geheimnis über die Hochzeit"
+  },
+  {
+   "k": 51,
+   "von": 151,
+   "bis": 209,
+   "bild": "gespraeche/k51-a151.jpg",
+   "figuren": [
+    "elizabeth",
+    "wickham"
+   ],
+   "titel": "Wickham und Elizabeth vor dem Haus"
+  },
+  {
+   "k": 52,
+   "von": 5,
+   "bis": 27,
+   "bild": "gespraeche/k52-a5.jpg",
+   "figuren": [
+    "mrsbennet",
+    "elizabeth",
+    "mrbennet"
+   ],
+   "titel": "Mrs. Bennets Kummer nach Lydias Abschied"
+  },
+  {
+   "k": 52,
+   "von": 34,
+   "bis": 55,
+   "bild": "gespraeche/k52-a34.jpg",
+   "figuren": [
+    "mrsbennet",
+    "jane",
+    "elizabeth"
+   ],
+   "titel": "Bingleys Rückkehr beunruhigt Jane"
+  },
+  {
+   "k": 52,
+   "von": 67,
+   "bis": 87,
+   "bild": "gespraeche/k52-a67.jpg",
+   "figuren": [
+    "jane",
+    "elizabeth"
+   ],
+   "titel": "Jane und Elizabeth im Gespräch"
+  },
+  {
+   "k": 52,
+   "von": 97,
+   "bis": 104,
+   "bild": "gespraeche/k52-a97.jpg",
+   "figuren": [
+    "kitty",
+    "mrsbennet",
+    "elizabeth"
+   ],
+   "titel": "Mr. Darcy am Fenster"
+  },
+  {
+   "k": 52,
+   "von": 150,
+   "bis": 166,
+   "bild": "gespraeche/k52-a150.jpg",
+   "figuren": [
+    "mrsbennet",
+    "bingley",
+    "elizabeth"
+   ],
+   "titel": "Mrs. Bennet empfängt Mr. Bingley"
+  },
+  {
+   "k": 53,
+   "von": 3,
+   "bis": 19,
+   "bild": "gespraeche/k53-a3.jpg",
+   "figuren": [
+    "elizabeth",
+    "jane"
+   ],
+   "titel": "Elizabeth und Jane im Gespräch"
+  },
+  {
+   "k": 53,
+   "von": 61,
+   "bis": 71,
+   "bild": "gespraeche/k53-a61.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy"
+   ],
+   "titel": "Elizabeth und Darcy beim Kaffee"
+  },
+  {
+   "k": 53,
+   "von": 101,
+   "bis": 117,
+   "bild": "gespraeche/k53-a101.jpg",
+   "figuren": [
+    "elizabeth",
+    "jane"
+   ],
+   "titel": "Schwestern scherzen über Bingleys Neigung"
+  },
+  {
+   "k": 54,
+   "von": 10,
+   "bis": 19,
+   "bild": "gespraeche/k54-a10.jpg",
+   "figuren": [
+    "mrsbennet",
+    "jane",
+    "elizabeth"
+   ],
+   "titel": "Mrs. Bennet eilt zur Tochter"
+  },
+  {
+   "k": 54,
+   "von": 25,
+   "bis": 36,
+   "bild": "gespraeche/k54-a25.jpg",
+   "figuren": [
+    "elizabeth",
+    "mrsbennet",
+    "kitty"
+   ],
+   "titel": "Mrs. Bennet ruft Lizzy hinaus"
+  },
+  {
+   "k": 54,
+   "von": 82,
+   "bis": 86,
+   "bild": "gespraeche/k54-a82.jpg",
+   "figuren": [
+    "elizabeth",
+    "bingley"
+   ],
+   "titel": "Bingley sucht Elizabeths Schwester"
+  },
+  {
+   "k": 54,
+   "von": 101,
+   "bis": 121,
+   "bild": "gespraeche/k54-a101.jpg",
+   "figuren": [
+    "mrbennet",
+    "jane",
+    "mrsbennet"
+   ],
+   "titel": "Vaters Glückwunsch an Jane"
+  },
+  {
+   "k": 54,
+   "von": 136,
+   "bis": 150,
+   "bild": "gespraeche/k54-a136.jpg",
+   "figuren": [
+    "elizabeth",
+    "jane"
+   ],
+   "titel": "Jane und Elizabeth im Abendgespräch"
+  },
+  {
+   "k": 54,
+   "von": 154,
+   "bis": 161,
+   "bild": "gespraeche/k54-a154.jpg",
+   "figuren": [
+    "jane",
+    "elizabeth"
+   ],
+   "titel": "Jane und Elizabeth über das Glück"
+  },
+  {
+   "k": 55,
+   "von": 17,
+   "bis": 31,
+   "bild": "gespraeche/k55-a17.jpg",
+   "figuren": [
+    "ladycatherine",
+    "mrsbennet",
+    "elizabeth"
+   ],
+   "titel": "Lady Catherine besucht Longbourn"
+  },
+  {
+   "k": 55,
+   "von": 36,
+   "bis": 39,
+   "bild": "gespraeche/k55-a36.jpg",
+   "figuren": [
+    "ladycatherine",
+    "elizabeth",
+    "mrsbennet"
+   ],
+   "titel": "Lady Catherine lädt Elizabeth zum Spaziergang"
+  },
+  {
+   "k": 55,
+   "von": 46,
+   "bis": 180,
+   "bild": "gespraeche/k55-a46.jpg",
+   "figuren": [
+    "elizabeth",
+    "ladycatherine"
+   ],
+   "titel": "Lady Catherine stellt Elizabeth zur Rede"
+  },
+  {
+   "k": 55,
+   "von": 184,
+   "bis": 212,
+   "bild": "gespraeche/k55-a184.jpg",
+   "figuren": [
+    "elizabeth",
+    "ladycatherine"
+   ],
+   "titel": "Lady Catherine weist Elizabeth zornig zurecht"
+  },
+  {
+   "k": 55,
+   "von": 216,
+   "bis": 220,
+   "bild": "gespraeche/k55-a216.jpg",
+   "figuren": [
+    "elizabeth",
+    "mrsbennet"
+   ],
+   "titel": "Mrs. Bennet fragt Elizabeth aus"
+  },
+  {
+   "k": 56,
+   "von": 46,
+   "bis": 78,
+   "bild": "gespraeche/k56-a46.jpg",
+   "figuren": [
+    "elizabeth",
+    "mrbennet"
+   ],
+   "titel": "Mr. Bennets Brief über Mr. Darcy"
+  },
+  {
+   "k": 56,
+   "von": 97,
+   "bis": 107,
+   "bild": "gespraeche/k56-a97.jpg",
+   "figuren": [
+    "elizabeth",
+    "mrbennet"
+   ],
+   "titel": "Vergnügen über Collins' Brief"
+  },
+  {
+   "k": 57,
+   "von": 13,
+   "bis": 32,
+   "bild": "gespraeche/k57-a13.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy"
+   ],
+   "titel": "Elizabeth dankt Darcy auf dem Weg"
+  },
+  {
+   "k": 57,
+   "von": 51,
+   "bis": 132,
+   "bild": "gespraeche/k57-a51.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy"
+   ],
+   "titel": "Darcy und Elizabeth auf dem Spaziergang"
+  },
+  {
+   "k": 57,
+   "von": 140,
+   "bis": 168,
+   "bild": "gespraeche/k57-a140.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy"
+   ],
+   "titel": "Elizabeth und Darcy auf dem Heimweg"
+  },
+  {
+   "k": 58,
+   "von": 13,
+   "bis": 55,
+   "bild": "gespraeche/k58-a13.jpg",
+   "figuren": [
+    "elizabeth",
+    "jane"
+   ],
+   "titel": "Lizzy gesteht Jane ihre Verlobung"
+  },
+  {
+   "k": 58,
+   "von": 79,
+   "bis": 89,
+   "bild": "gespraeche/k58-a79.jpg",
+   "figuren": [
+    "elizabeth",
+    "mrsbennet",
+    "bingley"
+   ],
+   "titel": "Ein Spaziergang wird vorgeschlagen"
+  },
+  {
+   "k": 58,
+   "von": 104,
+   "bis": 109,
+   "bild": "gespraeche/k58-a104.jpg",
+   "figuren": [
+    "elizabeth",
+    "mrbennet"
+   ],
+   "titel": "Lizzy, hast du den Verstand verloren?"
+  },
+  {
+   "k": 58,
+   "von": 113,
+   "bis": 132,
+   "bild": "gespraeche/k58-a113.jpg",
+   "figuren": [
+    "elizabeth",
+    "mrbennet"
+   ],
+   "titel": "Elizabeth verteidigt ihre Liebe zu Darcy"
+  },
+  {
+   "k": 59,
+   "von": 1,
+   "bis": 56,
+   "bild": "gespraeche/k59-a1.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy"
+   ],
+   "titel": "Elizabeth neckt Darcy wegen seines Antrags"
+  },
+  {
+   "k": 59,
+   "von": 60,
+   "bis": 84,
+   "bild": "gespraeche/k59-a60.jpg",
+   "figuren": [
+    "elizabeth",
+    "mrbennet"
+   ],
+   "titel": "Elizabeth schreibt die frohe Nachricht"
+  }
+ ],
+ "doyle-sherlock": [
+  {
+   "k": 0,
+   "von": 41,
+   "bis": 154,
+   "bild": "gespraeche/k0-a41.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes erklärt seine Deduktionen"
+  },
+  {
+   "k": 0,
+   "von": 165,
+   "bis": 191,
+   "bild": "gespraeche/k0-a165.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "koenig"
+   ],
+   "titel": "Der maskierte Graf bei Holmes"
+  },
+  {
+   "k": 0,
+   "von": 195,
+   "bis": 211,
+   "bild": "gespraeche/k0-a195.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "koenig"
+   ],
+   "titel": "Der König von Böhmen enthüllt sich"
+  },
+  {
+   "k": 0,
+   "von": 215,
+   "bis": 312,
+   "bild": "gespraeche/k0-a215.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "koenig"
+   ],
+   "titel": "Der König von Böhmen bei Holmes"
+  },
+  {
+   "k": 0,
+   "von": 329,
+   "bis": 407,
+   "bild": "gespraeche/k0-a329.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes lacht über seinen Morgen"
+  },
+  {
+   "k": 0,
+   "von": 498,
+   "bis": 531,
+   "bild": "gespraeche/k0-a498.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes und Watson vor dem Haus"
+  },
+  {
+   "k": 0,
+   "von": 546,
+   "bis": 559,
+   "bild": "gespraeche/k0-a546.jpg",
+   "figuren": [
+    "irene"
+   ],
+   "titel": "Irene blickt von der Treppe zurück"
+  },
+  {
+   "k": 0,
+   "von": 571,
+   "bis": 573,
+   "bild": "gespraeche/k0-a571.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Feuerruf in der Baker Street"
+  },
+  {
+   "k": 0,
+   "von": 579,
+   "bis": 665,
+   "bild": "gespraeche/k0-a579.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "koenig"
+   ],
+   "titel": "Der König stürmt in die Baker Street"
+  },
+  {
+   "k": 0,
+   "von": 669,
+   "bis": 680,
+   "bild": "gespraeche/k0-a669.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "koenig"
+   ],
+   "titel": "Holmes erfährt von ihrer Abreise"
+  },
+  {
+   "k": 0,
+   "von": 686,
+   "bis": 731,
+   "bild": "gespraeche/k0-a686.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "koenig"
+   ],
+   "titel": "Holmes verlangt Irenes Fotografie"
+  },
+  {
+   "k": 1,
+   "von": 3,
+   "bis": 34,
+   "bild": "gespraeche/k1-a3.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Watson kommt zu Holmes' neuem Fall"
+  },
+  {
+   "k": 1,
+   "von": 47,
+   "bis": 123,
+   "bild": "gespraeche/k1-a47.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes erklärt dem erstaunten Watson seine Schlüsse"
+  },
+  {
+   "k": 1,
+   "von": 145,
+   "bis": 146,
+   "bild": "gespraeche/k1-a145.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Die rotköpfige Liga"
+  },
+  {
+   "k": 1,
+   "von": 153,
+   "bis": 178,
+   "bild": "gespraeche/k1-a153.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Der Klient mit der roten Mähne"
+  },
+  {
+   "k": 1,
+   "von": 230,
+   "bis": 257,
+   "bild": "gespraeche/k1-a230.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Der rätselhafte Kopier-Job endet"
+  },
+  {
+   "k": 1,
+   "von": 263,
+   "bis": 277,
+   "bild": "gespraeche/k1-a263.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes und Watson lachen über den Klienten"
+  },
+  {
+   "k": 1,
+   "von": 284,
+   "bis": 343,
+   "bild": "gespraeche/k1-a284.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes raucht nachdenklich seine Pfeife"
+  },
+  {
+   "k": 1,
+   "von": 348,
+   "bis": 357,
+   "bild": "gespraeche/k1-a348.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes lädt Watson zum Konzert ein"
+  },
+  {
+   "k": 1,
+   "von": 370,
+   "bis": 386,
+   "bild": "gespraeche/k1-a370.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes beobachtet die Hosen des Gehilfen"
+  },
+  {
+   "k": 1,
+   "von": 413,
+   "bis": 426,
+   "bild": "gespraeche/k1-a413.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes bittet Watson um Hilfe"
+  },
+  {
+   "k": 1,
+   "von": 444,
+   "bis": 484,
+   "bild": "gespraeche/k1-a444.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "lestrade"
+   ],
+   "titel": "Aufbruch zur nächtlichen Jagd in Baker Street"
+  },
+  {
+   "k": 1,
+   "von": 492,
+   "bis": 497,
+   "bild": "gespraeche/k1-a492.jpg",
+   "figuren": [
+    "holmes",
+    "lestrade"
+   ],
+   "titel": "Im Kellergewölbe der Bank"
+  },
+  {
+   "k": 1,
+   "von": 502,
+   "bis": 519,
+   "bild": "gespraeche/k1-a502.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Im Keller der Bank bei Nacht"
+  },
+  {
+   "k": 1,
+   "von": 570,
+   "bis": 648,
+   "bild": "gespraeche/k1-a570.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Whisky und Logik in der Baker Street"
+  },
+  {
+   "k": 2,
+   "von": 0,
+   "bis": 49,
+   "bild": "gespraeche/k2-a0.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes reicht Watson die Schnupftabakdose"
+  },
+  {
+   "k": 2,
+   "von": 67,
+   "bis": 245,
+   "bild": "gespraeche/k2-a67.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes hört der Klientin aufmerksam zu"
+  },
+  {
+   "k": 2,
+   "von": 252,
+   "bis": 270,
+   "bild": "gespraeche/k2-a252.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes raucht nachdenklich seine Pfeife"
+  },
+  {
+   "k": 2,
+   "von": 281,
+   "bis": 325,
+   "bild": "gespraeche/k2-a281.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes und Watson beraten den Fall"
+  },
+  {
+   "k": 2,
+   "von": 339,
+   "bis": 354,
+   "bild": "gespraeche/k2-a339.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes im Sessel, Watson horcht auf"
+  },
+  {
+   "k": 2,
+   "von": 359,
+   "bis": 403,
+   "bild": "gespraeche/k2-a359.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes entlarvt Windibank in der Baker Street"
+  },
+  {
+   "k": 2,
+   "von": 407,
+   "bis": 479,
+   "bild": "gespraeche/k2-a407.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes entlarvt den Stiefvater in der Baker Street"
+  },
+  {
+   "k": 3,
+   "von": 2,
+   "bis": 15,
+   "bild": "gespraeche/k3-a2.jpg",
+   "figuren": [
+    "watson",
+    "maryw"
+   ],
+   "titel": "Telegramm beim Frühstück"
+  },
+  {
+   "k": 3,
+   "von": 27,
+   "bis": 138,
+   "bild": "gespraeche/k3-a27.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Im Zug nach Boscombe Valley"
+  },
+  {
+   "k": 3,
+   "von": 166,
+   "bis": 208,
+   "bild": "gespraeche/k3-a166.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Im Zug nach Swindon"
+  },
+  {
+   "k": 3,
+   "von": 215,
+   "bis": 232,
+   "bild": "gespraeche/k3-a215.jpg",
+   "figuren": [
+    "holmes",
+    "lestrade",
+    "watson"
+   ],
+   "titel": "Holmes raucht, Lestrade lacht ungläubig"
+  },
+  {
+   "k": 3,
+   "von": 236,
+   "bis": 307,
+   "bild": "gespraeche/k3-a236.jpg",
+   "figuren": [
+    "holmes",
+    "lestrade",
+    "watson"
+   ],
+   "titel": "Die junge Dame bringt Hoffnung"
+  },
+  {
+   "k": 3,
+   "von": 340,
+   "bis": 406,
+   "bild": "gespraeche/k3-a340.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "lestrade"
+   ],
+   "titel": "Kutsche nach Hatherley Farm"
+  },
+  {
+   "k": 3,
+   "von": 437,
+   "bis": 462,
+   "bild": "gespraeche/k3-a437.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "lestrade"
+   ],
+   "titel": "Holmes untersucht die Fußspuren am Teich"
+  },
+  {
+   "k": 3,
+   "von": 469,
+   "bis": 589,
+   "bild": "gespraeche/k3-a469.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes entwirrt den Fall am Tisch"
+  },
+  {
+   "k": 3,
+   "von": 596,
+   "bis": 639,
+   "bild": "gespraeche/k3-a596.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes nimmt das Geständnis auf"
+  },
+  {
+   "k": 3,
+   "von": 700,
+   "bis": 708,
+   "bild": "gespraeche/k3-a700.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes und Watson nach dem Geständnis"
+  },
+  {
+   "k": 4,
+   "von": 26,
+   "bis": 37,
+   "bild": "gespraeche/k4-a26.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Ein Klient im Sturm"
+  },
+  {
+   "k": 4,
+   "von": 43,
+   "bis": 114,
+   "bild": "gespraeche/k4-a43.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Der nasse Besucher am Kaminfeuer"
+  },
+  {
+   "k": 4,
+   "von": 160,
+   "bis": 182,
+   "bild": "gespraeche/k4-a160.jpg",
+   "figuren": [
+    "watson"
+   ],
+   "titel": "Fünf Orangenkerne beim Frühstück"
+  },
+  {
+   "k": 4,
+   "von": 191,
+   "bis": 257,
+   "bild": "gespraeche/k4-a191.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes und Watson prüfen das blaue Papier"
+  },
+  {
+   "k": 4,
+   "von": 270,
+   "bis": 305,
+   "bild": "gespraeche/k4-a270.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes gibt den Zettel zurück"
+  },
+  {
+   "k": 4,
+   "von": 311,
+   "bis": 394,
+   "bild": "gespraeche/k4-a311.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes und Watson beraten über den Ku-Klux-Klan"
+  },
+  {
+   "k": 4,
+   "von": 410,
+   "bis": 442,
+   "bild": "gespraeche/k4-a410.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Watson liest die Schreckensnachricht"
+  },
+  {
+   "k": 4,
+   "von": 452,
+   "bis": 468,
+   "bild": "gespraeche/k4-a452.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes' Zorn und Entschluss"
+  },
+  {
+   "k": 4,
+   "von": 473,
+   "bis": 524,
+   "bild": "gespraeche/k4-a473.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes kehrt hungrig mit einer Spur zurück"
+  },
+  {
+   "k": 5,
+   "von": 14,
+   "bis": 30,
+   "bild": "gespraeche/k5-a14.jpg",
+   "figuren": [
+    "watson",
+    "maryw"
+   ],
+   "titel": "Später Besuch bei den Watsons"
+  },
+  {
+   "k": 5,
+   "von": 186,
+   "bis": 330,
+   "bild": "gespraeche/k5-a186.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Im Cab fährt Holmes nach Lee"
+  },
+  {
+   "k": 5,
+   "von": 335,
+   "bis": 347,
+   "bild": "gespraeche/k5-a335.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Ankunft bei The Cedars"
+  },
+  {
+   "k": 5,
+   "von": 431,
+   "bis": 487,
+   "bild": "gespraeche/k5-a431.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes prüft den Brief des Vermissten"
+  },
+  {
+   "k": 5,
+   "von": 505,
+   "bis": 510,
+   "bild": "gespraeche/k5-a505.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Morgendliche Ausfahrt mit Holmes"
+  },
+  {
+   "k": 5,
+   "von": 516,
+   "bis": 525,
+   "bild": "gespraeche/k5-a516.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes mit dem Gladstone bag im Morgengrauen"
+  },
+  {
+   "k": 5,
+   "von": 538,
+   "bis": 575,
+   "bild": "gespraeche/k5-a538.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "lestrade"
+   ],
+   "titel": "Blick durch die Zellentür"
+  },
+  {
+   "k": 5,
+   "von": 583,
+   "bis": 591,
+   "bild": "gespraeche/k5-a583.jpg",
+   "figuren": [
+    "holmes",
+    "lestrade",
+    "watson"
+   ],
+   "titel": "Holmes mit dem riesigen Badeschwamm"
+  },
+  {
+   "k": 5,
+   "von": 603,
+   "bis": 696,
+   "bild": "gespraeche/k5-a603.jpg",
+   "figuren": [
+    "holmes",
+    "lestrade"
+   ],
+   "titel": "Holmes tröstet den verkleideten Bettler"
+  },
+  {
+   "k": 6,
+   "von": 7,
+   "bis": 69,
+   "bild": "gespraeche/k6-a7.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes untersucht den alten Filzhut"
+  },
+  {
+   "k": 6,
+   "von": 78,
+   "bis": 156,
+   "bild": "gespraeche/k6-a78.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes deutet den alten Filzhut"
+  },
+  {
+   "k": 6,
+   "von": 160,
+   "bis": 258,
+   "bild": "gespraeche/k6-a160.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Der blaue Karfunkel im Kerzenlicht"
+  },
+  {
+   "k": 6,
+   "von": 262,
+   "bis": 267,
+   "bild": "gespraeche/k6-a262.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Watson kommt zu Holmes' Besuch"
+  },
+  {
+   "k": 6,
+   "von": 274,
+   "bis": 309,
+   "bild": "gespraeche/k6-a274.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes und Watson mit der Weihnachtsgans"
+  },
+  {
+   "k": 6,
+   "von": 317,
+   "bis": 341,
+   "bild": "gespraeche/k6-a317.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Aufbruch zur Gänsejagd in der Nacht"
+  },
+  {
+   "k": 6,
+   "von": 345,
+   "bis": 409,
+   "bild": "gespraeche/k6-a345.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes wettet um die Gänse"
+  },
+  {
+   "k": 6,
+   "von": 413,
+   "bis": 436,
+   "bild": "gespraeche/k6-a413.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes lacht unter der Laterne"
+  },
+  {
+   "k": 6,
+   "von": 440,
+   "bis": 466,
+   "bild": "gespraeche/k6-a440.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes stellt den Fremden im Marktgetümmel"
+  },
+  {
+   "k": 6,
+   "von": 472,
+   "bis": 489,
+   "bild": "gespraeche/k6-a472.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes, Watson und der nervöse Mr. Ryder"
+  },
+  {
+   "k": 6,
+   "von": 493,
+   "bis": 559,
+   "bild": "gespraeche/k6-a493.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes zeigt den blauen Karfunkel"
+  },
+  {
+   "k": 6,
+   "von": 581,
+   "bis": 600,
+   "bild": "gespraeche/k6-a581.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Geständnis des Gänsehändlers bei Holmes"
+  },
+  {
+   "k": 6,
+   "von": 604,
+   "bis": 619,
+   "bild": "gespraeche/k6-a604.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes entlässt den reuigen Sünder"
+  },
+  {
+   "k": 7,
+   "von": 10,
+   "bis": 20,
+   "bild": "gespraeche/k7-a10.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes weckt Watson früh am Morgen"
+  },
+  {
+   "k": 7,
+   "von": 25,
+   "bis": 34,
+   "bild": "gespraeche/k7-a25.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "helen"
+   ],
+   "titel": "Die verschleierte Dame im Wohnzimmer"
+  },
+  {
+   "k": 7,
+   "von": 40,
+   "bis": 279,
+   "bild": "gespraeche/k7-a40.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "helen"
+   ],
+   "titel": "Holmes tröstet Helen Stoner in der Baker Street"
+  },
+  {
+   "k": 7,
+   "von": 288,
+   "bis": 339,
+   "bild": "gespraeche/k7-a288.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes richtet den Schürhaken wieder auf"
+  },
+  {
+   "k": 7,
+   "von": 351,
+   "bis": 381,
+   "bild": "gespraeche/k7-a351.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "helen"
+   ],
+   "titel": "Ankunft bei Stoke Moran"
+  },
+  {
+   "k": 7,
+   "von": 390,
+   "bis": 404,
+   "bild": "gespraeche/k7-a390.jpg",
+   "figuren": [
+    "holmes",
+    "helen"
+   ],
+   "titel": "Holmes untersucht die Fenster des Seitenflügels"
+  },
+  {
+   "k": 7,
+   "von": 423,
+   "bis": 432,
+   "bild": "gespraeche/k7-a423.jpg",
+   "figuren": [
+    "holmes",
+    "helen"
+   ],
+   "titel": "Holmes untersucht das alte Schlafzimmer"
+  },
+  {
+   "k": 7,
+   "von": 438,
+   "bis": 453,
+   "bild": "gespraeche/k7-a438.jpg",
+   "figuren": [
+    "holmes",
+    "helen"
+   ],
+   "titel": "Die falsche Klingelschnur"
+  },
+  {
+   "k": 7,
+   "von": 458,
+   "bis": 484,
+   "bild": "gespraeche/k7-a458.jpg",
+   "figuren": [
+    "holmes",
+    "helen"
+   ],
+   "titel": "Holmes untersucht den Stuhl im Zimmer"
+  },
+  {
+   "k": 7,
+   "von": 488,
+   "bis": 519,
+   "bild": "gespraeche/k7-a488.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "helen"
+   ],
+   "titel": "Holmes' Plan auf dem Rasen"
+  },
+  {
+   "k": 7,
+   "von": 527,
+   "bis": 572,
+   "bild": "gespraeche/k7-a527.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Das Signal am Mittelfenster"
+  },
+  {
+   "k": 8,
+   "von": 20,
+   "bis": 26,
+   "bild": "gespraeche/k8-a20.jpg",
+   "figuren": [
+    "watson"
+   ],
+   "titel": "Der Schaffner bringt einen neuen Patienten"
+  },
+  {
+   "k": 8,
+   "von": 34,
+   "bis": 47,
+   "bild": "gespraeche/k8-a34.jpg",
+   "figuren": [
+    "watson"
+   ],
+   "titel": "Watson und der lachende Ingenieur"
+  },
+  {
+   "k": 8,
+   "von": 51,
+   "bis": 56,
+   "bild": "gespraeche/k8-a51.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Watson reicht Holmes den Brandy"
+  },
+  {
+   "k": 8,
+   "von": 115,
+   "bis": 141,
+   "bild": "gespraeche/k8-a115.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes und Watson hören dem Besucher zu"
+  },
+  {
+   "k": 8,
+   "von": 145,
+   "bis": 148,
+   "bild": "gespraeche/k8-a145.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes empfängt den jungen Ingenieur"
+  },
+  {
+   "k": 8,
+   "von": 318,
+   "bis": 320,
+   "bild": "gespraeche/k8-a318.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes' misstrauischer Blick auf Watson"
+  },
+  {
+   "k": 8,
+   "von": 427,
+   "bis": 472,
+   "bild": "gespraeche/k8-a427.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes zeigt die alte Anzeige"
+  },
+  {
+   "k": 8,
+   "von": 476,
+   "bis": 533,
+   "bild": "gespraeche/k8-a476.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "lestrade"
+   ],
+   "titel": "Holmes zeigt auf die Mitte des Kreises"
+  },
+  {
+   "k": 8,
+   "von": 537,
+   "bis": 544,
+   "bild": "gespraeche/k8-a537.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Das brennende Haus auf dem Hügel"
+  },
+  {
+   "k": 8,
+   "von": 561,
+   "bis": 565,
+   "bild": "gespraeche/k8-a561.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Rückkehr nach London im Zug"
+  },
+  {
+   "k": 9,
+   "von": 13,
+   "bis": 37,
+   "bild": "gespraeche/k9-a13.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes liest den Brief des Lords"
+  },
+  {
+   "k": 9,
+   "von": 45,
+   "bis": 53,
+   "bild": "gespraeche/k9-a45.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes prüft den adeligen Klienten"
+  },
+  {
+   "k": 9,
+   "von": 63,
+   "bis": 108,
+   "bild": "gespraeche/k9-a63.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Watson liest Holmes die Zeitungsnotizen vor"
+  },
+  {
+   "k": 9,
+   "von": 134,
+   "bis": 145,
+   "bild": "gespraeche/k9-a134.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Ein neuer Klient in der Baker Street"
+  },
+  {
+   "k": 9,
+   "von": 155,
+   "bis": 211,
+   "bild": "gespraeche/k9-a155.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Lord St. Simon besucht Holmes in der Baker Street"
+  },
+  {
+   "k": 9,
+   "von": 217,
+   "bis": 346,
+   "bild": "gespraeche/k9-a217.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "lestrade"
+   ],
+   "titel": "Holmes löst den Fall, Lestrade erscheint"
+  },
+  {
+   "k": 9,
+   "von": 350,
+   "bis": 422,
+   "bild": "gespraeche/k9-a350.jpg",
+   "figuren": [
+    "holmes",
+    "lestrade",
+    "watson"
+   ],
+   "titel": "Lestrade, Holmes und das Hochzeitskleid"
+  },
+  {
+   "k": 9,
+   "von": 426,
+   "bis": 436,
+   "bild": "gespraeche/k9-a426.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "lestrade"
+   ],
+   "titel": "Lestrade verlässt verärgert die Baker Street"
+  },
+  {
+   "k": 9,
+   "von": 451,
+   "bis": 481,
+   "bild": "gespraeche/k9-a451.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "lestrade"
+   ],
+   "titel": "Holmes bringt die wahre Braut herein"
+  },
+  {
+   "k": 9,
+   "von": 486,
+   "bis": 614,
+   "bild": "gespraeche/k9-a486.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes greift zur Geige am Kamin"
+  },
+  {
+   "k": 10,
+   "von": 14,
+   "bis": 21,
+   "bild": "gespraeche/k10-a14.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Ein sonderbarer Besucher naht"
+  },
+  {
+   "k": 10,
+   "von": 30,
+   "bis": 45,
+   "bild": "gespraeche/k10-a30.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes beruhigt den verstörten Bankier"
+  },
+  {
+   "k": 10,
+   "von": 99,
+   "bis": 161,
+   "bild": "gespraeche/k10-a99.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes hört die Erzählung des Bankiers"
+  },
+  {
+   "k": 10,
+   "von": 254,
+   "bis": 308,
+   "bild": "gespraeche/k10-a254.jpg",
+   "figuren": [
+    "holmes"
+   ],
+   "titel": "Holmes hört dem verzweifelten Bankier zu"
+  },
+  {
+   "k": 10,
+   "von": 415,
+   "bis": 455,
+   "bild": "gespraeche/k10-a415.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes prüft das Diadem"
+  },
+  {
+   "k": 10,
+   "von": 471,
+   "bis": 482,
+   "bild": "gespraeche/k10-a471.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes kehrt mit einem Stiefel zurück"
+  },
+  {
+   "k": 10,
+   "von": 491,
+   "bis": 495,
+   "bild": "gespraeche/k10-a491.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes beim Frühstück, Watson horcht auf"
+  },
+  {
+   "k": 10,
+   "von": 501,
+   "bis": 511,
+   "bild": "gespraeche/k10-a501.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Der verlassene Onkel mit dem Brief"
+  },
+  {
+   "k": 10,
+   "von": 518,
+   "bis": 534,
+   "bild": "gespraeche/k10-a518.jpg",
+   "figuren": [
+    "holmes"
+   ],
+   "titel": "Holmes und Holder besprechen die Belohnung"
+  },
+  {
+   "k": 10,
+   "von": 538,
+   "bis": 684,
+   "bild": "gespraeche/k10-a538.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes fordert die Entschuldigung"
+  },
+  {
+   "k": 11,
+   "von": 0,
+   "bis": 15,
+   "bild": "gespraeche/k11-a0.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes zündet die Pfeife an"
+  },
+  {
+   "k": 11,
+   "von": 23,
+   "bis": 54,
+   "bild": "gespraeche/k11-a23.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes wirft Watson den Brief zu"
+  },
+  {
+   "k": 11,
+   "von": 58,
+   "bis": 62,
+   "bild": "gespraeche/k11-a58.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "violet"
+   ],
+   "titel": "Miss Hunter bittet Holmes um Rat"
+  },
+  {
+   "k": 11,
+   "von": 168,
+   "bis": 208,
+   "bild": "gespraeche/k11-a168.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "violet"
+   ],
+   "titel": "Miss Hunter nimmt Abschied in der Baker Street"
+  },
+  {
+   "k": 11,
+   "von": 220,
+   "bis": 232,
+   "bild": "gespraeche/k11-a220.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Telegramm aus Winchester bei Nacht"
+  },
+  {
+   "k": 11,
+   "von": 240,
+   "bis": 331,
+   "bild": "gespraeche/k11-a240.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "violet"
+   ],
+   "titel": "Holmes und Watson hören Miss Hunter zu"
+  },
+  {
+   "k": 11,
+   "von": 337,
+   "bis": 374,
+   "bild": "gespraeche/k11-a337.jpg",
+   "figuren": [
+    "violet"
+   ],
+   "titel": "Der Blick in den Spiegel"
+  },
+  {
+   "k": 11,
+   "von": 380,
+   "bis": 389,
+   "bild": "gespraeche/k11-a380.jpg",
+   "figuren": [
+    "holmes",
+    "violet"
+   ],
+   "titel": "Violet Hunters Bericht im Zugabteil"
+  },
+  {
+   "k": 11,
+   "von": 396,
+   "bis": 440,
+   "bild": "gespraeche/k11-a396.jpg",
+   "figuren": [
+    "violet"
+   ],
+   "titel": "Violet entdeckt das rätselhafte Haar"
+  },
+  {
+   "k": 11,
+   "von": 447,
+   "bis": 481,
+   "bild": "gespraeche/k11-a447.jpg",
+   "figuren": [
+    "holmes",
+    "violet"
+   ],
+   "titel": "Violets Bericht vom verbotenen Flügel"
+  },
+  {
+   "k": 11,
+   "von": 492,
+   "bis": 529,
+   "bild": "gespraeche/k11-a492.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "violet"
+   ],
+   "titel": "Holmes hört Violets Bericht"
+  },
+  {
+   "k": 11,
+   "von": 564,
+   "bis": 570,
+   "bild": "gespraeche/k11-a564.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "violet"
+   ],
+   "titel": "Ankunft am Kupferbuchenhaus bei Sonnenuntergang"
+  },
+  {
+   "k": 11,
+   "von": 630,
+   "bis": 659,
+   "bild": "gespraeche/k11-a630.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Mrs. Toller klärt den Fall auf"
+  },
+  {
+   "k": 0,
+   "von": 412,
+   "bis": 481,
+   "bild": "gespraeche/k0-a412.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes erklärt Watson den Plan"
+  },
+  {
+   "k": 5,
+   "von": 355,
+   "bis": 397,
+   "bild": "gespraeche/k5-a355.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes springt auf: der Brief"
+  },
+  {
+   "k": 5,
+   "von": 402,
+   "bis": 421,
+   "bild": "gespraeche/k5-a402.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes prüft den groben Umschlag"
+  },
+  {
+   "k": 8,
+   "von": 276,
+   "bis": 293,
+   "bild": "gespraeche/k8-a276.jpg",
+   "figuren": [
+    "watson"
+   ],
+   "titel": "Die verängstigte Frau in der Tür"
+  },
+  {
+   "k": 10,
+   "von": 186,
+   "bis": 197,
+   "bild": "gespraeche/k10-a186.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Watson schildert Holmes den nächtlichen Fall"
+  },
+  {
+   "k": 10,
+   "von": 224,
+   "bis": 233,
+   "bild": "gespraeche/k10-a224.jpg",
+   "figuren": [
+    "lestrade"
+   ],
+   "titel": "Der Inspektor untersucht den zerstörten Reif"
+  },
+  {
+   "k": 10,
+   "von": 334,
+   "bis": 411,
+   "bild": "gespraeche/k10-a334.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes untersucht das Diadem im Ankleidezimmer"
+  },
+  {
+   "k": 11,
+   "von": 485,
+   "bis": 488,
+   "bild": "gespraeche/k11-a485.jpg",
+   "figuren": [
+    "violet"
+   ],
+   "titel": "Das verschlossene Zimmer im Zwielicht"
+  },
+  {
+   "k": 11,
+   "von": 540,
+   "bis": 560,
+   "bild": "gespraeche/k11-a540.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "violet"
+   ],
+   "titel": "Holmes entwirrt das Rätsel um Alice"
+  },
+  {
+   "k": 11,
+   "von": 584,
+   "bis": 595,
+   "bild": "gespraeche/k11-a584.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "violet"
+   ],
+   "titel": "Flucht durch das Dachfenster"
   }
  ]
 }

@@ -90,5 +90,61 @@
    "de": "Mrs. Bennets Bruder, Kaufmann in London, klug und freundlich.",
    "en": "Mrs. Bennet's brother, a London merchant, wise and kind."
   }
+ ],
+ "doyle-sherlock": [
+  {
+   "id": "holmes",
+   "name": "Sherlock Holmes",
+   "de": "Beratender Detektiv in der Baker Street, beobachtet alles.",
+   "en": "Consulting detective in Baker Street, notices everything."
+  },
+  {
+   "id": "watson",
+   "name": "Dr. John Watson",
+   "de": "Arzt, Holmes' Freund und der Erzähler der Geschichten.",
+   "en": "Doctor, Holmes's friend and the narrator of the stories."
+  },
+  {
+   "id": "lestrade",
+   "name": "Inspector Lestrade",
+   "de": "Inspektor von Scotland Yard, holt sich gern Holmes' Hilfe.",
+   "en": "Scotland Yard inspector who likes to ask Holmes for help."
+  },
+  {
+   "id": "irene",
+   "name": "Irene Adler",
+   "de": "Opernsängerin, die einzige, die Holmes überlistet.",
+   "en": "Opera singer, the one who outwits Holmes."
+  },
+  {
+   "id": "maryw",
+   "name": "Mary Watson",
+   "de": "Watsons Frau, freundlich und klug.",
+   "en": "Watson's wife, kind and clever."
+  },
+  {
+   "id": "koenig",
+   "name": "Der König von Böhmen",
+   "de": "Ein König in Pelz und Maske, fürchtet einen Skandal.",
+   "en": "A king in furs and a mask who fears a scandal."
+  },
+  {
+   "id": "helen",
+   "name": "Helen Stoner",
+   "de": "Junge Frau in Angst um ihr Leben, \"Das gefleckte Band\".",
+   "en": "Young woman afraid for her life, \"The Speckled Band\"."
+  },
+  {
+   "id": "violet",
+   "name": "Violet Hunter",
+   "de": "Gouvernante mit einem seltsamen Angebot, \"Die Blutbuchen\".",
+   "en": "Governess with a strange offer, \"The Copper Beeches\"."
+  },
+  {
+   "id": "mrshudson",
+   "name": "Mrs. Hudson",
+   "de": "Die Vermieterin in der Baker Street.",
+   "en": "The landlady at Baker Street."
+  }
  ]
 }

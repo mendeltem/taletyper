@@ -382,6 +382,18 @@ body.help-aus .kb { opacity: .28; }
 /* ---------- Statistik (Nutzer 08.12.): Tempo und Fehler über die Zeit ---------- */
 .stat-ov { position: fixed; inset: 0; z-index: 60; background: rgba(0,0,0,.55); display: grid; place-items: center; padding: 3vh 12px; }
 .stat-ov[hidden] { display: none; }
+.comic { margin: 2px 0 8px 10px; padding: 6px; background: #fdfaf2; border: 3px solid #1d1712; border-radius: 4px; box-shadow: 4px 4px 0 #1d1712; transform: rotate(.4deg); }
+.comic[hidden] { display: none; }
+.comic img { display: block; width: 100%; aspect-ratio: 1344 / 768; object-fit: cover; border: 2px solid #1d1712; transition: opacity .5s; }
+.comic img.weg { opacity: 0; }
+.comic figcaption { margin: 6px 2px 0; font: 600 14px/1.3 "Comic Sans MS", "Comic Neue", system-ui, sans-serif; color: #1d1712; background: #f6e7a8; border: 2px solid #1d1712; padding: 3px 8px; display: inline-block; }
+.comic.jetzt { box-shadow: 4px 4px 0 #1d1712, 0 0 0 3px #e0a526; }
+body.mit-comic .stage { grid-template-columns: minmax(0, 1fr) min(42%, 620px); column-gap: 22px; }
+body.mit-comic .stage > * { grid-column: 1; }
+body.mit-comic .stage > .stage-head, body.mit-comic .stage > .etappen-box, body.mit-comic .stage > .live { grid-column: 1 / -1; }
+body.mit-comic .stage > .comic { grid-column: 2; grid-row: 3 / span 6; align-self: start; }
+body.grube .comic { display: none; }
+@media (max-width: 900px) { body.mit-comic .stage { grid-template-columns: minmax(0, 1fr); } body.mit-comic .stage > .comic { grid-column: 1; grid-row: auto; margin: 0 0 8px; transform: none; } }
 .figuren { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 14px; } .figuren figure { margin: 0; } .figuren img { width: 100%; height: auto; border-radius: 6px; display: block; } .figuren figcaption { font-size: 13px; margin-top: 4px; } .figuren figcaption span { display: block; opacity: .8; }
 .stat-box { --c1: #257de0; --c2: #f47230; --fl: #ffffff; --t1: #191919; --t2: #666666; --gr: #e6e6e6;
   background: var(--fl); color: var(--t1); width: min(1000px, 100%); max-height: 94vh; overflow: auto; border-radius: 14px; padding: 18px 22px 22px; box-shadow: 0 20px 60px rgba(0,0,0,.45); font-family: system-ui, sans-serif; }
@@ -599,6 +611,7 @@ body:not(.in-book) .nochmal-row { display: none; }
         <span class="goal" id="lvlGoal"></span>
       </div>
       <div class="etappen-box" id="etappenBox" hidden><div class="etappen" id="etappen" role="img"></div><p class="etappen-txt" id="etappenTxt"></p><div class="wegpunkt" id="wegpunkt"></div></div>
+      <figure class="comic" id="comic" hidden><img id="comicImg" alt=""><figcaption id="comicTxt"></figcaption></figure>
       <p class="note" id="lvlNote"></p>
       <div class="text" id="text" aria-label="Übungstext"></div>
       <div class="de-row" id="deRow" hidden><button type="button" id="btnDe" aria-pressed="false">Auf Deutsch (↓)</button><p class="uebers" id="uebers" lang="de" hidden></p></div>
@@ -3438,8 +3451,7 @@ function szeneUpdate() {
   const tonNeu = JSON.stringify(ton) !== JSON.stringify(BILDER.ton); BILDER.ton = ton;
   if (BILDER.ort !== ort || tonNeu) { const alt = BILDER.ort; BILDER.ort = ort; atmoUpdate(); if (alt !== ort && alt && ort && !objekt) tuerTon(alt, ort); }
   // Gesprächsbild (Nutzer 09.12.): solange ein Gespräch läuft, zeigt es die beteiligten Figuren; Geräusche bleiben die des Schauplatzes
-  const gs = ((BILDER.gespraeche || {})[basisId(BK.cur.id)] || []).find((g) => g.k === BK.at.k && g.von <= BK.at.a && BK.at.a <= g.bis);
-  if (gs) { bild = gs.bild; el.classList.remove("objekt"); }
+  comicUpdate(objekt ? null : bild);
   if (!bild) { el.classList.remove("an"); return; }
   const url = `${BOOK_DIR}bilder/${basisId(BK.cur.id)}/${bild}`;
   if (el.dataset.bild === url) { el.classList.add("an"); return; }
@@ -3450,6 +3462,23 @@ function szeneUpdate() {
     else zeigen();
   };
   img.src = url;
+}
+// Comic-Feld (Nutzer 09.12.: "die Comic-Geschichte erleben, während ich schreibe"): im Gespräch dessen Bild, danach bleibt das letzte Bild
+// des Kapitels stehen; vor dem ersten Gespräch eines Kapitels das Schauplatzbild.
+function comicUpdate(ortBild) {
+  const fig = $("#comic"); if (!fig) return;
+  const l = inBook() && BK.at ? (BILDER.gespraeche || {})[basisId(BK.cur.id)] || [] : [];
+  const imKap = l.filter((g) => g.k === BK.at.k && g.von <= BK.at.a);
+  const gs = imKap.length ? imKap[imKap.length - 1] : null, jetzt = gs && BK.at.a <= gs.bis;
+  const bild = gs ? gs.bild : ortBild;
+  if (!bild || !inBook() || !STORY) { fig.hidden = true; document.body.classList.remove("mit-comic"); return; }
+  const url = `${BOOK_DIR}bilder/${basisId(BK.cur.id)}/${bild}`, img = $("#comicImg");
+  $("#comicTxt").textContent = gs && !EN ? gs.titel || "" : "";
+  $("#comicTxt").hidden = !$("#comicTxt").textContent;
+  fig.classList.toggle("jetzt", !!jetzt); fig.hidden = false; document.body.classList.add("mit-comic");
+  if (img.dataset.url === url) return;
+  img.dataset.url = url; img.classList.add("weg");
+  const neu = new Image(); neu.onload = () => { img.src = url; img.alt = (gs && gs.titel) || ""; requestAnimationFrame(() => img.classList.remove("weg")); }; neu.src = url;
 }
 // Raumwechsel: Tür auf, kurz danach zu; nur wenn ein Innenraum beteiligt ist (Innenräume haben Kaminfeuer) und die Atmosphäre an ist
 function tuerTon(alt, neu) {

@@ -22,6 +22,87 @@
     "mrsbennet"
    ],
    "titel": "Mr. Bennet hat Mr. Bingley besucht"
+  },
+  {
+   "k": 2,
+   "von": 53,
+   "bis": 70,
+   "bild": "gespraeche/k2-a53.jpg",
+   "figuren": [
+    "darcy",
+    "bingley",
+    "elizabeth"
+   ],
+   "titel": "Darcy verschmäht Elizabeth beim Ball"
+  },
+  {
+   "k": 2,
+   "von": 88,
+   "bis": 105,
+   "bild": "gespraeche/k2-a88.jpg",
+   "figuren": [
+    "mrsbennet",
+    "mrbennet"
+   ],
+   "titel": "Mrs. Bennet schwärmt vom Ball"
+  },
+  {
+   "k": 3,
+   "von": 2,
+   "bis": 32,
+   "bild": "gespraeche/k3-a2.jpg",
+   "figuren": [
+    "elizabeth",
+    "jane"
+   ],
+   "titel": "Jane und Elizabeth allein im Gespräch"
+  },
+  {
+   "k": 4,
+   "von": 14,
+   "bis": 56,
+   "bild": "gespraeche/k4-a14.jpg",
+   "figuren": [
+    "mrsbennet",
+    "charlotte",
+    "elizabeth"
+   ],
+   "titel": "Klatsch über den Ball zu Meryton"
+  },
+  {
+   "k": 5,
+   "von": 14,
+   "bis": 53,
+   "bild": "gespraeche/k5-a14.jpg",
+   "figuren": [
+    "elizabeth",
+    "charlotte"
+   ],
+   "titel": "Charlotte rät Elizabeth in Sachen Jane"
+  },
+  {
+   "k": 5,
+   "von": 69,
+   "bis": 84,
+   "bild": "gespraeche/k5-a69.jpg",
+   "figuren": [
+    "elizabeth",
+    "charlotte",
+    "darcy"
+   ],
+   "titel": "Elizabeth neckt Mr. Darcy beim Ball"
+  },
+  {
+   "k": 5,
+   "von": 96,
+   "bis": 127,
+   "bild": "gespraeche/k5-a96.jpg",
+   "figuren": [
+    "darcy",
+    "elizabeth",
+    "charlotte"
+   ],
+   "titel": "Sir William bietet Darcy Elizabeth zum Tanz an"
   }
  ]
 }

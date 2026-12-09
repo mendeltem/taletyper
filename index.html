@@ -2131,6 +2131,11 @@ function flash(id, cls) {
 let R = null;
 const textBox = $("#text");
 function newRound(restore) {
+  // Grube überdauert Enter, Neuladen und Springen im Buch (Nutzer 09.12.): heraus nur über zehnmal fehlerfrei
+  if (inBook() && STORY && !BK.uebung && S.grube && S.grube.b === BK.cur.id) {
+    restore = false; const bp = bookPos(BK.cur.id); if (bp.k !== S.grube.k || bp.a !== S.grube.a) setBookPos(S.grube.k, S.grube.a); BK.at = { k: S.grube.k, a: S.grube.a };
+    BK.uebung = { text: Array(10).fill(S.grube.wort).join(" "), tasten: [], grube: true, wort: S.grube.wort, rutscher: S.grube.rutscher || 0 }; BK.grubeWieder = true;
+  }
   // Bücher in TaleTyper: ohne Anführungszeichen tippen (die Stimmen zeigen, wer spricht); die Aufnahmen bleiben den Originalsätzen zugeordnet
   let ohne = !restore && inBook() && STORY ? ohneAnfuehrung(bookText()) : null;   // null: Abschnitt hätte keine Buchstaben, dann wie im Buch
   const max = STORY ? STUFEN[stufeNr()].max : 0;
@@ -2142,6 +2147,7 @@ function newRound(restore) {
     ohne = { text: ohne.text.slice(c0, c1), sents, keys, teile: teile.length, teil: nr, alleKeys: ohne.keys };
   }
   const ueb = !restore && inBook() && BK.uebung; if (ueb) ohne = null;
+  if (BK.grubeWieder) { BK.uebung = null; BK.grubeWieder = false; }
   const text = ueb ? ueb.text : ohne ? ohne.text : restore ? restore.text : inBook() ? bookText() : makeText(S.level);
   R = { text, pos: 0, wrong: 0, err: new Set(), start: 0, last: 0, lastAny: 0, spans: [], done: false, iv: [], pauseAt: 0, errs: [], sents: ohne ? ohne.sents : splitSentences(text), spoke: new Set(), sentWrong: [], perfect: 0, sentsDone: 0, origSents: ohne ? ohne.keys : null, teile: ohne && ohne.teile || 0, teil: ohne && ohne.teil || 0, alleKeys: ohne && ohne.alleKeys || null, uebung: ueb || null };
   if (ueb) R.sents = [];
@@ -2298,7 +2304,7 @@ function handleChar(ch) {
     textBox.classList.remove("shake"); void textBox.offsetWidth; textBox.classList.add("shake");
     if (R.uebung && R.uebung.grube) {           // Grube: jeder Fehler – abgerutscht, wieder von unten (Nutzer 08.12.)
       const u = R.uebung, weit = Math.min(10, R.text.slice(0, R.pos).split(" ").length - 1);
-      u.rutscher = (u.rutscher || 0) + 1;
+      u.rutscher = (u.rutscher || 0) + 1; if (S.grube) { S.grube.rutscher = u.rutscher; saveStore(); }
       BK.uebung = u; newRound(); BK.uebung = null; R.wartet = true;
       grubeRutsch();
       // ab dem 3. Abrutscher (Nutzer 09.12.): sagen, welche Taste daneben ging und mit welchem Finger die richtige liegt; die Regel bleibt
@@ -3084,6 +3090,7 @@ function grubeStarten() {
   if (!n.length) return false;
   const wort = n.sort((a, b) => b[1] - a[1] || b[0].length - a[0].length)[0][0];
   BK.uebung = { text: Array(10).fill(wort).join(" "), tasten: [], grube: true, wort };
+  S.grube = { b: BK.cur.id, k: BK.at.k, a: BK.at.a, wort, rutscher: 0 }; saveStore();
   stopAudio(); newRound(); BK.uebung = null;
   grubeFall();
   return true;
@@ -3268,6 +3275,11 @@ function uebungStarten() {
 function neustartAbschnitt(still) {
   fxTon("verloren");
   if (!inBook() || !R) return;
+  if (R.uebung && R.uebung.grube) {              // Enter in der Grube: kein Ausweg, nur wieder von unten
+    const u = R.uebung; BK.uebung = u; stopAudio(); newRound(); BK.uebung = null; R.wartet = true; grubeRutsch();
+    $("#satzInfo").innerHTML = tr(`<b class="retry">Enter hilft hier nicht.</b> Aus der Grube kommst du nur, wenn du <b>${escH(u.wort)}</b> zehnmal ohne Fehler tippst.`, `<b class="retry">Enter does not help here.</b> The only way out is to type <b>${escH(u.wort)}</b> ten times without a mistake.`);
+    return;
+  }
   BK.neustart = true; stopAudio(); newRound(); R.wartet = true;   // einzelne Fehler unterbrechen die Stimme nicht; sind alle Herzen weg oder Enter, verstummt sie und kommt nicht wieder (Nutzer 07.12.)
   if (!still) toast(tr("Abschnitt von vorn, die Fehler stehen wieder auf null.", "Passage restarted, errors back to zero."));
 }
@@ -3319,7 +3331,7 @@ function renderBookInfo() {
 function finishPassage(now) {
   if (R.uebung) {                        // Übung fertig: zurück zum Abschnitt, die Fehlversuche zählen neu
     verlaufMerken(R.uebung.grube ? 2 : 3);
-    const w = R.wrong, grube = R.uebung.grube; BK.uebung = null; BK.scheitern = null; BK.wortF = null; S.letzte = []; saveStore(); renderWeak(); renderToday();
+    const w = R.wrong, grube = R.uebung.grube; BK.uebung = null; BK.scheitern = null; BK.wortF = null; S.letzte = []; if (grube) delete S.grube; saveStore(); renderWeak(); renderToday();
     if (grube) grubeRaus();
     BK.neustart = true; newRound(); R.wartet = true;
     if (grube) { $("#satzInfo").innerHTML = tr(`<b class="ok">Du bist aus der Grube geklettert!</b> Weiter mit dem Abschnitt, die Herzen sind wieder voll.`, `<b class="ok">You climbed out of the pit!</b> Back to the passage, hearts are full again.`); return; }

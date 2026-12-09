@@ -2132,10 +2132,10 @@ function flash(id, cls) {
 let R = null;
 const textBox = $("#text");
 function newRound(restore) {
-  // Grube überdauert Enter, Neuladen und Springen im Buch (Nutzer 09.12.): heraus nur über zehnmal fehlerfrei
+  // Grube überdauert Enter, Neuladen und Springen im Buch (Nutzer 09.12.): heraus nur über das Wort mehrmals fehlerfrei
   if (inBook() && STORY && !BK.uebung && S.grube && S.grube.b === BK.cur.id) {
     restore = false; const bp = bookPos(BK.cur.id); if (bp.k !== S.grube.k || bp.a !== S.grube.a) setBookPos(S.grube.k, S.grube.a); BK.at = { k: S.grube.k, a: S.grube.a };
-    BK.uebung = { text: Array(10).fill(S.grube.wort).join(" "), tasten: [], grube: true, wort: S.grube.wort, rutscher: S.grube.rutscher || 0 }; BK.grubeWieder = true;
+    BK.uebung = { text: Array(grubeMal(S.grube.wort)).fill(S.grube.wort).join(" "), tasten: [], grube: true, wort: S.grube.wort, rutscher: S.grube.rutscher || 0 }; BK.grubeWieder = true;
   }
   // Bücher in TaleTyper: ohne Anführungszeichen tippen (die Stimmen zeigen, wer spricht); die Aufnahmen bleiben den Originalsätzen zugeordnet
   let ohne = !restore && inBook() && STORY ? ohneAnfuehrung(bookText()) : null;   // null: Abschnitt hätte keine Buchstaben, dann wie im Buch
@@ -2288,7 +2288,7 @@ function handleChar(ch) {
     voiceAfterChar();
     if (R.pos >= R.text.length) { finishRound(now); return; }
     markCurrent();
-    if (R.uebung && R.uebung.grube && R.text[R.pos - 1] === " ") renderBookInfo();   // Zähler „x von 10“
+    if (R.uebung && R.uebung.grube && R.text[R.pos - 1] === " ") renderBookInfo();   // Zähler „x von n“
   } else {
     if (pressed) pressed.ids.forEach((id) => flash(id, "miss"));
     R.wrong += 1;
@@ -2304,13 +2304,13 @@ function handleChar(ch) {
     R.spans[R.pos].classList.add("err");
     textBox.classList.remove("shake"); void textBox.offsetWidth; textBox.classList.add("shake");
     if (R.uebung && R.uebung.grube) {           // Grube: jeder Fehler – abgerutscht, wieder von unten (Nutzer 08.12.)
-      const u = R.uebung, weit = Math.min(10, R.text.slice(0, R.pos).split(" ").length - 1);
+      const u = R.uebung, mal = grubeMal(u.wort), weit = Math.min(mal, R.text.slice(0, R.pos).split(" ").length - 1);
       u.rutscher = (u.rutscher || 0) + 1; if (S.grube) { S.grube.rutscher = u.rutscher; saveStore(); }
       BK.uebung = u; newRound(); BK.uebung = null; R.wartet = true;
       grubeRutsch();
       // ab dem 3. Abrutscher (Nutzer 09.12.): sagen, welche Taste daneben ging und mit welchem Finger die richtige liegt; die Regel bleibt
       const weg = u.rutscher >= 3 ? tastenWeg(target, ch) : "";
-      $("#satzInfo").innerHTML = tr(`<b class="retry">Abgerutscht${weit ? ` nach ${weit} von 10` : ""}!</b> Wieder ganz unten, noch einmal von vorn.`, `<b class="retry">You slipped${weit ? ` after ${weit} of 10` : ""}!</b> Back at the bottom, start again.`) +
+      $("#satzInfo").innerHTML = tr(`<b class="retry">Abgerutscht${weit ? ` nach ${weit} von ${mal}` : ""}!</b> Wieder ganz unten, noch einmal von vorn.`, `<b class="retry">You slipped${weit ? ` after ${weit} of ${mal}` : ""}!</b> Back at the bottom, start again.`) +
         (weg ? `<span class="grube-tipp">💡 ${weg}</span>` : "");
       return;
     }
@@ -3076,7 +3076,10 @@ function gescheitert() {                            // ein Fehlversuch mehr in d
     `<b class="retry">Attempt ${BK.scheitern.n} failed.</b> Your most frequent wrong keys: <b>${t.join(" ").toUpperCase()}</b>. <button type="button" class="kap-hoeren" data-ueben>🎯 Practise these keys</button>`);
   return true;
 }
-// ---------- Strafrunde „Grube“: nach dem dritten Tod das Wort mit den meisten Fehlern zehnmal ----------
+// ---------- Strafrunde „Grube“: nach dem dritten Tod das Wort mit den meisten Fehlern mehrmals ----------
+// Wie oft: rund 40 Buchstaben am Stück, 4 bis 8 Mal – lange Wörter nicht unfair, kurze nicht zu leicht (Nutzer 09.12.)
+const grubeMal = (wort) => Math.max(4, Math.min(8, Math.round(40 / Math.max(1, wort.length))));
+const malWort = (n) => ({ 4: ["viermal", "four times"], 5: ["fünfmal", "five times"], 6: ["sechsmal", "six times"], 7: ["siebenmal", "seven times"], 8: ["achtmal", "eight times"] })[n] || [n + "-mal", n + " times"];
 function wortFehler(pos) {
   const key = `${BK.cur.id}:${BK.at.k}:${BK.at.a}`, t = R.text;
   if (!BK.wortF || BK.wortF.key !== key) BK.wortF = { key, n: {} };
@@ -3090,7 +3093,7 @@ function grubeStarten() {
   const n = BK.wortF && BK.wortF.key === key ? Object.entries(BK.wortF.n) : [];
   if (!n.length) return false;
   const wort = n.sort((a, b) => b[1] - a[1] || b[0].length - a[0].length)[0][0];
-  BK.uebung = { text: Array(10).fill(wort).join(" "), tasten: [], grube: true, wort };
+  BK.uebung = { text: Array(grubeMal(wort)).fill(wort).join(" "), tasten: [], grube: true, wort };
   S.grube = { b: BK.cur.id, k: BK.at.k, a: BK.at.a, wort, rutscher: 0 }; saveStore();
   stopAudio(); newRound(); BK.uebung = null;
   grubeFall();
@@ -3289,7 +3292,7 @@ function neustartAbschnitt(still) {
   if (!inBook() || !R) return;
   if (R.uebung && R.uebung.grube) {              // Enter in der Grube: kein Ausweg, nur wieder von unten
     const u = R.uebung; BK.uebung = u; stopAudio(); newRound(); BK.uebung = null; R.wartet = true; grubeRutsch();
-    $("#satzInfo").innerHTML = tr(`<b class="retry">Enter hilft hier nicht.</b> Aus der Grube kommst du nur, wenn du <b>${escH(u.wort)}</b> zehnmal ohne Fehler tippst.`, `<b class="retry">Enter does not help here.</b> The only way out is to type <b>${escH(u.wort)}</b> ten times without a mistake.`);
+    $("#satzInfo").innerHTML = tr(`<b class="retry">Enter hilft hier nicht.</b> Aus der Grube kommst du nur, wenn du <b>${escH(u.wort)}</b> ${malWort(grubeMal(u.wort))[0]} ohne Fehler tippst.`, `<b class="retry">Enter does not help here.</b> The only way out is to type <b>${escH(u.wort)}</b> ${malWort(grubeMal(u.wort))[1]} without a mistake.`);
     return;
   }
   BK.neustart = true; stopAudio(); newRound(); R.wartet = true;   // einzelne Fehler unterbrechen die Stimme nicht; sind alle Herzen weg oder Enter, verstummt sie und kommt nicht wieder (Nutzer 07.12.)
@@ -3312,9 +3315,9 @@ function setBookPos(k, a, more) {
 }
 function renderBookInfo() {
   if (R && R.uebung && R.uebung.grube) {
-    const n = Math.min(10, R.text.slice(0, R.pos).split(" ").length - 1), w = escH(R.uebung.wort);
+    const mal = grubeMal(R.uebung.wort), n = Math.min(mal, R.text.slice(0, R.pos).split(" ").length - 1), w = escH(R.uebung.wort);
     $("#lvlTitle").textContent = tr("In der Grube", "In the pit");
-    $("#lvlGoal").innerHTML = tr(`Dreimal gestürzt. Tippe <b>${w}</b> zehnmal, um herauszuklettern · ${Math.max(0, n)} von 10`, `Fell three times. Type <b>${w}</b> ten times to climb out · ${Math.max(0, n)} of 10`);
+    $("#lvlGoal").innerHTML = tr(`Dreimal gestürzt. Tippe <b>${w}</b> ${malWort(mal)[0]}, um herauszuklettern · ${Math.max(0, n)} von ${mal}`, `Fell three times. Type <b>${w}</b> ${malWort(mal)[1]} to climb out · ${Math.max(0, n)} of ${mal}`);
     $("#lvlNote").textContent = tr("An diesem Wort hast du dich am häufigsten vertippt. Jeder Fehler lässt dich abrutschen: dann wieder von vorn.", "This is the word you mistyped most. Every mistake makes you slip: then start again.");
     return;
   }
@@ -3398,7 +3401,7 @@ function bookStep(d, chapter) {
 }
 function openBook(id) {
   if (S.grube && S.grube.b && S.grube.b !== id) {   // Nutzer 09.12.: auch ein anderes Buch ist kein Ausweg aus der Grube
-    toast(tr(`Du steckst noch in der Grube. Erst ${S.grube.wort} zehnmal fehlerfrei tippen, dann geht es auch in andere Bücher.`, `You are still in the pit. Type ${S.grube.wort} ten times without a mistake first, then other books are open again.`));
+    toast(tr(`Du steckst noch in der Grube. Erst ${S.grube.wort} ${malWort(grubeMal(S.grube.wort))[0]} fehlerfrei tippen, dann geht es auch in andere Bücher.`, `You are still in the pit. Type ${S.grube.wort} ${malWort(grubeMal(S.grube.wort))[1]} without a mistake first, then other books are open again.`));
     id = S.grube.b;
   }
   return loadBook(id).then((b) => {

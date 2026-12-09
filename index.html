@@ -3385,6 +3385,10 @@ function bookStep(d, chapter) {
   setBookPos(k, a); BK.last = null; newRound();
 }
 function openBook(id) {
+  if (S.grube && S.grube.b && S.grube.b !== id) {   // Nutzer 09.12.: auch ein anderes Buch ist kein Ausweg aus der Grube
+    toast(tr(`Du steckst noch in der Grube. Erst ${S.grube.wort} zehnmal fehlerfrei tippen, dann geht es auch in andere Bücher.`, `You are still in the pit. Type ${S.grube.wort} ten times without a mistake first, then other books are open again.`));
+    id = S.grube.b;
+  }
   return loadBook(id).then((b) => {
     BK.cur = b; BK.last = null; S.mode = "buch"; S.book = id; tonLaden(id); setTheme(id);
     if (bookPos(id).k >= b.kapitel.length) setBookPos(0, 0);     // zu Ende gelesen: wieder von vorn

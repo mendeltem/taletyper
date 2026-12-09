@@ -103,6 +103,827 @@
     "charlotte"
    ],
    "titel": "Sir William bietet Darcy Elizabeth zum Tanz an"
+  },
+  {
+   "k": 5,
+   "von": 131,
+   "bis": 149,
+   "bild": "gespraeche/k5-a131.jpg",
+   "figuren": [
+    "darcy",
+    "missbingley"
+   ],
+   "titel": "Miss Bingley neckt Darcy wegen Elizabeth"
+  },
+  {
+   "k": 6,
+   "von": 28,
+   "bis": 40,
+   "bild": "gespraeche/k6-a28.jpg",
+   "figuren": [
+    "mrsbennet",
+    "mrbennet",
+    "lydia"
+   ],
+   "titel": "Eltern streiten über die jüngsten Töchter"
+  },
+  {
+   "k": 6,
+   "von": 44,
+   "bis": 64,
+   "bild": "gespraeche/k6-a44.jpg",
+   "figuren": [
+    "mrsbennet",
+    "jane",
+    "elizabeth"
+   ],
+   "titel": "Mrs. Bennets Plan mit dem Pferd"
+  },
+  {
+   "k": 6,
+   "von": 70,
+   "bis": 84,
+   "bild": "gespraeche/k6-a70.jpg",
+   "figuren": [
+    "mrsbennet",
+    "mrbennet",
+    "elizabeth"
+   ],
+   "titel": "Janes Brief beim Frühstück"
+  },
+  {
+   "k": 6,
+   "von": 88,
+   "bis": 100,
+   "bild": "gespraeche/k6-a88.jpg",
+   "figuren": [
+    "elizabeth",
+    "lydia",
+    "kitty"
+   ],
+   "titel": "Elizabeth geht zu Fuß nach Netherfield"
+  },
+  {
+   "k": 7,
+   "von": 19,
+   "bis": 48,
+   "bild": "gespraeche/k7-a19.jpg",
+   "figuren": [
+    "missbingley",
+    "bingley",
+    "darcy"
+   ],
+   "titel": "Spott über Elizabeths morastigen Rock"
+  },
+  {
+   "k": 7,
+   "von": 58,
+   "bis": 81,
+   "bild": "gespraeche/k7-a58.jpg",
+   "figuren": [
+    "elizabeth",
+    "missbingley",
+    "bingley"
+   ],
+   "titel": "Bücher statt Karten in Netherfield"
+  },
+  {
+   "k": 7,
+   "von": 85,
+   "bis": 117,
+   "bild": "gespraeche/k7-a85.jpg",
+   "figuren": [
+    "elizabeth",
+    "missbingley",
+    "darcy"
+   ],
+   "titel": "Gespräch über die vollkommene Dame"
+  },
+  {
+   "k": 7,
+   "von": 122,
+   "bis": 128,
+   "bild": "gespraeche/k7-a122.jpg",
+   "figuren": [
+    "missbingley",
+    "darcy"
+   ],
+   "titel": "Caroline und Darcy über Elizabeth"
+  },
+  {
+   "k": 8,
+   "von": 14,
+   "bis": 63,
+   "bild": "gespraeche/k8-a14.jpg",
+   "figuren": [
+    "mrsbennet",
+    "bingley",
+    "elizabeth"
+   ],
+   "titel": "Mrs. Bennets Triumph im Frühstückszimmer"
+  },
+  {
+   "k": 8,
+   "von": 68,
+   "bis": 95,
+   "bild": "gespraeche/k8-a68.jpg",
+   "figuren": [
+    "elizabeth",
+    "mrsbennet",
+    "bingley"
+   ],
+   "titel": "Mrs. Bennet prahlt im Salon"
+  },
+  {
+   "k": 8,
+   "von": 112,
+   "bis": 118,
+   "bild": "gespraeche/k8-a112.jpg",
+   "figuren": [
+    "elizabeth",
+    "bingley",
+    "lydia"
+   ],
+   "titel": "Bingley verspricht den Ball"
+  },
+  {
+   "k": 9,
+   "von": 11,
+   "bis": 97,
+   "bild": "gespraeche/k9-a11.jpg",
+   "figuren": [
+    "darcy",
+    "missbingley",
+    "bingley"
+   ],
+   "titel": "Briefgeplänkel in Netherfield"
+  },
+  {
+   "k": 9,
+   "von": 111,
+   "bis": 118,
+   "bild": "gespraeche/k9-a111.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy"
+   ],
+   "titel": "Darcy fragt Elizabeth nach dem Reel"
+  },
+  {
+   "k": 9,
+   "von": 127,
+   "bis": 142,
+   "bild": "gespraeche/k9-a127.jpg",
+   "figuren": [
+    "missbingley",
+    "darcy",
+    "elizabeth"
+   ],
+   "titel": "Spaziergang im Gebüsch mit Anzüglichkeiten"
+  },
+  {
+   "k": 9,
+   "von": 146,
+   "bis": 152,
+   "bild": "gespraeche/k9-a146.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy",
+    "missbingley"
+   ],
+   "titel": "Elizabeth verlässt die Gruppe lachend"
+  },
+  {
+   "k": 10,
+   "von": 32,
+   "bis": 40,
+   "bild": "gespraeche/k10-a32.jpg",
+   "figuren": [
+    "missbingley",
+    "bingley",
+    "darcy"
+   ],
+   "titel": "Caroline missbilligt den Ball"
+  },
+  {
+   "k": 10,
+   "von": 53,
+   "bis": 111,
+   "bild": "gespraeche/k10-a53.jpg",
+   "figuren": [
+    "elizabeth",
+    "missbingley",
+    "darcy"
+   ],
+   "titel": "Elizabeth und Darcy necken sich"
+  },
+  {
+   "k": 12,
+   "von": 0,
+   "bis": 23,
+   "bild": "gespraeche/k12-a0.jpg",
+   "figuren": [
+    "mrbennet",
+    "mrsbennet",
+    "jane"
+   ],
+   "titel": "Mr. Bennets Ankündigung beim Frühstück"
+  },
+  {
+   "k": 12,
+   "von": 28,
+   "bis": 33,
+   "bild": "gespraeche/k12-a28.jpg",
+   "figuren": [
+    "mrbennet",
+    "mrsbennet"
+   ],
+   "titel": "Mr. Bennet liest Collins' Brief vor"
+  },
+  {
+   "k": 12,
+   "von": 56,
+   "bis": 74,
+   "bild": "gespraeche/k12-a56.jpg",
+   "figuren": [
+    "mrbennet",
+    "jane",
+    "elizabeth"
+   ],
+   "titel": "Mr. Bennets Brief von Mr. Collins"
+  },
+  {
+   "k": 12,
+   "von": 90,
+   "bis": 100,
+   "bild": "gespraeche/k12-a90.jpg",
+   "figuren": [
+    "mrsbennet",
+    "collins"
+   ],
+   "titel": "Mrs. Bennet und Mr. Collins beim Frühstück"
+  },
+  {
+   "k": 13,
+   "von": 19,
+   "bis": 47,
+   "bild": "gespraeche/k13-a19.jpg",
+   "figuren": [
+    "mrsbennet",
+    "collins",
+    "mrbennet"
+   ],
+   "titel": "Collins schmeichelt Lady Catherine"
+  },
+  {
+   "k": 13,
+   "von": 60,
+   "bis": 68,
+   "bild": "gespraeche/k13-a60.jpg",
+   "figuren": [
+    "lydia",
+    "collins",
+    "elizabeth"
+   ],
+   "titel": "Lydia unterbricht Collins' Predigt"
+  },
+  {
+   "k": 15,
+   "von": 49,
+   "bis": 87,
+   "bild": "gespraeche/k15-a49.jpg",
+   "figuren": [
+    "elizabeth",
+    "wickham"
+   ],
+   "titel": "Wickham spricht über Darcy"
+  },
+  {
+   "k": 15,
+   "von": 91,
+   "bis": 180,
+   "bild": "gespraeche/k15-a91.jpg",
+   "figuren": [
+    "elizabeth",
+    "wickham"
+   ],
+   "titel": "Wickhams Bericht über Darcy"
+  },
+  {
+   "k": 15,
+   "von": 188,
+   "bis": 200,
+   "bild": "gespraeche/k15-a188.jpg",
+   "figuren": [
+    "collins",
+    "wickham",
+    "elizabeth"
+   ],
+   "titel": "Wickham fragt Elizabeth über Lady Catherine"
+  },
+  {
+   "k": 15,
+   "von": 204,
+   "bis": 211,
+   "bild": "gespraeche/k15-a204.jpg",
+   "figuren": [
+    "elizabeth",
+    "wickham"
+   ],
+   "titel": "Elizabeth und Wickham über Lady Catherine"
+  },
+  {
+   "k": 16,
+   "von": 6,
+   "bis": 24,
+   "bild": "gespraeche/k16-a6.jpg",
+   "figuren": [
+    "elizabeth",
+    "jane"
+   ],
+   "titel": "Jane verteidigt Darcy, Elizabeth zweifelt"
+  },
+  {
+   "k": 17,
+   "von": 27,
+   "bis": 28,
+   "bild": "gespraeche/k17-a27.jpg",
+   "figuren": [
+    "elizabeth",
+    "charlotte"
+   ],
+   "titel": "Elizabeth ärgert sich, Charlotte tröstet"
+  },
+  {
+   "k": 17,
+   "von": 39,
+   "bis": 62,
+   "bild": "gespraeche/k17-a39.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy"
+   ],
+   "titel": "Elizabeth neckt Darcy beim Tanz"
+  },
+  {
+   "k": 17,
+   "von": 67,
+   "bis": 69,
+   "bild": "gespraeche/k17-a67.jpg",
+   "figuren": [
+    "darcy",
+    "elizabeth"
+   ],
+   "titel": "Elizabeth verteidigt Wickham gegen Darcy"
+  },
+  {
+   "k": 17,
+   "von": 85,
+   "bis": 115,
+   "bild": "gespraeche/k17-a85.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy"
+   ],
+   "titel": "Elizabeth mustert Darcys Charakter im Ballsaal"
+  },
+  {
+   "k": 17,
+   "von": 120,
+   "bis": 140,
+   "bild": "gespraeche/k17-a120.jpg",
+   "figuren": [
+    "elizabeth",
+    "missbingley"
+   ],
+   "titel": "Caroline verleumdet Wickham, Elizabeth empört"
+  },
+  {
+   "k": 17,
+   "von": 146,
+   "bis": 163,
+   "bild": "gespraeche/k17-a146.jpg",
+   "figuren": [
+    "elizabeth",
+    "jane"
+   ],
+   "titel": "Elizabeth und Jane sprechen über Wickham"
+  },
+  {
+   "k": 17,
+   "von": 170,
+   "bis": 179,
+   "bild": "gespraeche/k17-a170.jpg",
+   "figuren": [
+    "collins",
+    "elizabeth",
+    "charlotte"
+   ],
+   "titel": "Collins entdeckt Darcys Verwandtschaft"
+  },
+  {
+   "k": 17,
+   "von": 230,
+   "bis": 233,
+   "bild": "gespraeche/k17-a230.jpg",
+   "figuren": [
+    "elizabeth",
+    "mrsbennet",
+    "darcy"
+   ],
+   "titel": "Mrs. Bennet spricht zu laut"
+  },
+  {
+   "k": 18,
+   "von": 6,
+   "bis": 111,
+   "bild": "gespraeche/k18-a6.jpg",
+   "figuren": [
+    "elizabeth",
+    "collins"
+   ],
+   "titel": "Collins hält um eine Unterredung an"
+  },
+  {
+   "k": 19,
+   "von": 10,
+   "bis": 59,
+   "bild": "gespraeche/k19-a10.jpg",
+   "figuren": [
+    "mrsbennet",
+    "mrbennet",
+    "elizabeth"
+   ],
+   "titel": "Mr. Bennets trockene Entscheidung"
+  },
+  {
+   "k": 19,
+   "von": 99,
+   "bis": 113,
+   "bild": "gespraeche/k19-a99.jpg",
+   "figuren": [
+    "mrsbennet",
+    "collins",
+    "charlotte"
+   ],
+   "titel": "Collins lehnt die Werbung höflich ab"
+  },
+  {
+   "k": 20,
+   "von": 31,
+   "bis": 40,
+   "bild": "gespraeche/k20-a31.jpg",
+   "figuren": [
+    "elizabeth",
+    "jane"
+   ],
+   "titel": "Jane liest Carolines Brief vor"
+  },
+  {
+   "k": 20,
+   "von": 45,
+   "bis": 118,
+   "bild": "gespraeche/k20-a45.jpg",
+   "figuren": [
+    "elizabeth",
+    "jane"
+   ],
+   "titel": "Elizabeth tröstet Jane wegen Carolines Brief"
+  },
+  {
+   "k": 21,
+   "von": 58,
+   "bis": 73,
+   "bild": "gespraeche/k21-a58.jpg",
+   "figuren": [
+    "collins",
+    "mrbennet",
+    "mrsbennet"
+   ],
+   "titel": "Collins' schnelle Rückkehr nach Longbourn"
+  },
+  {
+   "k": 21,
+   "von": 93,
+   "bis": 100,
+   "bild": "gespraeche/k21-a93.jpg",
+   "figuren": [
+    "elizabeth",
+    "charlotte"
+   ],
+   "titel": "Charlottes vernünftige Heirat mit Mr. Collins"
+  },
+  {
+   "k": 22,
+   "von": 84,
+   "bis": 98,
+   "bild": "gespraeche/k22-a84.jpg",
+   "figuren": [
+    "mrsbennet",
+    "mrbennet"
+   ],
+   "titel": "Mrs. Bennet klagt über die Erbfolge"
+  },
+  {
+   "k": 23,
+   "von": 26,
+   "bis": 106,
+   "bild": "gespraeche/k23-a26.jpg",
+   "figuren": [
+    "elizabeth",
+    "jane"
+   ],
+   "titel": "Jane und Elizabeth allein im Wohnzimmer"
+  },
+  {
+   "k": 23,
+   "von": 116,
+   "bis": 129,
+   "bild": "gespraeche/k23-a116.jpg",
+   "figuren": [
+    "mrbennet",
+    "elizabeth"
+   ],
+   "titel": "Mr. Bennet neckt Elizabeth wegen Wickham"
+  },
+  {
+   "k": 24,
+   "von": 35,
+   "bis": 74,
+   "bild": "gespraeche/k24-a35.jpg",
+   "figuren": [
+    "elizabeth",
+    "gardiner"
+   ],
+   "titel": "Trost für Elizabeth wegen Jane"
+  },
+  {
+   "k": 25,
+   "von": 2,
+   "bis": 39,
+   "bild": "gespraeche/k25-a2.jpg",
+   "figuren": [
+    "elizabeth",
+    "gardiner"
+   ],
+   "titel": "Die warnende Tante"
+  },
+  {
+   "k": 25,
+   "von": 50,
+   "bis": 59,
+   "bild": "gespraeche/k25-a50.jpg",
+   "figuren": [
+    "elizabeth",
+    "charlotte"
+   ],
+   "titel": "Charlotte bittet Elizabeth um Besuch"
+  },
+  {
+   "k": 26,
+   "von": 44,
+   "bis": 86,
+   "bild": "gespraeche/k26-a44.jpg",
+   "figuren": [
+    "elizabeth",
+    "gardiner"
+   ],
+   "titel": "Elizabeth und Mrs. Gardiner im Gespräch"
+  },
+  {
+   "k": 27,
+   "von": 51,
+   "bis": 61,
+   "bild": "gespraeche/k27-a51.jpg",
+   "figuren": [
+    "collins",
+    "charlotte",
+    "elizabeth"
+   ],
+   "titel": "Mr. Collins preist Lady Catherine"
+  },
+  {
+   "k": 27,
+   "von": 71,
+   "bis": 93,
+   "bild": "gespraeche/k27-a71.jpg",
+   "figuren": [
+    "elizabeth",
+    "mary"
+   ],
+   "titel": "Lady Catherine und Miss de Bourgh am Gartentor"
+  },
+  {
+   "k": 28,
+   "von": 5,
+   "bis": 11,
+   "bild": "gespraeche/k28-a5.jpg",
+   "figuren": [
+    "collins",
+    "gardiner"
+   ],
+   "titel": "Collins bewundert Lady Catherines Einladung"
+  },
+  {
+   "k": 28,
+   "von": 85,
+   "bis": 144,
+   "bild": "gespraeche/k28-a85.jpg",
+   "figuren": [
+    "elizabeth",
+    "ladycatherine",
+    "charlotte"
+   ],
+   "titel": "Lady Catherine befragt Elizabeth in Rosings"
+  },
+  {
+   "k": 30,
+   "von": 18,
+   "bis": 43,
+   "bild": "gespraeche/k30-a18.jpg",
+   "figuren": [
+    "ladycatherine",
+    "darcy",
+    "elizabeth"
+   ],
+   "titel": "Lady Catherine spricht über Musik"
+  },
+  {
+   "k": 30,
+   "von": 50,
+   "bis": 93,
+   "bild": "gespraeche/k30-a50.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy"
+   ],
+   "titel": "Am Klavier in Rosings"
+  },
+  {
+   "k": 31,
+   "von": 11,
+   "bis": 24,
+   "bild": "gespraeche/k31-a11.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy"
+   ],
+   "titel": "Elizabeth und Darcy im Pfarrhaus"
+  },
+  {
+   "k": 31,
+   "von": 28,
+   "bis": 54,
+   "bild": "gespraeche/k31-a28.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy"
+   ],
+   "titel": "Darcy rückt Elizabeth näher"
+  },
+  {
+   "k": 32,
+   "von": 16,
+   "bis": 55,
+   "bild": "gespraeche/k32-a16.jpg",
+   "figuren": [
+    "elizabeth"
+   ],
+   "titel": "Spaziergang mit Colonel Fitzwilliam"
+  },
+  {
+   "k": 32,
+   "von": 60,
+   "bis": 92,
+   "bild": "gespraeche/k32-a60.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy"
+   ],
+   "titel": "Elizabeths Empörung auf dem Spaziergang"
+  },
+  {
+   "k": 32,
+   "von": 104,
+   "bis": 110,
+   "bild": "gespraeche/k32-a104.jpg",
+   "figuren": [
+    "elizabeth"
+   ],
+   "titel": "Elizabeths Empörung über Darcy"
+  },
+  {
+   "k": 33,
+   "von": 57,
+   "bis": 121,
+   "bild": "gespraeche/k33-a57.jpg",
+   "figuren": [
+    "elizabeth",
+    "darcy"
+   ],
+   "titel": "Darcys Antrag und Elizabeths Abweisung"
+  },
+  {
+   "k": 36,
+   "von": 9,
+   "bis": 15,
+   "bild": "gespraeche/k36-a9.jpg",
+   "figuren": [
+    "elizabeth",
+    "ladycatherine"
+   ],
+   "titel": "Lady Catherine beklagt den Verlust"
+  },
+  {
+   "k": 36,
+   "von": 19,
+   "bis": 52,
+   "bild": "gespraeche/k36-a19.jpg",
+   "figuren": [
+    "elizabeth",
+    "ladycatherine",
+    "collins"
+   ],
+   "titel": "Lady Catherine besteht auf Verlängerung"
+  },
+  {
+   "k": 37,
+   "von": 46,
+   "bis": 53,
+   "bild": "gespraeche/k37-a46.jpg",
+   "figuren": [
+    "elizabeth",
+    "mary"
+   ],
+   "titel": "Abfahrt von Hunsford in der Kutsche"
+  },
+  {
+   "k": 38,
+   "von": 6,
+   "bis": 43,
+   "bild": "gespraeche/k38-a6.jpg",
+   "figuren": [
+    "lydia",
+    "elizabeth",
+    "jane"
+   ],
+   "titel": "Lydias Hut und Neuigkeiten im Gasthof"
+  },
+  {
+   "k": 38,
+   "von": 86,
+   "bis": 98,
+   "bild": "gespraeche/k38-a86.jpg",
+   "figuren": [
+    "lydia",
+    "mary"
+   ],
+   "titel": "Lydia prahlt, Mary liest lieber"
+  },
+  {
+   "k": 39,
+   "von": 6,
+   "bis": 14,
+   "bild": "gespraeche/k39-a6.jpg",
+   "figuren": [
+    "elizabeth",
+    "jane"
+   ],
+   "titel": "Elizabeth und Jane im Gespräch"
+  },
+  {
+   "k": 39,
+   "von": 19,
+   "bis": 72,
+   "bild": "gespraeche/k39-a19.jpg",
+   "figuren": [
+    "elizabeth",
+    "jane"
+   ],
+   "titel": "Elizabeth und Jane über Wickhams Charakter"
+  },
+  {
+   "k": 39,
+   "von": 91,
+   "bis": 121,
+   "bild": "gespraeche/k39-a91.jpg",
+   "figuren": [
+    "elizabeth",
+    "mrsbennet"
+   ],
+   "titel": "Mrs. Bennet klagt über Jane und die Collinses"
+  },
+  {
+   "k": 40,
+   "von": 7,
+   "bis": 20,
+   "bild": "gespraeche/k40-a7.jpg",
+   "figuren": [
+    "mrsbennet",
+    "lydia",
+    "kitty"
+   ],
+   "titel": "Klage um Brightons Abreise"
   }
  ]
 }

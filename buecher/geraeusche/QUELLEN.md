@@ -12,7 +12,7 @@ Erzeugt von `buecher/geraeusche.py`; die Dateien sind die Vorschauen in hoher Qu
 - `husten.ogg`: [Cough cough](https://freesound.org/people/1980supra/sounds/326096/) von 1980supra, 1 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - `kaminfeuer.ogg`: [Fireplace_Outside_Fire_3](https://freesound.org/people/SMKoski02/sounds/868895/) von SMKoski02, 33 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - `klopfen.ogg`: [Knock on Door/Wood | Knocking 3 Times on Wood.mp3](https://freesound.org/people/sukondi/sounds/553297/) von sukondi, 2 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- `kutsche.ogg`: [R23-54-Horse Carriage in Distance.wav](https://freesound.org/people/craigsmith/sounds/479797/) von craigsmith, 19 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+- `kutsche.ogg`: [R23-54-Horse Carriage in Distance.wav](https://freesound.org/people/craigsmith/sounds/479797/) von craigsmith, 19 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/); die ersten 3,2 s (gesprochene Ansage „8-7“ der Aufnahme) abgeschnitten
 - `kutsche-fahrt.ogg`: [old horse drawn carriage drives past](https://freesound.org/people/Garuda1982/sounds/631829/) von Garuda1982, 22 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - `lachen-gruppe.ogg`: [CRWDLaff_Sparse Chatter And Laughter_ShaneVincent_GSC24_FUMA-AmbeoVR.wav](https://freesound.org/people/ShangusBurger/sounds/764074/) von ShangusBurger, 5 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - `landschaft-voegel.ogg`: [Dawn chorus.wav](https://freesound.org/people/Synge101/sounds/611453/) von Synge101, 96 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)

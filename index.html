@@ -2826,6 +2826,9 @@ $("#btnLayout").addEventListener("click", () => openLayoutEd());
 // Beim Start wird nichts davon geladen: die Liste erst beim Öffnen der Auswahl, ein Buch erst, wenn es gewählt ist.
 // Eigene Texte (Kennung "eigen-…") liegen nur im Browser (IndexedDB) und werden nie über das Netz geschickt.
 const BOOK_DIR = "buecher/";
+// Große Dateien eines Buchs (Aufnahmen, Bilder) können in einem eigenen Repository liegen: Eintrag "ort" in buecher/index.json,
+// z. B. "../taletyper-emma/". Dort gilt derselbe Aufbau (ton/<id>/, bilder/<id>/). Ohne "ort" liegt alles hier.
+const buchOrt = (id) => ((typeof BK !== "undefined" && BK.list || []).find((b) => b.id === id) || {}).ort || BOOK_DIR;
 const BK = { list: null, own: null, data: {}, cur: null, at: null, last: null, open: false, busy: false };
 function inBook() { return S.mode === "buch" && !!BK.cur; }
 const isOwn = (id) => String(id).startsWith("eigen-");
@@ -3187,7 +3190,7 @@ function figurenOeffnen() {
     STAT.zuvor = document.activeElement; $("#statOv").hidden = false;
     $("#statTitel").textContent = tr("Die Figuren", "The characters"); $("#statZu").textContent = tr("Schließen", "Close");
     $("#statInhalt").innerHTML = `<p class="stat-hinweis">${tr("Jede Hauptfigur ist einmal gemalt; nach diesen Bildern entstehen die Bilder der Gespräche.", "Each main character is painted once; the pictures of the conversations are painted from these.")}</p>` +
-      `<div class="figuren">${l.map((f) => `<figure><img src="${BOOK_DIR}bilder/${bid}/figuren/${f.id}.jpg" alt="${escH(f.name)}" loading="lazy" width="192" height="256"><figcaption><b>${escH(f.name)}</b><span>${escH(tr(f.de, f.en))}</span></figcaption></figure>`).join("")}</div>`;
+      `<div class="figuren">${l.map((f) => `<figure><img src="${buchOrt(bid)}bilder/${bid}/figuren/${f.id}.jpg" alt="${escH(f.name)}" loading="lazy" width="192" height="256"><figcaption><b>${escH(f.name)}</b><span>${escH(tr(f.de, f.en))}</span></figcaption></figure>`).join("")}</div>`;
     $("#statZu").focus();
   });
 }
@@ -3430,7 +3433,7 @@ function renderBooks() {
       : `${escH(b.autor)}, ${b.jahr} · ${b.sprache === "de" ? tr("Deutsch", "German") : tr("Englisch", "English")} · ${fmt(b.zeichen)} ${tr("Zeichen in", "characters in")} ${fmt(b.abschnitte)} ${tr("Abschnitten", "passages")}` +
         (b.hoerspiel ? tr(` · Hörspiel`, ` · audio drama`) : b.ton ? tr(` · eingesprochen`, ` · narrated`) : "") + (b.hinweis ? ` · ${escH(tr(b.hinweis, b.hinweis === "Maschinelle Übersetzung" ? "machine translation" : "modern translation"))}` : "") + (missingChars(b.sprache).length ? tr(` · <b>auf diesem Layout fehlen ${missingChars(b.sprache).join(" ")}</b>`, ` · <b>missing on this layout: ${missingChars(b.sprache).join(" ")}</b>`) : "");
     return `<li><button type="button" class="book" data-book="${escH(b.id)}" aria-current="${inBook() && BK.cur.id === b.id}">
-      <span class="n">${STORY && BUCHBILD[b.basis || b.id] ? `<img class="cover" alt="" src="${BOOK_DIR}bilder/${b.basis || b.id}/${BUCHBILD[b.basis || b.id]}">` : i + 1}</span><span><b>${escH(b.titel)}</b><span class="meta">${meta}</span></span>
+      <span class="n">${STORY && BUCHBILD[b.basis || b.id] ? `<img class="cover" alt="" src="${buchOrt(b.basis || b.id)}bilder/${b.basis || b.id}/${BUCHBILD[b.basis || b.id]}">` : i + 1}</span><span><b>${escH(b.titel)}</b><span class="meta">${meta}</span></span>
       <span class="bar"><i style="width:${read ? 100 : p}%"></i></span><small>${STORY && st ? (() => { const fk = Math.min(st.mk ?? st.k ?? 0, b.kapitel), ok = erf().kap[b.id] || {}; return etappenHtml(b.kapitel, fk, read ? -1 : st.k, 0, () => 1, (i) => kapFarbe(ok[i]), (i) => tr(`Kapitel ${i + 1}`, `Chapter ${i + 1}`), true) + tr(`<b>${fk} von ${b.kapitel} Kapiteln geschafft</b> · `, `<b>${fk} of ${b.kapitel} chapters done</b> · `); })() : ""}${stand}${STORY && erf().fehlerfrei[b.id] ? ` · 🏅 ${tr(`${erf().fehlerfrei[b.id]} Kapitel fehlerfrei`, `${erf().fehlerfrei[b.id]} chapters error-free`)}` : ""}</small></button>${
       st && !isOwn(b.id) ? `<p class="reset-note"><button type="button" data-reset="${escH(b.id)}">${BK.resetArm === b.id ? tr("Wirklich von vorn? Noch einmal klicken", "Really start over? Click again") : tr("Von vorn beginnen", "Start over")}</button></p>` : ""}${
       isOwn(b.id) ? `<p class="own-note">${escH(b.fremd)} <button type="button" data-own-del="${escH(b.id)}">${tr("Entfernen", "Remove")}</button></p>` : ""}</li>`;
@@ -3506,7 +3509,7 @@ function szeneUpdate() {
   // Gesprächsbild (Nutzer 09.12.): solange ein Gespräch läuft, zeigt es die beteiligten Figuren; Geräusche bleiben die des Schauplatzes
   comicUpdate(objekt ? null : bild);
   if (!bild) { el.classList.remove("an"); return; }
-  const url = `${BOOK_DIR}bilder/${basisId(BK.cur.id)}/${bild}`;
+  const url = `${buchOrt(basisId(BK.cur.id))}bilder/${basisId(BK.cur.id)}/${bild}`;
   if (el.dataset.bild === url) { el.classList.add("an"); return; }
   const img = new Image();
   img.onload = () => {                                   // Ortswechsel: altes Bild ausblenden, dann das neue einblenden
@@ -3525,7 +3528,7 @@ function comicUpdate(ortBild) {
   const gs = imKap.length ? imKap[imKap.length - 1] : null, jetzt = gs && BK.at.a <= gs.bis;
   const bild = gs ? gs.bild : ortBild;
   if (!bild || !inBook() || !STORY) { fig.hidden = true; document.body.classList.remove("mit-comic"); return; }
-  const url = `${BOOK_DIR}bilder/${basisId(BK.cur.id)}/${bild}`, img = $("#comicImg");
+  const url = `${buchOrt(basisId(BK.cur.id))}bilder/${basisId(BK.cur.id)}/${bild}`, img = $("#comicImg");
   $("#comicTxt").textContent = gs && !EN ? gs.titel || "" : "";
   $("#comicTxt").hidden = !$("#comicTxt").textContent;
   fig.classList.toggle("jetzt", !!jetzt); fig.hidden = false; document.body.classList.add("mit-comic");
@@ -3556,7 +3559,7 @@ function dingeUpdate(ort) {
   const paar = (ort && b[ort]) || b["*"] || [];
   imgs.forEach((img, i) => {
     const name = paar[i]; if (!name) { img.classList.remove("an"); return; }
-    const url = `${BOOK_DIR}bilder/${basisId(BK.cur.id)}/dinge/${name}.webp`;
+    const url = `${buchOrt(basisId(BK.cur.id))}bilder/${basisId(BK.cur.id)}/dinge/${name}.webp`;
     if (img.dataset.url === url) { img.classList.add("an"); return; }
     img.classList.remove("an");
     const neu = new Image();
@@ -3943,7 +3946,7 @@ function tonLaden(id) {
   const e = (BK.list || []).find((b) => b.id === id);
   if (isOwn(id) || id in TON || !e || !e.ton) return;
   TON[id] = null;
-  fetch(BOOK_DIR + "ton/" + id + "/index.json").then((r) => (r.ok ? r.json() : null)).then((j) => {
+  fetch(buchOrt(id) + "ton/" + id + "/index.json").then((r) => (r.ok ? r.json() : null)).then((j) => {
     TON[id] = j; renderVoice(); atmoUpdate();
     if (R && R.passageWait && inBook() && BK.cur.id === id) { R.passageWait = false; speakPassage(); }   // Aufnahmen kamen nach dem Start
   }, () => { if (R && R.passageWait) { R.passageWait = false; speakPassage(); } });
@@ -3953,7 +3956,7 @@ function satzKey(s) {                     // FNV-1a über die UTF-16-Zeichen, da
   for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
   return (h >>> 0).toString(16).padStart(8, "0") + "_" + s.length;
 }
-const tonDatei = (txt) => { const t = inBook() && TON[BK.cur.id]; const f = t && t.saetze && t.saetze[satzKey(txt)]; return f ? `${BOOK_DIR}ton/${BK.cur.id}/${f}` : null; };
+const tonDatei = (txt) => { const t = inBook() && TON[BK.cur.id]; const f = t && t.saetze && t.saetze[satzKey(txt)]; return f ? `${buchOrt(BK.cur.id)}ton/${BK.cur.id}/${f}` : null; };
 const AUD = { el: null, q: [] };
 function markReading(i) {
   if (!R || !R.spans) return;

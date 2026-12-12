@@ -113,3 +113,17 @@ des Trainers gebracht, Seitenzahlen, Fußnotenzeichen, Titelblatt und Anmerkunge
 - Abgerufen am: 2026-12-06
 - Lizenz: Werk gemeinfrei (Autorin seit mehr als 70 Jahren tot). Ausgabe von Standard Ebooks, deren Beiträge unter CC0 1.0 stehen (https://creativecommons.org/publicdomain/zero/1.0/).
 - Datei: `buecher/austen-pride.json`
+
+## Emma
+
+- Autor: Jane Austen (gestorben 1817)
+- Erstveröffentlichung: 1815
+- Sprache: Englisch
+- Quelle: Standard Ebooks
+- Adresse: https://standardebooks.org/ebooks/jane-austen/emma
+- Stand der Quelle: 68be953da29805a3f0474027f65727c917064c03
+- Abgerufen am: 2026-12-12
+- Lizenz: Werk gemeinfrei (Autorin seit mehr als 70 Jahren tot). Ausgabe von Standard Ebooks, deren Beiträge unter CC0 1.0 stehen (https://creativecommons.org/publicdomain/zero/1.0/).
+- Datei: `buecher/austen-emma.json`
+- Deutsche Fassung: `buecher/austen-emma-de.json`, maschinell aus dieser Ausgabe übersetzt.
+- Aufnahmen und Bilder liegen in einem eigenen Repository (`taletyper-emma`), siehe dessen README.

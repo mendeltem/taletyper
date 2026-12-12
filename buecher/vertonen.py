@@ -134,14 +134,14 @@ NAMEN["austen-emma"] = {
                 "janefairfax": "janefairfax", "isabella": "isabella", "mrwoodhouse": "mrwoodhouse", "knightley": "knightley",
                 "frank": "frank", "elton": "elton", "mrweston": "mrweston", "johnknightley": "johnknightley"},
     "maennlich": {"mrwoodhouse", "knightley", "frank", "elton", "mrweston", "johnknightley"}}
-BESETZUNG["austen-emma-de"] = {
-    "erzaehler": ("ramona", 1.00, 0.98), "mann": ("emo:neutral", 1.00, 0.95), "frau": ("ramona", 1.05, 1.02),
-    "emma": ("eva", 1.00, 1.02), "harriet": ("eva", 1.12, 1.05), "missbates": ("kerstin", 1.08, 1.12),
-    "mrsweston": ("ramona", 0.95, 0.98), "mrselton": ("eva", 0.95, 1.04), "janefairfax": ("kerstin", 0.97, 0.96),
-    "isabella": ("ramona", 1.10, 1.02), "mrwoodhouse": ("thorsten-m", 0.95, 0.88), "knightley": ("thorsten", 0.92, 0.94),
+BESETZUNG["austen-emma-de"] = {   # 12.12.: Erzählerin Eva statt Ramona (Nutzerwahl nach Hörprobe; Ramona wird am schlechtesten verstanden: 0,89 gegen 0,97)
+    "erzaehler": ("eva", 1.00, 1.00), "mann": ("emo:neutral", 1.00, 0.95), "frau": ("kerstin", 1.05, 1.00),
+    "emma": ("kerstin", 1.00, 1.03), "harriet": ("eva", 1.10, 1.10), "missbates": ("kerstin", 1.10, 1.14),
+    "mrsweston": ("kerstin", 0.94, 0.93), "mrselton": ("eva", 0.96, 0.92), "janefairfax": ("kerstin", 0.93, 0.98),
+    "isabella": ("eva", 1.08, 1.06), "mrwoodhouse": ("thorsten-m", 0.95, 0.88), "knightley": ("thorsten", 0.92, 0.94),
     "frank": ("emo:neutral", 1.05, 1.04), "elton": ("emo:amused", 1.03, 1.04), "mrweston": ("thorsten-m", 1.00, 1.00),
     "johnknightley": ("emo:neutral", 0.96, 0.97), "holmes": ("emo:neutral", 0.95, 0.95), "tief": ("thorsten-m", 0.85, 0.94),
-    "kobold": ("emo:neutral", 1.10, 1.04), "alt": ("kerstin", 0.88, 0.92), "kind": ("eva", 1.12, 1.04)}
+    "kobold": ("emo:neutral", 1.10, 1.04), "alt": ("kerstin", 0.88, 0.92), "kind": ("eva", 1.14, 1.12)}
 NAMEN["austen-emma-de"] = {**NAMEN["austen-emma"], "paare": NAMEN["austen-emma"]["paare"] + [("ihr vater", "mrwoodhouse"),
     ("herr knightley", "knightley"), ("herr woodhouse", "mrwoodhouse"), ("herr elton", "elton"), ("herr weston", "mrweston"),
     ("frau weston", "mrsweston"), ("frau elton", "mrselton"), ("fräulein bates", "missbates"), ("fräulein woodhouse", "emma")]}

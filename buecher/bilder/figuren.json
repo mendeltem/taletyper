@@ -146,5 +146,85 @@
    "de": "Die Vermieterin in der Baker Street.",
    "en": "The landlady at Baker Street."
   }
+ ],
+ "austen-emma": [
+  {
+   "id": "emma",
+   "name": "Emma Woodhouse",
+   "de": "21, schön, klug und reich; stiftet gern Ehen und irrt sich dabei.",
+   "en": "21, handsome, clever and rich; loves matchmaking and gets it wrong."
+  },
+  {
+   "id": "harriet",
+   "name": "Harriet Smith",
+   "de": "17, hübsch und gutgläubig, Emmas Schützling.",
+   "en": "17, pretty and trusting, Emma's protégée."
+  },
+  {
+   "id": "knightley",
+   "name": "Mr. Knightley",
+   "de": "Gutsherr von Donwell, der Einzige, der Emma widerspricht.",
+   "en": "Master of Donwell, the only one who contradicts Emma."
+  },
+  {
+   "id": "mrwoodhouse",
+   "name": "Mr. Woodhouse",
+   "de": "Emmas Vater, ängstlich um die Gesundheit aller.",
+   "en": "Emma's father, anxious about everyone's health."
+  },
+  {
+   "id": "mrsweston",
+   "name": "Mrs. Weston",
+   "de": "Früher Emmas Gouvernante Miss Taylor, jetzt verheiratet in Randalls.",
+   "en": "Once Emma's governess Miss Taylor, now married at Randalls."
+  },
+  {
+   "id": "mrweston",
+   "name": "Mr. Weston",
+   "de": "Herr von Randalls, gesellig und gutmütig, Franks Vater.",
+   "en": "Master of Randalls, sociable and good-natured, Frank's father."
+  },
+  {
+   "id": "frank",
+   "name": "Frank Churchill",
+   "de": "Mr. Westons Sohn, charmant und mit einem Geheimnis.",
+   "en": "Mr. Weston's son, charming and with a secret."
+  },
+  {
+   "id": "janefairfax",
+   "name": "Jane Fairfax",
+   "de": "Miss Bates' Nichte, elegant, begabt und verschlossen.",
+   "en": "Miss Bates's niece, elegant, accomplished and reserved."
+  },
+  {
+   "id": "missbates",
+   "name": "Miss Bates",
+   "de": "Gutherzige Nachbarin, die ohne Pause redet.",
+   "en": "Kind-hearted neighbour who talks without pause."
+  },
+  {
+   "id": "elton",
+   "name": "Mr. Elton",
+   "de": "Der junge Pfarrer von Highbury, ehrgeizig.",
+   "en": "The young vicar of Highbury, ambitious."
+  },
+  {
+   "id": "mrselton",
+   "name": "Mrs. Elton",
+   "de": "Seine Frau, eitel und aufdringlich.",
+   "en": "His wife, vain and pushy."
+  },
+  {
+   "id": "isabella",
+   "name": "Isabella Knightley",
+   "de": "Emmas ältere Schwester in London, besorgte Mutter.",
+   "en": "Emma's elder sister in London, an anxious mother."
+  },
+  {
+   "id": "johnknightley",
+   "name": "Mr. John Knightley",
+   "de": "Isabellas Mann, Anwalt, Bruder von Mr. Knightley, kurz angebunden.",
+   "en": "Isabella's husband, a lawyer, Mr. Knightley's brother, short-tempered."
+  }
  ]
 }

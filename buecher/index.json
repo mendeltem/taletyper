@@ -130,5 +130,33 @@
   "basis": "doyle-sherlock",
   "hinweis": "Maschinelle Übersetzung",
   "ton": 7607
+ },
+ {
+  "id": "austen-emma",
+  "titel": "Emma",
+  "autor": "Jane Austen",
+  "sprache": "en",
+  "jahr": 1815,
+  "abschnitte": 10255,
+  "zeichen": 870710,
+  "thema": "regency",
+  "ton": 10223,
+  "uebersetzung": "de",
+  "ort": "../taletyper-emma/"
+ },
+ {
+  "id": "austen-emma-de",
+  "titel": "Emma",
+  "autor": "Jane Austen",
+  "sprache": "de",
+  "jahr": 1815,
+  "abschnitte": 10255,
+  "zeichen": 982852,
+  "thema": "regency",
+  "uebersetzung": "en",
+  "basis": "austen-emma",
+  "hinweis": "Maschinelle Übersetzung",
+  "ort": "../taletyper-emma/",
+  "ton": 10293
  }
 ]

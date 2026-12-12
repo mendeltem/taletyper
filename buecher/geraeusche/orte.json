@@ -89,5 +89,48 @@
    "regen-fenster",
    "nebelhorn"
   ]
+ },
+ "austen-emma": {
+  "hartfield-salon": [
+   "kaminfeuer"
+  ],
+  "hartfield-garten": [
+   "landschaft-voegel"
+  ],
+  "highbury-strasse": [
+   "strasse-pferde"
+  ],
+  "ford-laden": [],
+  "bates-wohnung": [
+   "kaminfeuer"
+  ],
+  "randalls-salon": [
+   "kaminfeuer"
+  ],
+  "pfarrhaus": [
+   "landschaft-voegel"
+  ],
+  "crown-ballsaal": [
+   "ballsaal-stimmen"
+  ],
+  "donwell-innen": [],
+  "donwell-garten": [
+   "landschaft-voegel",
+   "bach"
+  ],
+  "box-hill": [
+   "wind",
+   "landschaft-voegel"
+  ],
+  "kutsche": [
+   "kutsche-fahrt"
+  ],
+  "landstrasse": [
+   "landschaft-voegel",
+   "wind"
+  ],
+  "london-stadthaus": [
+   "strasse-pferde"
+  ]
  }
 }

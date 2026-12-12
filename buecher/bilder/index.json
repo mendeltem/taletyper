@@ -682,5 +682,871 @@
     "wind"
    ]
   }
+ ],
+ "austen-emma": [
+  {
+   "ab": 0,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 1,
+   "a": 0,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 1,
+   "a": 30,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 1,
+   "a": 59,
+   "bild": "bates-wohnung.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 1,
+   "a": 81,
+   "bild": "randalls-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 1,
+   "a": 89,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 2,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 3,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 3,
+   "a": 139,
+   "bild": "landstrasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 4,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 5,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 6,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 7,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 8,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 9,
+   "a": 0,
+   "bild": "landstrasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 9,
+   "a": 144,
+   "bild": "pfarrhaus.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 10,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 11,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 12,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 12,
+   "a": 27,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 12,
+   "a": 92,
+   "bild": "kutsche.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 12,
+   "a": 121,
+   "bild": "pfarrhaus.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 13,
+   "a": 0,
+   "bild": "randalls-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 14,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 15,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 15,
+   "a": 87,
+   "bild": "hartfield-garten.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 15,
+   "a": 103,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 16,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 16,
+   "a": 25,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 16,
+   "a": 39,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 17,
+   "a": 0,
+   "bild": "randalls-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 17,
+   "a": 14,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 18,
+   "a": 0,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 18,
+   "a": 5,
+   "bild": "bates-wohnung.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 18,
+   "a": 176,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 19,
+   "a": 0,
+   "bild": "bates-wohnung.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 19,
+   "a": 70,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 19,
+   "a": 108,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 19,
+   "a": 114,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 20,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 20,
+   "a": 189,
+   "bild": "ford-laden.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 20,
+   "a": 217,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 21,
+   "a": 0,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 21,
+   "a": 23,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 21,
+   "a": 60,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 21,
+   "a": 85,
+   "bild": "kutsche.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 22,
+   "a": 0,
+   "bild": "landstrasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 22,
+   "a": 10,
+   "bild": "donwell-garten.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 22,
+   "a": 11,
+   "bild": "landstrasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 22,
+   "a": 36,
+   "bild": "kutsche.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 22,
+   "a": 44,
+   "bild": "landstrasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 22,
+   "a": 70,
+   "bild": "kutsche.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 22,
+   "a": 77,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 23,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 23,
+   "a": 8,
+   "bild": "hartfield-garten.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 23,
+   "a": 19,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 23,
+   "a": 32,
+   "bild": "crown-ballsaal.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 23,
+   "a": 91,
+   "bild": "ford-laden.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 23,
+   "a": 126,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 23,
+   "a": 186,
+   "bild": "pfarrhaus.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 24,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 25,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 25,
+   "a": 26,
+   "bild": "kutsche.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 25,
+   "a": 29,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 25,
+   "a": 42,
+   "bild": "randalls-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 25,
+   "a": 410,
+   "bild": "kutsche.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 26,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 26,
+   "a": 47,
+   "bild": "ford-laden.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 26,
+   "a": 117,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 26,
+   "a": 211,
+   "bild": "bates-wohnung.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 27,
+   "a": 0,
+   "bild": "bates-wohnung.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 27,
+   "a": 150,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 28,
+   "a": 0,
+   "bild": "randalls-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 28,
+   "a": 75,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 28,
+   "a": 157,
+   "bild": "crown-ballsaal.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 29,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 30,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 31,
+   "a": 0,
+   "bild": "pfarrhaus.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 31,
+   "a": 25,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 31,
+   "a": 45,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 32,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 33,
+   "a": 0,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 33,
+   "a": 16,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 34,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 35,
+   "a": 0,
+   "bild": "randalls-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 36,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 36,
+   "a": 36,
+   "bild": "randalls-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 36,
+   "a": 74,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 37,
+   "a": 0,
+   "bild": "crown-ballsaal.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 37,
+   "a": 250,
+   "bild": "randalls-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 37,
+   "a": 267,
+   "bild": "crown-ballsaal.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 38,
+   "a": 0,
+   "bild": "hartfield-garten.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 38,
+   "a": 15,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 38,
+   "a": 22,
+   "bild": "landstrasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 38,
+   "a": 52,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 39,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 40,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 40,
+   "a": 17,
+   "bild": "pfarrhaus.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 40,
+   "a": 23,
+   "bild": "hartfield-garten.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 40,
+   "a": 82,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 40,
+   "a": 195,
+   "bild": "donwell-innen.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 41,
+   "a": 0,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 41,
+   "a": 42,
+   "bild": "donwell-innen.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 41,
+   "a": 116,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 41,
+   "a": 134,
+   "bild": "donwell-innen.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 41,
+   "a": 156,
+   "bild": "donwell-garten.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 41,
+   "a": 200,
+   "bild": "donwell-innen.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 41,
+   "a": 250,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 42,
+   "a": 0,
+   "bild": "box-hill.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 42,
+   "a": 244,
+   "bild": "kutsche.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 43,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 43,
+   "a": 17,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 43,
+   "a": 23,
+   "bild": "bates-wohnung.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 44,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 44,
+   "a": 47,
+   "bild": "randalls-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 44,
+   "a": 93,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 44,
+   "a": 119,
+   "bild": "bates-wohnung.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 44,
+   "a": 135,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 45,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 45,
+   "a": 21,
+   "bild": "landstrasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 45,
+   "a": 59,
+   "bild": "randalls-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 45,
+   "a": 220,
+   "bild": "landstrasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 46,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 47,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 48,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 48,
+   "a": 3,
+   "bild": "hartfield-garten.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 49,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 50,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 51,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 51,
+   "a": 7,
+   "bild": "london-stadthaus.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 51,
+   "a": 15,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 51,
+   "a": 26,
+   "bild": "bates-wohnung.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 52,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 52,
+   "a": 133,
+   "bild": "randalls-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 52,
+   "a": 150,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 52,
+   "a": 168,
+   "bild": "pfarrhaus.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 53,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 53,
+   "a": 138,
+   "bild": "randalls-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 54,
+   "a": 0,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 54,
+   "a": 32,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 54,
+   "a": 37,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 54,
+   "a": 56,
+   "bild": "randalls-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 54,
+   "a": 62,
+   "bild": "hartfield-salon.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 54,
+   "a": 66,
+   "bild": "highbury-strasse.jpg",
+   "art": "raum"
+  }
  ]
 }

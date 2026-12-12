@@ -21,10 +21,10 @@ Erzeugt von `buecher/geraeusche.py`; die Dateien sind die Vorschauen in hoher Qu
 - `schritte-holz.ogg`: [Creaking Floorboards 11](https://freesound.org/people/qubodup/sounds/802593/) von qubodup, 2 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - `seufzer-frau.ogg`: [49-Suspiro.wav](https://freesound.org/people/HidroLion/sounds/491813/) von HidroLion, 2 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - `standuhr.ogg`: [Clock_Gate96khzmono](https://freesound.org/people/Nordliecht/sounds/851199/) von Nordliecht, 30 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- `strasse-pferde.ogg`: [Horses Pavement Then Cobblestone.m4a](https://freesound.org/people/guynoland/sounds/549882/) von guynoland, 68 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+- `strasse-pferde.ogg`: [Horses Pavement Then Cobblestone.m4a](https://freesound.org/people/guynoland/sounds/549882/) von guynoland, 68 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/); die ersten 5,6 s (Stimme des Aufnehmenden) abgeschnitten
 - `teetasse.ogg`: [Tea cup set down 2.mp3](https://freesound.org/people/TheHiraHira/sounds/460241/) von TheHiraHira, 3 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - `tuer-auf.ogg`: [Wooden-Door-opening+closing_mono.wav](https://freesound.org/people/hannagreen/sounds/256214/) von hannagreen, 6 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - `tuer-zu.ogg`: [WoodDoorSqueak.wav](https://freesound.org/people/TampaJoey/sounds/588509/) von TampaJoey, 2 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - `wind.ogg`: [countryside birds insect bell wind](https://freesound.org/people/Martin.Sadoux/sounds/422581/) von Martin.Sadoux, 246 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - `zeitung.ogg`: [newspaper_rustle.wav](https://freesound.org/people/rambler52/sounds/332109/) von rambler52, 4 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
-- `zug-fahrt.ogg`: [G48-01-Steam Train Int Ambience.wav](https://freesound.org/people/craigsmith/sounds/438769/) von craigsmith, 116 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+- `zug-fahrt.ogg`: [G48-01-Steam Train Int Ambience.wav](https://freesound.org/people/craigsmith/sounds/438769/) von craigsmith, 116 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/); die erste Sekunde (gesprochene Ansage „Number 21“ der Aufnahme) abgeschnitten

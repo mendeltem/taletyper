@@ -113,6 +113,38 @@ NAMEN = {"austen-pride": {
     "woerter": {"lestrade": "lestrade", "irene": "irene adler", "helen": "helen", "violet": "violet", "mrshudson": "mrshudson",
                 "koenig": "koenig majesty", "maryw": "maryw"},
     "maennlich": {"lestrade", "koenig"}, "ich_erzaehler": True}}
+# Emma (Jane Austen): dieselbe Erzählerin wie in Pride and Prejudice, jede Hauptfigur mit fester Stimme
+BESETZUNG["austen-emma"] = {
+    "erzaehler": ("bf_isabella", 1.00, 0.98), "holmes": ("bm_fable,bm_lewis", 1.00, 1.00),
+    "mann": ("bm_fable,bm_lewis", 1.00, 1.00), "frau": ("bf_alice,bf_isabella", 1.00, 1.00),
+    "emma": ("bf_lily", 1.00, 1.02), "harriet": ("bf_alice,bf_lily", 1.08, 1.04), "missbates": ("bf_emma", 1.05, 1.12),
+    "mrsweston": ("bf_emma,bf_isabella", 0.98, 0.98), "mrselton": ("bf_emma,bf_lily", 1.02, 1.05),
+    "janefairfax": ("bf_alice", 0.98, 0.96), "isabella": ("bf_isabella,bf_alice", 1.00, 1.00),
+    "mrwoodhouse": ("bm_george", 1.00, 0.88), "knightley": ("bm_daniel", 0.92, 0.94), "frank": ("bm_lewis", 1.03, 1.06),
+    "elton": ("bm_fable", 1.03, 1.04), "mrweston": ("bm_george,bm_daniel", 0.96, 1.02),
+    "johnknightley": ("bm_daniel,bm_lewis", 0.96, 0.98)}
+NAMEN["austen-emma"] = {
+    "paare": [("mr. john knightley", "johnknightley"), ("mrs. john knightley", "isabella"), ("mr. knightley", "knightley"),
+              ("mr. woodhouse", "mrwoodhouse"), ("miss woodhouse", "emma"), ("miss bates", "missbates"), ("mrs. weston", "mrsweston"),
+              ("miss taylor", "mrsweston"), ("mr. weston", "mrweston"), ("mrs. elton", "mrselton"), ("mr. elton", "elton"),
+              ("frank churchill", "frank"), ("mr. frank churchill", "frank"), ("miss fairfax", "janefairfax"), ("jane fairfax", "janefairfax"),
+              ("miss smith", "harriet"), ("her father", "mrwoodhouse"), ("mrs. goddard", "frau"), ("mrs. cole", "frau"), ("mrs. bates", "frau"),
+              ("mr. cole", "mann"), ("mr. martin", "mann"), ("mr. perry", "mann")],
+    "woerter": {"emma": "emma", "harriet": "harriet", "missbates": "missbates", "mrsweston": "mrsweston", "mrselton": "mrselton",
+                "janefairfax": "janefairfax", "isabella": "isabella", "mrwoodhouse": "mrwoodhouse", "knightley": "knightley",
+                "frank": "frank", "elton": "elton", "mrweston": "mrweston", "johnknightley": "johnknightley"},
+    "maennlich": {"mrwoodhouse", "knightley", "frank", "elton", "mrweston", "johnknightley"}}
+BESETZUNG["austen-emma-de"] = {
+    "erzaehler": ("ramona", 1.00, 0.98), "mann": ("emo:neutral", 1.00, 0.95), "frau": ("ramona", 1.05, 1.02),
+    "emma": ("eva", 1.00, 1.02), "harriet": ("eva", 1.12, 1.05), "missbates": ("kerstin", 1.08, 1.12),
+    "mrsweston": ("ramona", 0.95, 0.98), "mrselton": ("eva", 0.95, 1.04), "janefairfax": ("kerstin", 0.97, 0.96),
+    "isabella": ("ramona", 1.10, 1.02), "mrwoodhouse": ("thorsten-m", 0.95, 0.88), "knightley": ("thorsten", 0.92, 0.94),
+    "frank": ("emo:neutral", 1.05, 1.04), "elton": ("emo:amused", 1.03, 1.04), "mrweston": ("thorsten-m", 1.00, 1.00),
+    "johnknightley": ("emo:neutral", 0.96, 0.97), "holmes": ("emo:neutral", 0.95, 0.95), "tief": ("thorsten-m", 0.85, 0.94),
+    "kobold": ("emo:neutral", 1.10, 1.04), "alt": ("kerstin", 0.88, 0.92), "kind": ("eva", 1.12, 1.04)}
+NAMEN["austen-emma-de"] = {**NAMEN["austen-emma"], "paare": NAMEN["austen-emma"]["paare"] + [("ihr vater", "mrwoodhouse"),
+    ("herr knightley", "knightley"), ("herr woodhouse", "mrwoodhouse"), ("herr elton", "elton"), ("herr weston", "mrweston"),
+    ("frau weston", "mrsweston"), ("frau elton", "mrselton"), ("fräulein bates", "missbates"), ("fräulein woodhouse", "emma")]}
 BESETZUNG["austen-pride-de"] = {
     "erzaehler": ("ramona", 1.00, 0.98), "mann": ("emo:neutral", 1.00, 0.95), "frau": ("ramona", 1.05, 1.02),
     "elizabeth": ("eva", 1.00, 1.02), "jane": ("kerstin", 0.97, 0.98), "mrsbennet": ("kerstin", 1.08, 1.08),
@@ -227,9 +259,52 @@ def schluessel_schnell(s):
         h ^= b[i] | (b[i + 1] << 8); h = (h * 0x01000193) & 0xFFFFFFFF
     return f"{h:08x}_{len(s)}"
 
+# ---------- Aussprache ----------
+# Was die Stimme spricht, weicht an wenigen Stellen vom getippten Text ab (der Schlüssel der Datei bleibt der getippte Satz):
+# Zeichen, die keine Wörter sind ("/" als Zeilenwechsel in Briefen, "&"), und im Deutschen englische Anreden und Namen.
+# Die deutsche Stimme buchstabiert sonst "Mr." als "Em-Er" und liest "Jane" als "Jahne", "Bingley" als "Binglai".
+# Die Schreibweisen rechts sind mit der Lautschrift der Stimme geprüft (PiperVoice.phonemize).
+AUSSPRACHE_DE = {
+    "Jane": "Dschäin", "Bingley": "Bingli", "Pemberley": "Pemberli", "Sir": "Sör", "Elizabeth": "Elisabeth", "Eliza": "Eleisa", "Lizzy": "Lissi",
+    "Wickham": "Wickem", "Lydia": "Lidia", "Catherine": "Käthrin", "Longbourn": "Longborn", "Netherfield": "Nesserfield", "Meryton": "Merriten",
+    "Colonel": "Körnel", "William": "Williäm", "Hertfordshire": "Hartfordschir", "Derbyshire": "Darbischir", "Bourgh": "Börg",
+    "Fitzwilliam": "Fitzwilliäm", "Philips": "Fillips", "Hunsford": "Hansford", "Caroline": "Kärolain", "Georgiana": "Dschordschiana",
+    "Gracechurch": "Gräistschörtsch", "Charles": "Tscharls", "James": "Dschehms", "Lewis": "Luis", "Ramsgate": "Rämsgeht", "Captain": "Käpten",
+    "Lambton": "Lämten", "Mary": "Märi", "Jones": "Dschohns", "Grosvenor": "Grohvner", "Clapham": "Kläpem",
+    "Holmes": "Hohms", "Sherlock": "Schörlock", "Watson": "Wottsen", "Baker": "Bäiker", "Lestrade": "Lestrehd", "Rucastle": "Rukassel",
+    "Hunter": "Hanter", "Turner": "Törner", "Wilson": "Willsen", "Holder": "Hohlder", "Arthur": "Arther", "Road": "Rohd", "Openshaw": "Ohpenscho",
+    "Roylott": "Reulott", "Boscombe": "Boskomm", "Bradstreet": "Brädstriet", "Briony": "Braioni", "Alice": "Älis", "Ryder": "Raider", "Stoke": "Stohk",
+    "Sutherland": "Satherländ", "Winchester": "Wintschester", "Spaulding": "Spohlding", "Waterloo": "Wohterlu", "Lane": "Läin", "Boone": "Buhn",
+    "Hatherley": "Hätherli",
+    "Woodhouse": "Wuddhaus", "Harriet": "Härriet", "Churchill": "Tschörtschill", "Fairfax": "Färfäx", "Bates": "Bäits", "Randalls": "Rändels",
+    "Cole": "Kohl", "Campbell": "Kämbel", "Taylor": "Tehler", "Abbey": "Äbbi", "Weymouth": "Wäimeth", "Hawkins": "Hohkins"}
+_AUS_RE = re.compile(r"\b(" + "|".join(sorted(AUSSPRACHE_DE, key=len, reverse=True)) + r")(s?)\b")
+def sprechtext(t, lang):
+    """Der Text, den die Stimme bekommt."""
+    t = re.sub(r"\s*/\s*", " ", t)                                  # Zeilenwechsel-Strich nicht als "slash" vorlesen
+    t = t.replace(" & ", " und " if lang == "de" else " and ")
+    if lang == "de":
+        t = re.sub(r"\bMrs\.", "Missis", t); t = re.sub(r"\bMr\.", "Mister", t); t = re.sub(r"\bDr\.", "Doktor", t)
+        t = re.sub(r"\bSt\. (?=[A-ZÄÖÜ])", "Sankt ", t); t = re.sub(r"\bNr\. ", "Nummer ", t); t = re.sub(r"\bMc(?=[A-Z])", "Mäc", t)
+        t = _AUS_RE.sub(lambda m: AUSSPRACHE_DE[m.group(1)] + m.group(2), t)
+    return t
+
 # ---------- Stimmen ----------
 PIPER_DATEI = {"thorsten": "de_DE-thorsten-high", "thorsten-m": "de_DE-thorsten-medium", "kerstin": "de_DE-kerstin-low",
                "eva": "de_DE-eva_k-x_low", "karlsson": "de_DE-karlsson-low", "ramona": "de_DE-ramona-low", "emo": "de_DE-thorsten_emotional-medium"}
+def in_stuecken(text, hoechstens=180):
+    """Teilt einen langen Satz an Satzpausen (; : , Gedankenstrich) in Stücke von höchstens etwa so vielen Zeichen."""
+    out = []
+    while len(text) > hoechstens:
+        cut = -1
+        for m in re.finditer(r"[;:,] | - ", text):
+            e = m.end()
+            if 60 <= e <= hoechstens and len(text) - e >= 40: cut = e
+        if cut < 0: break
+        out.append(text[:cut].strip()); text = text[cut:].strip()
+    out.append(text)
+    return out
+
 class Piper:
     def __init__(self, ordner):
         self.ordner, self.v = ordner, {}
@@ -239,13 +314,15 @@ class Piper:
         if name not in self.v: self.v[name] = PiperVoice.load(str(self.ordner / f"{PIPER_DATEI[name]}.onnx"))
         v = self.v[name]
         sid = v.config.speaker_id_map.get(sprecher) if sprecher and getattr(v.config, "speaker_id_map", None) else None
-        teile = [c.audio_float_array for c in v.synthesize(text, SynthesisConfig(length_scale=1 / tempo, speaker_id=sid))]
+        teile = []
+        for stueck in in_stuecken(text):                    # lange Sätze verschluckt die Stimme sonst (zu schnell, Wörter fehlen)
+            teile += [c.audio_float_array for c in v.synthesize(stueck, SynthesisConfig(length_scale=1 / tempo, speaker_id=sid))]
         return np.concatenate(teile) if teile else np.zeros(1, np.float32), v.config.sample_rate
 
 class Kokoro:
     def __init__(self):
         from kokoro import KPipeline
-        self.p = KPipeline(lang_code="b", device="cpu")
+        self.p = KPipeline(lang_code="b", device=os.environ.get("KOKORO_DEVICE", "cpu"))   # KOKORO_DEVICE=cuda: Grafikkarte
     def sprich(self, stimme, text, tempo):
         teile = [r.audio.numpy() for r in self.p(text, voice=stimme, speed=tempo) if r.audio is not None]
         return np.concatenate(teile) if teile else np.zeros(1, np.float32), 24000
@@ -315,7 +392,7 @@ def main():
             teile = []
             for rolle, t in stuecke(text, von, bis, L, rollen):
                 stimme, hoehe, tempo = ROLLEN[lang][rolle]
-                a, sr = motor.sprich(stimme, t, tempo)
+                a, sr = motor.sprich(stimme, sprechtext(t, lang), tempo)
                 a = ffmpeg(ff, a, sr, filter_kette(sr, hoehe))
                 if teile: teile.append(stille)
                 teile.append(a / max(1e-3, float(np.abs(a).max())) * 0.9)

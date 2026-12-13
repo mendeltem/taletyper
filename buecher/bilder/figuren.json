@@ -226,5 +226,379 @@
    "de": "Isabellas Mann, Anwalt, Bruder von Mr. Knightley, kurz angebunden.",
    "en": "Isabella's husband, a lawyer, Mr. Knightley's brother, short-tempered."
   }
+ ],
+ "austen-sense": [
+  {
+   "id": "elinor",
+   "name": "Elinor Dashwood",
+   "de": "19, die Älteste; vernünftig und beherrscht, verbirgt ihren Kummer.",
+   "en": "19, the eldest; sensible and self-controlled, hides her sorrow."
+  },
+  {
+   "id": "marianne",
+   "name": "Marianne Dashwood",
+   "de": "17, leidenschaftlich und offen; liebt Musik, Gedichte und Willoughby.",
+   "en": "17, passionate and open; loves music, poetry and Willoughby."
+  },
+  {
+   "id": "mrsdashwood",
+   "name": "Mrs. Dashwood",
+   "de": "Die Mutter, Witwe; warmherzig und so schwärmerisch wie Marianne.",
+   "en": "The mother, a widow; warm-hearted and as romantic as Marianne."
+  },
+  {
+   "id": "edward",
+   "name": "Edward Ferrars",
+   "de": "Fannys Bruder, schüchtern und aufrichtig; durch ein altes Versprechen gebunden.",
+   "en": "Fanny's brother, shy and sincere; bound by an old promise."
+  },
+  {
+   "id": "brandon",
+   "name": "Colonel Brandon",
+   "de": "35, ernst und still; ein treuer Freund mit einer traurigen Vergangenheit.",
+   "en": "35, grave and quiet; a faithful friend with a sad past."
+  },
+  {
+   "id": "willoughby",
+   "name": "John Willoughby",
+   "de": "25, schön und mitreißend; trägt Marianne im Regen nach Hause.",
+   "en": "25, handsome and dashing; carries Marianne home in the rain."
+  },
+  {
+   "id": "mrsjennings",
+   "name": "Mrs. Jennings",
+   "de": "Lady Middletons Mutter, laut, neugierig und herzensgut.",
+   "en": "Lady Middleton's mother, loud, nosy and kind-hearted."
+  },
+  {
+   "id": "lucy",
+   "name": "Lucy Steele",
+   "de": "Hübsch, schlau und berechnend; hütet ein Geheimnis.",
+   "en": "Pretty, sly and calculating; guards a secret."
+  },
+  {
+   "id": "misssteele",
+   "name": "Miss Steele",
+   "de": "Lucys ältere Schwester Anne, schwatzhaft und einfältig.",
+   "en": "Lucy's elder sister Anne, talkative and silly."
+  },
+  {
+   "id": "sirjohn",
+   "name": "Sir John Middleton",
+   "de": "Herr von Barton Park, Vetter der Dashwoods; gesellig und gastfreundlich.",
+   "en": "Master of Barton Park, the Dashwoods' cousin; sociable and hospitable."
+  },
+  {
+   "id": "ladymiddleton",
+   "name": "Lady Middleton",
+   "de": "Sir Johns Frau, elegant und kühl; lebt für ihre Kinder.",
+   "en": "Sir John's wife, elegant and cool; lives for her children."
+  },
+  {
+   "id": "mrspalmer",
+   "name": "Mrs. Palmer",
+   "de": "Mrs. Jennings' jüngere Tochter Charlotte, lacht über alles.",
+   "en": "Mrs. Jennings's younger daughter Charlotte, laughs at everything."
+  },
+  {
+   "id": "mrpalmer",
+   "name": "Mr. Palmer",
+   "de": "Ihr Mann, mürrisch und spöttisch, liest lieber Zeitung.",
+   "en": "Her husband, grumpy and sarcastic, prefers his newspaper."
+  },
+  {
+   "id": "johndashwood",
+   "name": "Mr. John Dashwood",
+   "de": "Der Halbbruder, erbt Norland; schwach und auf Geld bedacht.",
+   "en": "The half-brother, heir of Norland; weak and fond of money."
+  },
+  {
+   "id": "fanny",
+   "name": "Fanny Dashwood",
+   "de": "Seine Frau, Edwards Schwester; kalt und geizig.",
+   "en": "His wife, Edward's sister; cold and mean."
+  }
+ ],
+ "austen-persuasion": [
+  {
+   "id": "anne",
+   "name": "Anne Elliot",
+   "de": "27, klug und sanft; ließ sich vor acht Jahren überreden, ihre Verlobung zu lösen.",
+   "en": "27, clever and gentle; was persuaded eight years ago to break off her engagement."
+  },
+  {
+   "id": "wentworth",
+   "name": "Captain Wentworth",
+   "de": "Marinekapitän, durch den Krieg reich geworden; hat Anne nicht vergeben.",
+   "en": "Naval captain, made rich by the war; has not forgiven Anne."
+  },
+  {
+   "id": "sirwalter",
+   "name": "Sir Walter Elliot",
+   "de": "Annes Vater, Baronet; eitel auf Rang und Aussehen, verschuldet.",
+   "en": "Anne's father, a baronet; vain of rank and looks, and in debt."
+  },
+  {
+   "id": "elizabeth",
+   "name": "Elizabeth Elliot",
+   "de": "Die älteste Schwester, schön und hochmütig wie der Vater.",
+   "en": "The eldest sister, handsome and haughty like her father."
+  },
+  {
+   "id": "mary",
+   "name": "Mary Musgrove",
+   "de": "Die jüngste Schwester, verheiratet in Uppercross; klagt gern.",
+   "en": "The youngest sister, married at Uppercross; fond of complaining."
+  },
+  {
+   "id": "charles",
+   "name": "Charles Musgrove",
+   "de": "Marys Mann, gutmütig, am liebsten auf der Jagd.",
+   "en": "Mary's husband, good-natured, happiest out shooting."
+  },
+  {
+   "id": "ladyrussell",
+   "name": "Lady Russell",
+   "de": "Annes Patin und Ratgeberin; riet einst von Wentworth ab.",
+   "en": "Anne's godmother and adviser; once advised against Wentworth."
+  },
+  {
+   "id": "mrsclay",
+   "name": "Mrs. Clay",
+   "de": "Elizabeths Gesellschafterin, schmeichelt Sir Walter.",
+   "en": "Elizabeth's companion, flatters Sir Walter."
+  },
+  {
+   "id": "mrelliot",
+   "name": "Mr. Elliot",
+   "de": "Der Vetter und Erbe von Kellynch; gewandt und undurchsichtig.",
+   "en": "The cousin and heir of Kellynch; polished and hard to read."
+  },
+  {
+   "id": "louisa",
+   "name": "Louisa Musgrove",
+   "de": "Charles' Schwester, lebhaft und eigensinnig; stürzt in Lyme.",
+   "en": "Charles's sister, lively and headstrong; has a fall at Lyme."
+  },
+  {
+   "id": "henrietta",
+   "name": "Henrietta Musgrove",
+   "de": "Louisas Schwester, sanft; liebt ihren Vetter Charles Hayter.",
+   "en": "Louisa's sister, gentle; loves her cousin Charles Hayter."
+  },
+  {
+   "id": "mrsmusgrove",
+   "name": "Mrs. Musgrove",
+   "de": "Die Mutter im Großen Haus, herzlich und gastfreundlich.",
+   "en": "The mother at the Great House, warm and hospitable."
+  },
+  {
+   "id": "admiral",
+   "name": "Admiral Croft",
+   "de": "Mieter von Kellynch Hall, ein fröhlicher alter Seemann.",
+   "en": "Tenant of Kellynch Hall, a cheerful old sailor."
+  },
+  {
+   "id": "mrscroft",
+   "name": "Mrs. Croft",
+   "de": "Seine Frau, Wentworths Schwester; fuhr jahrelang mit zur See.",
+   "en": "His wife, Wentworth's sister; sailed with him for years."
+  },
+  {
+   "id": "harville",
+   "name": "Captain Harville",
+   "de": "Wentworths Freund in Lyme, warmherzig, seit einer Verwundung lahm.",
+   "en": "Wentworth's friend at Lyme, warm-hearted, lame since a wound."
+  },
+  {
+   "id": "mrssmith",
+   "name": "Mrs. Smith",
+   "de": "Annes Schulfreundin, verwitwet, arm und krank in Bath; kennt Mr. Elliot.",
+   "en": "Anne's school friend, widowed, poor and ill in Bath; knows Mr. Elliot."
+  }
+ ],
+ "austen-northanger": [
+  {
+   "id": "catherine",
+   "name": "Catherine Morland",
+   "de": "17, arglos und herzlich; liest Schauerromane und sieht überall Geheimnisse.",
+   "en": "17, artless and warm-hearted; reads Gothic novels and sees mysteries everywhere."
+  },
+  {
+   "id": "henry",
+   "name": "Henry Tilney",
+   "de": "Junger Pfarrer, klug und spöttisch; neckt Catherine und mag sie.",
+   "en": "A young clergyman, clever and teasing; laughs at Catherine and likes her."
+  },
+  {
+   "id": "isabella",
+   "name": "Isabella Thorpe",
+   "de": "Catherines erste Freundin in Bath; schön, überschwänglich, berechnend.",
+   "en": "Catherine's first friend in Bath; handsome, gushing, calculating."
+  },
+  {
+   "id": "johnthorpe",
+   "name": "John Thorpe",
+   "de": "Isabellas Bruder, ein Prahler; redet von Pferden und Wagen.",
+   "en": "Isabella's brother, a boaster; talks of horses and carriages."
+  },
+  {
+   "id": "eleanor",
+   "name": "Eleanor Tilney",
+   "de": "Henrys Schwester, sanft und aufrichtig; wird Catherines wahre Freundin.",
+   "en": "Henry's sister, gentle and sincere; becomes Catherine's true friend."
+  },
+  {
+   "id": "general",
+   "name": "General Tilney",
+   "de": "Vater der Tilneys, Herr von Northanger Abbey; höflich, streng, auf Geld bedacht.",
+   "en": "Father of the Tilneys, master of Northanger Abbey; polite, stern, intent on money."
+  },
+  {
+   "id": "mrsallen",
+   "name": "Mrs. Allen",
+   "de": "Nimmt Catherine mit nach Bath; denkt vor allem an Kleider.",
+   "en": "Takes Catherine to Bath; thinks chiefly of clothes."
+  },
+  {
+   "id": "mrallen",
+   "name": "Mr. Allen",
+   "de": "Ihr Mann, ein vernünftiger Gutsbesitzer aus Fullerton.",
+   "en": "Her husband, a sensible landowner from Fullerton."
+  },
+  {
+   "id": "james",
+   "name": "James Morland",
+   "de": "Catherines älterer Bruder, Student in Oxford; verlobt sich mit Isabella.",
+   "en": "Catherine's elder brother, an Oxford student; becomes engaged to Isabella."
+  },
+  {
+   "id": "mrsthorpe",
+   "name": "Mrs. Thorpe",
+   "de": "Mutter der Thorpes, Schulfreundin von Mrs. Allen; redet von ihren Kindern.",
+   "en": "Mother of the Thorpes, Mrs. Allen's old schoolfellow; talks of her children."
+  },
+  {
+   "id": "mrsmorland",
+   "name": "Mrs. Morland",
+   "de": "Catherines Mutter, Pfarrersfrau mit zehn Kindern; nüchtern und gütig.",
+   "en": "Catherine's mother, a clergyman's wife with ten children; plain-sensed and kind."
+  },
+  {
+   "id": "captaintilney",
+   "name": "Captain Tilney",
+   "de": "Henrys älterer Bruder, Offizier; flirtet mit Isabella.",
+   "en": "Henry's elder brother, an officer; flirts with Isabella."
+  }
+ ],
+ "austen-mansfield": [
+  {
+   "id": "fanny",
+   "name": "Fanny Price",
+   "de": "Die arme Nichte, mit zehn nach Mansfield Park geholt; still, standhaft, liebt Edmund.",
+   "en": "The poor niece, brought to Mansfield Park at ten; quiet, steadfast, in love with Edmund."
+  },
+  {
+   "id": "edmund",
+   "name": "Edmund Bertram",
+   "de": "Der jüngere Sohn, künftiger Pfarrer; Fannys Freund und Beschützer.",
+   "en": "The younger son, a future clergyman; Fanny's friend and protector."
+  },
+  {
+   "id": "marycrawford",
+   "name": "Mary Crawford",
+   "de": "Geistreich und weltgewandt, spielt Harfe; zieht Edmund an.",
+   "en": "Witty and worldly, plays the harp; attracts Edmund."
+  },
+  {
+   "id": "henrycrawford",
+   "name": "Henry Crawford",
+   "de": "Marys Bruder, ein Charmeur; spielt mit Herzen, dann wirbt er um Fanny.",
+   "en": "Mary's brother, a charmer; trifles with hearts, then courts Fanny."
+  },
+  {
+   "id": "sirthomas",
+   "name": "Sir Thomas Bertram",
+   "de": "Herr von Mansfield Park, streng und würdevoll; lange in Antigua.",
+   "en": "Master of Mansfield Park, stern and dignified; long away in Antigua."
+  },
+  {
+   "id": "ladybertram",
+   "name": "Lady Bertram",
+   "de": "Seine Frau, träge und gutmütig, mit Mops auf dem Sofa.",
+   "en": "His wife, indolent and good-natured, on the sofa with her pug."
+  },
+  {
+   "id": "mrsnorris",
+   "name": "Mrs. Norris",
+   "de": "Die Tante, geschäftig und geizig; hart zu Fanny.",
+   "en": "The aunt, officious and mean; hard on Fanny."
+  },
+  {
+   "id": "maria",
+   "name": "Maria Bertram",
+   "de": "Die ältere Tochter, schön und stolz; heiratet Mr. Rushworth.",
+   "en": "The elder daughter, handsome and proud; marries Mr. Rushworth."
+  },
+  {
+   "id": "julia",
+   "name": "Julia Bertram",
+   "de": "Die jüngere Tochter, eifersüchtig auf Maria.",
+   "en": "The younger daughter, jealous of Maria."
+  },
+  {
+   "id": "tom",
+   "name": "Tom Bertram",
+   "de": "Der Erbe, leichtsinnig und verschwenderisch.",
+   "en": "The heir, careless and extravagant."
+  },
+  {
+   "id": "rushworth",
+   "name": "Mr. Rushworth",
+   "de": "Reich und einfältig, Herr von Sotherton; Marias Verlobter.",
+   "en": "Rich and dull, master of Sotherton; Maria's betrothed."
+  },
+  {
+   "id": "yates",
+   "name": "Mr. Yates",
+   "de": "Toms Freund, theaterbegeistert; bringt das Stück ins Haus.",
+   "en": "Tom's friend, mad about acting; brings the play into the house."
+  },
+  {
+   "id": "mrsgrant",
+   "name": "Mrs. Grant",
+   "de": "Die Pfarrersfrau, Halbschwester der Crawfords; freundlich.",
+   "en": "The parson's wife, half-sister of the Crawfords; kindly."
+  },
+  {
+   "id": "drgrant",
+   "name": "Dr. Grant",
+   "de": "Der Pfarrer von Mansfield, liebt gutes Essen.",
+   "en": "The parson of Mansfield, fond of a good dinner."
+  },
+  {
+   "id": "william",
+   "name": "William Price",
+   "de": "Fannys Lieblingsbruder, Seekadett.",
+   "en": "Fanny's favourite brother, a midshipman."
+  },
+  {
+   "id": "susan",
+   "name": "Susan Price",
+   "de": "Fannys jüngere Schwester in Portsmouth, aufgeweckt und mutig.",
+   "en": "Fanny's younger sister in Portsmouth, bright and fearless."
+  },
+  {
+   "id": "mrsprice",
+   "name": "Mrs. Price",
+   "de": "Fannys Mutter in Portsmouth, überfordert vom vollen Haus.",
+   "en": "Fanny's mother in Portsmouth, overwhelmed by her crowded house."
+  },
+  {
+   "id": "mrprice",
+   "name": "Mr. Price",
+   "de": "Fannys Vater, Leutnant außer Dienst, laut und grob.",
+   "en": "Fanny's father, a retired lieutenant, loud and coarse."
+  }
  ]
 }

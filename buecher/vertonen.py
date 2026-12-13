@@ -145,6 +145,123 @@ BESETZUNG["austen-emma-de"] = {   # 12.12.: Erzählerin Eva statt Ramona (Nutzer
 NAMEN["austen-emma-de"] = {**NAMEN["austen-emma"], "paare": NAMEN["austen-emma"]["paare"] + [("ihr vater", "mrwoodhouse"),
     ("herr knightley", "knightley"), ("herr woodhouse", "mrwoodhouse"), ("herr elton", "elton"), ("herr weston", "mrweston"),
     ("frau weston", "mrsweston"), ("frau elton", "mrselton"), ("fräulein bates", "missbates"), ("fräulein woodhouse", "emma")]}
+# Sense and Sensibility (Jane Austen): Erzählerin wie in den anderen Austen-Büchern, jede Hauptfigur mit fester Stimme
+BESETZUNG["austen-sense"] = {
+    "erzaehler": ("bf_isabella", 1.00, 0.98), "holmes": ("bm_fable,bm_lewis", 1.00, 1.00),
+    "mann": ("bm_daniel,bm_lewis", 1.00, 1.00), "frau": ("bf_alice,bf_isabella", 1.00, 1.00),
+    "elinor": ("bf_alice", 0.98, 0.98), "marianne": ("bf_lily", 1.02, 1.04), "mrsdashwood": ("bf_emma,bf_isabella", 0.98, 0.98),
+    "mrsjennings": ("bf_emma", 1.05, 1.10), "lucy": ("bf_alice,bf_lily", 1.06, 1.04), "fanny": ("bf_emma,bf_lily", 1.00, 0.98),
+    "mrspalmer": ("bf_lily,bf_emma", 1.10, 1.10), "misssteele": ("bf_alice,bf_emma", 1.08, 1.08),
+    "ladymiddleton": ("bf_isabella,bf_alice", 0.95, 0.94),
+    "edward": ("bm_lewis", 0.98, 0.96), "brandon": ("bm_daniel", 0.92, 0.92), "willoughby": ("bm_fable,bm_lewis", 1.02, 1.04),
+    "johndashwood": ("bm_george,bm_daniel", 0.98, 1.00), "sirjohn": ("bm_george", 1.02, 1.08), "mrpalmer": ("bm_fable", 0.95, 0.94)}
+NAMEN["austen-sense"] = {
+    "paare": [("mrs. john dashwood", "fanny"), ("mr. john dashwood", "johndashwood"), ("john dashwood", "johndashwood"),
+              ("mrs. dashwood", "mrsdashwood"), ("miss dashwood", "elinor"), ("mrs. jennings", "mrsjennings"), ("lady middleton", "ladymiddleton"),
+              ("sir john", "sirjohn"), ("colonel brandon", "brandon"), ("mrs. palmer", "mrspalmer"), ("mr. palmer", "mrpalmer"),
+              ("miss steele", "misssteele"), ("lucy steele", "lucy"), ("mrs. ferrars", "frau"), ("robert ferrars", "mann"),
+              ("mr. ferrars", "edward"), ("edward ferrars", "edward"), ("her mother", "mrsdashwood"), ("their mother", "mrsdashwood")],
+    "woerter": {"elinor": "elinor", "marianne": "marianne", "mrsdashwood": "mrsdashwood", "mrsjennings": "mrsjennings", "lucy": "lucy",
+                "fanny": "fanny", "mrspalmer": "mrspalmer charlotte", "misssteele": "misssteele", "ladymiddleton": "ladymiddleton",
+                "edward": "edward", "brandon": "brandon", "willoughby": "willoughby", "johndashwood": "johndashwood", "sirjohn": "sirjohn",
+                "mrpalmer": "mrpalmer"},
+    "maennlich": {"edward", "brandon", "willoughby", "johndashwood", "sirjohn", "mrpalmer"}}
+BESETZUNG["austen-sense-de"] = {   # Erzählerin Eva (Nutzerwahl 12.12. für Emma, hier von Anfang an)
+    "erzaehler": ("eva", 1.00, 1.00), "mann": ("emo:neutral", 1.00, 0.95), "frau": ("kerstin", 1.05, 1.00),
+    "elinor": ("kerstin", 1.00, 1.00), "marianne": ("eva", 1.08, 1.06), "mrsdashwood": ("kerstin", 0.93, 0.95),
+    "mrsjennings": ("kerstin", 1.08, 1.12), "lucy": ("eva", 1.12, 1.08), "fanny": ("eva", 0.95, 0.94),
+    "mrspalmer": ("eva", 1.14, 1.14), "misssteele": ("kerstin", 1.12, 1.10), "ladymiddleton": ("kerstin", 0.90, 0.94),
+    "edward": ("emo:neutral", 1.00, 0.97), "brandon": ("thorsten", 0.92, 0.94), "willoughby": ("emo:amused", 1.03, 1.04),
+    "johndashwood": ("thorsten-m", 1.00, 1.00), "sirjohn": ("thorsten-m", 0.95, 1.06), "mrpalmer": ("emo:neutral", 0.94, 0.95),
+    "holmes": ("emo:neutral", 0.95, 0.95), "tief": ("thorsten-m", 0.85, 0.94),
+    "kobold": ("emo:neutral", 1.10, 1.04), "alt": ("kerstin", 0.88, 0.92), "kind": ("eva", 1.14, 1.12)}
+NAMEN["austen-sense-de"] = {**NAMEN["austen-sense"], "paare": NAMEN["austen-sense"]["paare"] + [("ihre mutter", "mrsdashwood"),
+    ("oberst brandon", "brandon")]}
+# Persuasion (Jane Austen)
+BESETZUNG["austen-persuasion"] = {
+    "erzaehler": ("bf_isabella", 1.00, 0.98), "holmes": ("bm_fable,bm_lewis", 1.00, 1.00),
+    "mann": ("bm_daniel,bm_lewis", 1.00, 1.00), "frau": ("bf_alice,bf_isabella", 1.00, 1.00),
+    "anne": ("bf_alice", 0.98, 0.98), "mary": ("bf_lily,bf_emma", 1.06, 1.06), "elizabeth": ("bf_emma,bf_lily", 0.98, 0.96),
+    "ladyrussell": ("bf_isabella,bf_emma", 0.92, 0.92), "mrssmith": ("bf_emma,bf_isabella", 1.00, 1.02), "mrsclay": ("bf_alice,bf_emma", 1.04, 1.02),
+    "louisa": ("bf_lily", 1.06, 1.08), "henrietta": ("bf_alice,bf_lily", 1.08, 1.04), "mrsmusgrove": ("bf_emma", 1.00, 1.04),
+    "mrscroft": ("bf_isabella,bf_alice", 0.98, 1.02),
+    "sirwalter": ("bm_fable", 1.02, 0.98), "wentworth": ("bm_daniel", 0.95, 0.96), "charles": ("bm_lewis", 1.03, 1.06),
+    "mrelliot": ("bm_fable,bm_lewis", 0.98, 1.00), "admiral": ("bm_george", 1.00, 1.06), "harville": ("bm_george,bm_daniel", 0.96, 0.98)}
+NAMEN["austen-persuasion"] = {
+    "paare": [("sir walter", "sirwalter"), ("lady russell", "ladyrussell"), ("captain wentworth", "wentworth"), ("captain harville", "harville"),
+              ("captain benwick", "mann"), ("admiral croft", "admiral"), ("the admiral", "admiral"), ("mrs. croft", "mrscroft"), ("mrs. clay", "mrsclay"),
+              ("mrs. smith", "mrssmith"), ("mrs. musgrove", "mrsmusgrove"), ("mr. elliot", "mrelliot"), ("miss elliot", "elizabeth"),
+              ("charles musgrove", "charles"), ("charles hayter", "mann"), ("mr. shepherd", "mann"), ("mr. musgrove", "mann"), ("mrs. harville", "frau"),
+              ("lady dalrymple", "frau")],
+    "woerter": {"anne": "anne", "mary": "mary", "elizabeth": "elizabeth", "ladyrussell": "ladyrussell", "mrssmith": "mrssmith", "mrsclay": "mrsclay",
+                "louisa": "louisa", "henrietta": "henrietta", "mrsmusgrove": "mrsmusgrove", "mrscroft": "mrscroft", "sirwalter": "sirwalter",
+                "wentworth": "wentworth", "charles": "charles", "mrelliot": "mrelliot", "admiral": "admiral", "harville": "harville"},
+    "maennlich": {"sirwalter", "wentworth", "charles", "mrelliot", "admiral", "harville"}}
+BESETZUNG["austen-persuasion-de"] = {
+    "erzaehler": ("eva", 1.00, 1.00), "mann": ("emo:neutral", 1.00, 0.95), "frau": ("kerstin", 1.05, 1.00),
+    "anne": ("kerstin", 1.00, 1.00), "mary": ("eva", 1.10, 1.08), "elizabeth": ("eva", 0.95, 0.94), "ladyrussell": ("kerstin", 0.90, 0.93),
+    "mrssmith": ("kerstin", 1.06, 1.04), "mrsclay": ("eva", 1.04, 1.02), "louisa": ("eva", 1.14, 1.12), "henrietta": ("kerstin", 1.12, 1.08),
+    "mrsmusgrove": ("kerstin", 0.95, 1.06), "mrscroft": ("eva", 0.92, 1.00),
+    "sirwalter": ("emo:amused", 1.00, 0.97), "wentworth": ("thorsten", 0.94, 0.96), "charles": ("emo:neutral", 1.04, 1.04),
+    "mrelliot": ("emo:neutral", 0.95, 0.96), "admiral": ("thorsten-m", 0.95, 1.06), "harville": ("thorsten-m", 1.00, 0.98),
+    "holmes": ("emo:neutral", 0.95, 0.95), "tief": ("thorsten-m", 0.85, 0.94),
+    "kobold": ("emo:neutral", 1.10, 1.04), "alt": ("kerstin", 0.88, 0.92), "kind": ("eva", 1.14, 1.12)}
+NAMEN["austen-persuasion-de"] = {**NAMEN["austen-persuasion"], "paare": NAMEN["austen-persuasion"]["paare"] + [("der admiral", "admiral"), ("kapitän wentworth", "wentworth")]}
+# Mansfield Park (Jane Austen)
+BESETZUNG["austen-mansfield"] = {
+    "erzaehler": ("bf_isabella", 1.00, 0.98), "holmes": ("bm_fable,bm_lewis", 1.00, 1.00),
+    "mann": ("bm_daniel,bm_lewis", 1.00, 1.00), "frau": ("bf_alice,bf_isabella", 1.00, 1.00),
+    "fanny": ("bf_alice", 0.97, 1.02), "marycrawford": ("bf_emma,bf_lily", 1.04, 1.00), "mrsnorris": ("bf_isabella,bf_emma", 1.08, 1.06),
+    "ladybertram": ("bf_emma", 0.88, 0.96), "maria": ("bf_lily,bf_emma", 1.00, 0.98), "julia": ("bf_lily", 1.06, 1.06), "mrsgrant": ("bf_isabella,bf_alice", 1.00, 1.02),
+    "mrsprice": ("bf_emma,bf_isabella", 1.04, 1.04), "susan": ("bf_lily,bf_alice", 1.08, 1.08),
+    "edmund": ("bm_daniel", 0.98, 1.00), "sirthomas": ("bm_george", 0.92, 0.96), "henrycrawford": ("bm_fable", 1.02, 1.02), "tom": ("bm_lewis", 1.04, 1.04),
+    "rushworth": ("bm_lewis,bm_george", 0.96, 1.08), "yates": ("bm_fable,bm_lewis", 1.08, 1.06), "william": ("bm_daniel,bm_lewis", 1.06, 1.06),
+    "mrprice": ("bm_george,bm_lewis", 1.04, 0.94), "drgrant": ("bm_george,bm_fable", 0.96, 1.00)}
+NAMEN["austen-mansfield"] = {
+    "paare": [("sir thomas", "sirthomas"), ("lady bertram", "ladybertram"), ("mrs. norris", "mrsnorris"), ("miss crawford", "marycrawford"), ("mary crawford", "marycrawford"),
+              ("mr. crawford", "henrycrawford"), ("henry crawford", "henrycrawford"), ("mrs. grant", "mrsgrant"), ("dr. grant", "drgrant"), ("mr. rushworth", "rushworth"),
+              ("mrs. rushworth", "maria"), ("miss bertram", "maria"), ("mr. bertram", "tom"), ("mr. yates", "yates"), ("mrs. price", "mrsprice"), ("mr. price", "mrprice"),
+              ("miss price", "fanny"), ("tom bertram", "tom")],
+    "woerter": {"fanny": "fanny", "edmund": "edmund", "maria": "maria", "julia": "julia", "susan": "susan", "william": "william", "tom": "tom", "mary": "marycrawford",
+                "henry": "henrycrawford", "crawford": "henrycrawford", "rushworth": "rushworth", "yates": "yates", "marycrawford": "marycrawford", "henrycrawford": "henrycrawford",
+                "mrsnorris": "mrsnorris", "ladybertram": "ladybertram", "mrsgrant": "mrsgrant", "mrsprice": "mrsprice", "sirthomas": "sirthomas", "mrprice": "mrprice", "drgrant": "drgrant"},
+    "maennlich": {"edmund", "sirthomas", "henrycrawford", "tom", "rushworth", "yates", "william", "mrprice", "drgrant"}}
+BESETZUNG["austen-mansfield-de"] = {
+    "erzaehler": ("eva", 1.00, 1.00), "mann": ("emo:neutral", 1.00, 0.95), "frau": ("kerstin", 1.05, 1.00),
+    "fanny": ("kerstin", 1.04, 1.02), "marycrawford": ("eva", 1.06, 1.04), "mrsnorris": ("eva", 1.12, 1.08), "ladybertram": ("kerstin", 0.86, 0.94),
+    "maria": ("eva", 0.97, 0.96), "julia": ("kerstin", 1.12, 1.08), "mrsgrant": ("kerstin", 0.96, 1.00), "mrsprice": ("eva", 0.94, 1.06), "susan": ("eva", 1.14, 1.12),
+    "edmund": ("thorsten", 0.98, 1.00), "sirthomas": ("thorsten-m", 0.88, 0.95), "henrycrawford": ("emo:amused", 1.00, 1.00), "tom": ("emo:neutral", 1.06, 1.04),
+    "rushworth": ("thorsten-m", 1.00, 1.08), "yates": ("emo:amused", 1.10, 1.08), "william": ("thorsten", 1.08, 1.06), "mrprice": ("thorsten-m", 1.06, 0.92),
+    "drgrant": ("emo:neutral", 0.92, 0.96),
+    "holmes": ("emo:neutral", 0.95, 0.95), "tief": ("thorsten-m", 0.85, 0.94),
+    "kobold": ("emo:neutral", 1.10, 1.04), "alt": ("kerstin", 0.88, 0.92), "kind": ("eva", 1.14, 1.12)}
+NAMEN["austen-mansfield-de"] = NAMEN["austen-mansfield"]
+# Northanger Abbey (Jane Austen)
+BESETZUNG["austen-northanger"] = {
+    "erzaehler": ("bf_isabella", 1.00, 0.98), "holmes": ("bm_fable,bm_lewis", 1.00, 1.00),
+    "mann": ("bm_daniel,bm_lewis", 1.00, 1.00), "frau": ("bf_alice,bf_isabella", 1.00, 1.00),
+    "catherine": ("bf_lily,bf_alice", 1.04, 1.06), "isabella": ("bf_emma,bf_lily", 1.06, 1.08), "mrsallen": ("bf_emma", 0.96, 1.00),
+    "eleanor": ("bf_alice", 0.98, 0.98), "mrsthorpe": ("bf_isabella,bf_emma", 1.00, 1.04), "mrsmorland": ("bf_isabella,bf_alice", 0.95, 1.00),
+    "henry": ("bm_daniel,bm_fable", 1.00, 1.02), "johnthorpe": ("bm_lewis", 1.02, 1.10), "general": ("bm_george", 0.92, 0.98),
+    "james": ("bm_daniel,bm_lewis", 1.05, 1.04), "mrallen": ("bm_fable", 0.96, 0.96), "captaintilney": ("bm_fable,bm_daniel", 0.95, 1.00)}
+NAMEN["austen-northanger"] = {
+    "paare": [("general tilney", "general"), ("the general", "general"), ("captain tilney", "captaintilney"), ("miss tilney", "eleanor"), ("mr. tilney", "henry"),
+              ("henry tilney", "henry"), ("mrs. allen", "mrsallen"), ("mr. allen", "mrallen"), ("mrs. thorpe", "mrsthorpe"), ("miss thorpe", "isabella"),
+              ("john thorpe", "johnthorpe"), ("mr. thorpe", "johnthorpe"), ("mrs. morland", "mrsmorland"), ("mr. morland", "james"), ("miss morland", "catherine"),
+              ("mrs. hughes", "frau")],
+    "woerter": {"catherine": "catherine", "isabella": "isabella", "eleanor": "eleanor", "henry": "henry", "thorpe": "johnthorpe", "james": "james",
+                "mrsallen": "mrsallen", "mrallen": "mrallen", "mrsthorpe": "mrsthorpe", "mrsmorland": "mrsmorland", "general": "general",
+                "captaintilney": "captaintilney", "johnthorpe": "johnthorpe"},
+    "maennlich": {"henry", "johnthorpe", "general", "james", "mrallen", "captaintilney"}}
+BESETZUNG["austen-northanger-de"] = {
+    "erzaehler": ("eva", 1.00, 1.00), "mann": ("emo:neutral", 1.00, 0.95), "frau": ("kerstin", 1.05, 1.00),
+    "catherine": ("kerstin", 1.10, 1.06), "isabella": ("eva", 1.10, 1.10), "mrsallen": ("kerstin", 0.95, 1.00), "eleanor": ("kerstin", 1.00, 0.98),
+    "mrsthorpe": ("eva", 0.94, 1.04), "mrsmorland": ("eva", 0.92, 0.98),
+    "henry": ("emo:amused", 1.00, 1.00), "johnthorpe": ("emo:neutral", 1.06, 1.10), "general": ("thorsten-m", 0.90, 0.98),
+    "james": ("thorsten", 1.04, 1.02), "mrallen": ("thorsten-m", 1.00, 0.96), "captaintilney": ("thorsten", 0.94, 0.98),
+    "holmes": ("emo:neutral", 0.95, 0.95), "tief": ("thorsten-m", 0.85, 0.94),
+    "kobold": ("emo:neutral", 1.10, 1.04), "alt": ("kerstin", 0.88, 0.92), "kind": ("eva", 1.14, 1.12)}
+NAMEN["austen-northanger-de"] = {**NAMEN["austen-northanger"], "paare": NAMEN["austen-northanger"]["paare"] + [("der general", "general"), ("hauptmann tilney", "captaintilney")]}
 BESETZUNG["austen-pride-de"] = {
     "erzaehler": ("ramona", 1.00, 0.98), "mann": ("emo:neutral", 1.00, 0.95), "frau": ("ramona", 1.05, 1.02),
     "elizabeth": ("eva", 1.00, 1.02), "jane": ("kerstin", 0.97, 0.98), "mrsbennet": ("kerstin", 1.08, 1.08),
@@ -277,7 +394,28 @@ AUSSPRACHE_DE = {
     "Sutherland": "Satherländ", "Winchester": "Wintschester", "Spaulding": "Spohlding", "Waterloo": "Wohterlu", "Lane": "Läin", "Boone": "Buhn",
     "Hatherley": "Hätherli",
     "Woodhouse": "Wuddhaus", "Harriet": "Härriet", "Churchill": "Tschörtschill", "Fairfax": "Färfäx", "Bates": "Bäits", "Randalls": "Rändels",
-    "Cole": "Kohl", "Campbell": "Kämbel", "Taylor": "Tehler", "Abbey": "Äbbi", "Weymouth": "Wäimeth", "Hawkins": "Hohkins"}
+    "Cole": "Kohl", "Campbell": "Kämbel", "Taylor": "Tehler", "Abbey": "Äbbi", "Weymouth": "Wäimeth", "Hawkins": "Hohkins",
+    "Dashwood": "Däschwudd", "Willoughby": "Willobi", "Brandon": "Brändon", "Jennings": "Dschennings", "Middleton": "Middelten",
+    "Ferrars": "Ferrers", "Edward": "Edwerd", "Steele": "Stiel", "Elinor": "Ellinor", "Charlotte": "Scharlet", "Robert": "Robbert", "Harris": "Härris", "Palmer": "Pahmer", "Barton": "Barten", "Norland": "Norländ",
+    "Cleveland": "Klievländ", "Devonshire": "Devvenschir", "Delaford": "Dellaford", "Combe": "Kuhm", "Allenham": "Ällenäm", "Margaret": "Margret",
+    "Fanny": "Fänni", "Grey": "Greh", "Gray": "Greh", "Harley": "Harli", "Berkeley": "Barkli", "Morton": "Morten", "Pratt": "Prätt",
+    "Plymouth": "Plimmes", "Somersetshire": "Sammersetschir", "Dorsetshire": "Dorsetschir", "Anne": "Änn", "Nancy": "Nänssi", "Cottage": "Kottidsch",
+    "Harry": "Härri", "Sussex": "Sassex", "Careys": "Kärris", "Longstaple": "Longstäipel", "Bath": "Bahs",
+    "Russell": "Rassel", "Kellynch": "Kellintsch", "Harville": "Harwill", "Benwick": "Bennick", "Clay": "Kleh", "Place": "Plehs", "Wallis": "Wollis",
+    "Hall": "Hohl", "Shepherd": "Schepperd", "Frederick": "Fredrick", "Shirley": "Schörli", "Westgate": "Westgeht", "Rooke": "Ruck",
+    "Musgrove": "Masgrohv", "Uppercross": "Apperkross", "Lyme": "Leim", "Hayter": "Hehter", "Dalrymple": "Dälrimpel", "Camden": "Kämden",
+    "Monkford": "Mankford", "Milsom": "Milsem", "Taunton": "Tohnten", "Portsmouth": "Portsmes", "Buildings": "Bildings", "Crescent": "Kressent",
+    "Lodge": "Lodsch",
+    "Morland": "Morländ", "Tilney": "Tillni", "Thorpe": "Thorp", "Eleanor": "Ellenor", "Northanger": "Norssänger", "Fullerton": "Fullerten",
+    "Woodston": "Wuddsten", "Pulteney": "Paltni", "Radcliffe": "Rädkliff", "Hughes": "Juhs", "Wiltshire": "Wiltschir", "Gloucestershire": "Glosterschir",
+    "Salisbury": "Solsbri", "Clifton": "Kliften", "Beechen": "Bietschen", "Blaize": "Blehs", "Claverton": "Kläwerten", "Tetbury": "Tettbri",
+    "Mitchell": "Mitschel", "Cecilia": "Sessilia", "Dorothy": "Dorroti", "Richmond": "Ritschmend", "Alice": "Ällis", "Walcot": "Wolket", "Bristol": "Bristel",
+    "Devizes": "Diweises",
+    "Edmund": "Edmend", "Crawford": "Krohferd", "Mansfield": "Mänsfield", "Rushworth": "Raschwörss", "Bertram": "Börtrem", "Julia": "Dschulia", "Grant": "Grahnt",
+    "Susan": "Suhsen", "Yates": "Jehts", "Sotherton": "Sasserten", "Price": "Preis", "Betsey": "Bettsi", "Thornton": "Thornten", "Lacey": "Lehssi",
+    "Everingham": "Everingäm", "Northamptonshire": "Norssämptenschir", "Northampton": "Norssämpten", "Ecclesford": "Eckelsford", "Wimpole": "Wimpohl",
+    "Maddox": "Mäddox", "Ravenshaw": "Rehvenschoh", "Baddeley": "Bäddli", "Chapman": "Tschäpmen", "Owen": "Ohen", "Fraser": "Frehser", "Twickenham": "Twickenäm",
+    "Thrush": "Thrasch", "Lee": "Lie", "Thomas": "Tommes"}
 _AUS_RE = re.compile(r"\b(" + "|".join(sorted(AUSSPRACHE_DE, key=len, reverse=True)) + r")(s?)\b")
 def sprechtext(t, lang):
     """Der Text, den die Stimme bekommt."""
@@ -286,6 +424,8 @@ def sprechtext(t, lang):
     if lang == "de":
         t = re.sub(r"\bMrs\.", "Missis", t); t = re.sub(r"\bMr\.", "Mister", t); t = re.sub(r"\bDr\.", "Doktor", t)
         t = re.sub(r"\bSt\. (?=[A-ZÄÖÜ])", "Sankt ", t); t = re.sub(r"\bNr\. ", "Nummer ", t); t = re.sub(r"\bMc(?=[A-Z])", "Mäc", t)
+        t = re.sub(r"\bMiss Steele(s?)\b", r"Miss-tiel\1", t)             # sonst "Schtiel": die Stimme spricht st am Wortanfang deutsch
+        t = re.sub(r"\b(Mister|Missis) Allen(s?)\b", r"\1 Ällen\2", t); t = re.sub(r"\bAllens\b", "Ällens", t)   # nicht das deutsche Wort "allen"
         t = _AUS_RE.sub(lambda m: AUSSPRACHE_DE[m.group(1)] + m.group(2), t)
     return t
 

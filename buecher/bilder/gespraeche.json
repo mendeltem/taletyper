@@ -4953,5 +4953,4898 @@
    ],
    "titel": "Frank neckt den alten Traum"
   }
+ ],
+ "austen-sense": [
+  {
+   "k": 1,
+   "von": 17,
+   "bis": 122,
+   "bild": "gespraeche/k1-a17.jpg",
+   "figuren": [
+    "johndashwood",
+    "fanny"
+   ],
+   "titel": "Fanny überredet John zur Sparsamkeit"
+  },
+  {
+   "k": 2,
+   "von": 51,
+   "bis": 58,
+   "bild": "gespraeche/k2-a51.jpg",
+   "figuren": [
+    "elinor",
+    "mrsdashwood"
+   ],
+   "titel": "Mutter und Tochter loben Edward"
+  },
+  {
+   "k": 2,
+   "von": 67,
+   "bis": 106,
+   "bild": "gespraeche/k2-a67.jpg",
+   "figuren": [
+    "mrsdashwood",
+    "marianne"
+   ],
+   "titel": "Marianne zweifelt an Edwards Eignung"
+  },
+  {
+   "k": 3,
+   "von": 0,
+   "bis": 6,
+   "bild": "gespraeche/k3-a0.jpg",
+   "figuren": [
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Elinor verteidigt Edwards Geschmack"
+  },
+  {
+   "k": 3,
+   "von": 17,
+   "bis": 41,
+   "bild": "gespraeche/k3-a17.jpg",
+   "figuren": [
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Elinor lobt Edwards gutes Herz"
+  },
+  {
+   "k": 3,
+   "von": 48,
+   "bis": 78,
+   "bild": "gespraeche/k3-a48.jpg",
+   "figuren": [
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Elinor erklärt ihre wahren Gefühle"
+  },
+  {
+   "k": 4,
+   "von": 4,
+   "bis": 12,
+   "bild": "gespraeche/k4-a4.jpg",
+   "figuren": [
+    "elinor",
+    "edward",
+    "mrsdashwood"
+   ],
+   "titel": "Überraschung über Devonshire"
+  },
+  {
+   "k": 7,
+   "von": 26,
+   "bis": 85,
+   "bild": "gespraeche/k7-a26.jpg",
+   "figuren": [
+    "elinor",
+    "marianne",
+    "mrsdashwood"
+   ],
+   "titel": "Marianne, Elinor und Mrs. Dashwood streiten"
+  },
+  {
+   "k": 8,
+   "von": 70,
+   "bis": 117,
+   "bild": "gespraeche/k8-a70.jpg",
+   "figuren": [
+    "mrsdashwood",
+    "marianne",
+    "elinor"
+   ],
+   "titel": "Sir John neckt Willoughby"
+  },
+  {
+   "k": 9,
+   "von": 32,
+   "bis": 49,
+   "bild": "gespraeche/k9-a32.jpg",
+   "figuren": [
+    "elinor",
+    "marianne",
+    "mrsdashwood"
+   ],
+   "titel": "Elinors Neckerei und Mariannes Empörung"
+  },
+  {
+   "k": 9,
+   "von": 95,
+   "bis": 135,
+   "bild": "gespraeche/k9-a95.jpg",
+   "figuren": [
+    "elinor",
+    "marianne",
+    "willoughby"
+   ],
+   "titel": "Elinor verteidigt Colonel Brandon"
+  },
+  {
+   "k": 10,
+   "von": 58,
+   "bis": 84,
+   "bild": "gespraeche/k10-a58.jpg",
+   "figuren": [
+    "elinor",
+    "brandon"
+   ],
+   "titel": "Brandon und Elinor im Gespräch"
+  },
+  {
+   "k": 11,
+   "von": 72,
+   "bis": 87,
+   "bild": "gespraeche/k11-a72.jpg",
+   "figuren": [
+    "marianne",
+    "mrsjennings",
+    "ladymiddleton"
+   ],
+   "titel": "Mariannes Zorn und Mrs. Jennings' Neugier"
+  },
+  {
+   "k": 12,
+   "von": 9,
+   "bis": 78,
+   "bild": "gespraeche/k12-a9.jpg",
+   "figuren": [
+    "brandon",
+    "mrsjennings",
+    "sirjohn"
+   ],
+   "titel": "Brandons plötzlicher Aufbruch beim Frühstück"
+  },
+  {
+   "k": 12,
+   "von": 82,
+   "bis": 93,
+   "bild": "gespraeche/k12-a82.jpg",
+   "figuren": [
+    "mrsjennings",
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Mrs. Jennings enthüllt Miss Williams' Herkunft"
+  },
+  {
+   "k": 12,
+   "von": 109,
+   "bis": 116,
+   "bild": "gespraeche/k12-a109.jpg",
+   "figuren": [
+    "marianne",
+    "willoughby",
+    "mrsjennings"
+   ],
+   "titel": "Mrs. Jennings entdeckt Mariannes Geheimnis"
+  },
+  {
+   "k": 12,
+   "von": 127,
+   "bis": 154,
+   "bild": "gespraeche/k12-a127.jpg",
+   "figuren": [
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Marianne verteidigt den Besuch in Allenham"
+  },
+  {
+   "k": 13,
+   "von": 52,
+   "bis": 96,
+   "bild": "gespraeche/k13-a52.jpg",
+   "figuren": [
+    "elinor",
+    "mrsdashwood",
+    "willoughby"
+   ],
+   "titel": "Willoughby verteidigt das geliebte Cottage"
+  },
+  {
+   "k": 14,
+   "von": 12,
+   "bis": 29,
+   "bild": "gespraeche/k14-a12.jpg",
+   "figuren": [
+    "mrsdashwood",
+    "willoughby"
+   ],
+   "titel": "Willoughbys Abschied in Barton Cottage"
+  },
+  {
+   "k": 14,
+   "von": 34,
+   "bis": 40,
+   "bild": "gespraeche/k14-a34.jpg",
+   "figuren": [
+    "elinor",
+    "mrsdashwood",
+    "willoughby"
+   ],
+   "titel": "Willoughbys gequälter Abschied in Barton"
+  },
+  {
+   "k": 14,
+   "von": 55,
+   "bis": 165,
+   "bild": "gespraeche/k14-a55.jpg",
+   "figuren": [
+    "elinor",
+    "mrsdashwood"
+   ],
+   "titel": "Elinor und ihre Mutter besprechen Willoughby"
+  },
+  {
+   "k": 15,
+   "von": 29,
+   "bis": 40,
+   "bild": "gespraeche/k15-a29.jpg",
+   "figuren": [
+    "elinor",
+    "mrsdashwood"
+   ],
+   "titel": "Elinor drängt, die Mutter verweigert"
+  },
+  {
+   "k": 15,
+   "von": 46,
+   "bis": 49,
+   "bild": "gespraeche/k15-a46.jpg",
+   "figuren": [
+    "mrsdashwood",
+    "marianne"
+   ],
+   "titel": "Monate! Mariannes überraschter Ausruf"
+  },
+  {
+   "k": 15,
+   "von": 67,
+   "bis": 73,
+   "bild": "gespraeche/k15-a67.jpg",
+   "figuren": [
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Marianne hält den Reiter für Willoughby"
+  },
+  {
+   "k": 15,
+   "von": 97,
+   "bis": 131,
+   "bild": "gespraeche/k15-a97.jpg",
+   "figuren": [
+    "elinor",
+    "marianne",
+    "edward"
+   ],
+   "titel": "Blick über das Barton-Tal"
+  },
+  {
+   "k": 16,
+   "von": 10,
+   "bis": 122,
+   "bild": "gespraeche/k16-a10.jpg",
+   "figuren": [
+    "elinor",
+    "marianne",
+    "edward"
+   ],
+   "titel": "Gespräch am Kamin in Barton Cottage"
+  },
+  {
+   "k": 17,
+   "von": 13,
+   "bis": 40,
+   "bild": "gespraeche/k17-a13.jpg",
+   "figuren": [
+    "elinor",
+    "marianne",
+    "edward"
+   ],
+   "titel": "Edward verteidigt seinen einfachen Geschmack"
+  },
+  {
+   "k": 17,
+   "von": 46,
+   "bis": 53,
+   "bild": "gespraeche/k17-a46.jpg",
+   "figuren": [
+    "marianne",
+    "edward",
+    "elinor"
+   ],
+   "titel": "Edwards Ring mit dem Haar"
+  },
+  {
+   "k": 17,
+   "von": 73,
+   "bis": 85,
+   "bild": "gespraeche/k17-a73.jpg",
+   "figuren": [
+    "elinor",
+    "marianne",
+    "sirjohn"
+   ],
+   "titel": "Sir John lädt zum Tanz ein"
+  },
+  {
+   "k": 17,
+   "von": 89,
+   "bis": 98,
+   "bild": "gespraeche/k17-a89.jpg",
+   "figuren": [
+    "elinor",
+    "marianne",
+    "edward"
+   ],
+   "titel": "Eduards scherzhafte Vermutung"
+  },
+  {
+   "k": 18,
+   "von": 25,
+   "bis": 59,
+   "bild": "gespraeche/k18-a25.jpg",
+   "figuren": [
+    "mrsdashwood",
+    "edward"
+   ],
+   "titel": "Edward klagt über seine Untätigkeit"
+  },
+  {
+   "k": 18,
+   "von": 97,
+   "bis": 118,
+   "bild": "gespraeche/k18-a97.jpg",
+   "figuren": [
+    "elinor",
+    "mrsjennings",
+    "sirjohn"
+   ],
+   "titel": "Am Fenster von Barton Cottage"
+  },
+  {
+   "k": 18,
+   "von": 149,
+   "bis": 161,
+   "bild": "gespraeche/k18-a149.jpg",
+   "figuren": [
+    "mrsjennings",
+    "mrspalmer",
+    "elinor"
+   ],
+   "titel": "Mrs. Jennings' vertrauliches Getuschel"
+  },
+  {
+   "k": 18,
+   "von": 186,
+   "bis": 192,
+   "bild": "gespraeche/k18-a186.jpg",
+   "figuren": [
+    "marianne",
+    "elinor"
+   ],
+   "titel": "Marianne klagt, Elinor beschwichtigt"
+  },
+  {
+   "k": 19,
+   "von": 3,
+   "bis": 52,
+   "bild": "gespraeche/k19-a3.jpg",
+   "figuren": [
+    "elinor",
+    "marianne",
+    "mrspalmer"
+   ],
+   "titel": "Mrs. Palmer drängt zum Besuch in die Stadt"
+  },
+  {
+   "k": 19,
+   "von": 71,
+   "bis": 104,
+   "bild": "gespraeche/k19-a71.jpg",
+   "figuren": [
+    "elinor",
+    "mrspalmer",
+    "mrpalmer"
+   ],
+   "titel": "Charlottes Einladung nach Cleveland"
+  },
+  {
+   "k": 19,
+   "von": 111,
+   "bis": 178,
+   "bild": "gespraeche/k19-a111.jpg",
+   "figuren": [
+    "elinor",
+    "mrspalmer"
+   ],
+   "titel": "Mrs. Palmer plaudert über Willoughby"
+  },
+  {
+   "k": 20,
+   "von": 85,
+   "bis": 89,
+   "bild": "gespraeche/k20-a85.jpg",
+   "figuren": [
+    "marianne",
+    "lucy",
+    "misssteele"
+   ],
+   "titel": "Die jungen Damen allein im Salon"
+  },
+  {
+   "k": 20,
+   "von": 93,
+   "bis": 129,
+   "bild": "gespraeche/k20-a93.jpg",
+   "figuren": [
+    "elinor",
+    "lucy",
+    "misssteele"
+   ],
+   "titel": "Elinor, Lucy und Miss Steele im Gespräch"
+  },
+  {
+   "k": 20,
+   "von": 161,
+   "bis": 169,
+   "bild": "gespraeche/k20-a161.jpg",
+   "figuren": [
+    "elinor",
+    "misssteele",
+    "lucy"
+   ],
+   "titel": "Miss Steele hört den Namen Ferrars"
+  },
+  {
+   "k": 21,
+   "von": 17,
+   "bis": 47,
+   "bild": "gespraeche/k21-a17.jpg",
+   "figuren": [
+    "elinor",
+    "lucy"
+   ],
+   "titel": "Lucy enthüllt ihre Verbindung zu Edward"
+  },
+  {
+   "k": 21,
+   "von": 65,
+   "bis": 105,
+   "bild": "gespraeche/k21-a65.jpg",
+   "figuren": [
+    "elinor",
+    "lucy"
+   ],
+   "titel": "Lucy zeigt Elinor das Miniaturbild"
+  },
+  {
+   "k": 21,
+   "von": 109,
+   "bis": 164,
+   "bild": "gespraeche/k21-a109.jpg",
+   "figuren": [
+    "elinor",
+    "lucy"
+   ],
+   "titel": "Lucy zeigt Elinor Edwards Bild"
+  },
+  {
+   "k": 21,
+   "von": 171,
+   "bis": 177,
+   "bild": "gespraeche/k21-a171.jpg",
+   "figuren": [
+    "elinor",
+    "lucy"
+   ],
+   "titel": "Lucy spricht von Edwards Ring"
+  },
+  {
+   "k": 22,
+   "von": 107,
+   "bis": 116,
+   "bild": "gespraeche/k22-a107.jpg",
+   "figuren": [
+    "ladymiddleton",
+    "lucy"
+   ],
+   "titel": "Lady Middleton und Lucy beim Kartentisch"
+  },
+  {
+   "k": 22,
+   "von": 120,
+   "bis": 135,
+   "bild": "gespraeche/k22-a120.jpg",
+   "figuren": [
+    "elinor",
+    "marianne",
+    "lucy"
+   ],
+   "titel": "Marianne geht zum Klavier"
+  },
+  {
+   "k": 23,
+   "von": 0,
+   "bis": 62,
+   "bild": "gespraeche/k23-a0.jpg",
+   "figuren": [
+    "elinor",
+    "lucy",
+    "misssteele"
+   ],
+   "titel": "Elinor und Lucy sprechen vertraulich"
+  },
+  {
+   "k": 23,
+   "von": 68,
+   "bis": 97,
+   "bild": "gespraeche/k23-a68.jpg",
+   "figuren": [
+    "elinor",
+    "lucy"
+   ],
+   "titel": "Lucy drängt Elinor wegen Edward"
+  },
+  {
+   "k": 23,
+   "von": 101,
+   "bis": 112,
+   "bild": "gespraeche/k23-a101.jpg",
+   "figuren": [
+    "elinor",
+    "lucy"
+   ],
+   "titel": "Lucy spricht von London und Edward"
+  },
+  {
+   "k": 24,
+   "von": 10,
+   "bis": 34,
+   "bild": "gespraeche/k24-a10.jpg",
+   "figuren": [
+    "elinor",
+    "marianne",
+    "mrsjennings"
+   ],
+   "titel": "Mrs. Jennings lädt die Schwestern ein"
+  },
+  {
+   "k": 24,
+   "von": 51,
+   "bis": 73,
+   "bild": "gespraeche/k24-a51.jpg",
+   "figuren": [
+    "elinor",
+    "marianne",
+    "mrsdashwood"
+   ],
+   "titel": "Elinors Einwand gegen die Londonreise"
+  },
+  {
+   "k": 24,
+   "von": 81,
+   "bis": 89,
+   "bild": "gespraeche/k24-a81.jpg",
+   "figuren": [
+    "mrsdashwood",
+    "elinor"
+   ],
+   "titel": "Elinor wehrt die Erwartung der Mutter ab"
+  },
+  {
+   "k": 25,
+   "von": 30,
+   "bis": 31,
+   "bild": "gespraeche/k25-a30.jpg",
+   "figuren": [
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Elinor und Marianne schreiben in London"
+  },
+  {
+   "k": 25,
+   "von": 75,
+   "bis": 98,
+   "bild": "gespraeche/k25-a75.jpg",
+   "figuren": [
+    "mrsjennings",
+    "brandon",
+    "elinor"
+   ],
+   "titel": "Mrs. Jennings begrüßt den Oberst"
+  },
+  {
+   "k": 25,
+   "von": 131,
+   "bis": 142,
+   "bild": "gespraeche/k25-a131.jpg",
+   "figuren": [
+    "marianne",
+    "elinor"
+   ],
+   "titel": "Kein Brief von Willoughby"
+  },
+  {
+   "k": 26,
+   "von": 0,
+   "bis": 18,
+   "bild": "gespraeche/k26-a0.jpg",
+   "figuren": [
+    "mrsjennings",
+    "marianne",
+    "elinor"
+   ],
+   "titel": "Frühstück in London, Mariannes Laune kehrt zurück"
+  },
+  {
+   "k": 26,
+   "von": 50,
+   "bis": 51,
+   "bild": "gespraeche/k26-a50.jpg",
+   "figuren": [
+    "marianne",
+    "elinor"
+   ],
+   "titel": "Willoughbys Karte liegt auf dem Tisch"
+  },
+  {
+   "k": 26,
+   "von": 59,
+   "bis": 70,
+   "bild": "gespraeche/k26-a59.jpg",
+   "figuren": [
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Marianne greift nach dem Brief"
+  },
+  {
+   "k": 26,
+   "von": 98,
+   "bis": 101,
+   "bild": "gespraeche/k26-a98.jpg",
+   "figuren": [
+    "elinor",
+    "mrpalmer"
+   ],
+   "titel": "Mr. Palmer spricht Elinor an"
+  },
+  {
+   "k": 26,
+   "von": 105,
+   "bis": 109,
+   "bild": "gespraeche/k26-a105.jpg",
+   "figuren": [
+    "marianne",
+    "mrsjennings"
+   ],
+   "titel": "In der Kutsche: Mrs. Jennings' Vorwurf"
+  },
+  {
+   "k": 26,
+   "von": 132,
+   "bis": 149,
+   "bild": "gespraeche/k26-a132.jpg",
+   "figuren": [
+    "elinor",
+    "brandon"
+   ],
+   "titel": "Brandon fragt Elinor nach Mariannes Verlobung"
+  },
+  {
+   "k": 27,
+   "von": 25,
+   "bis": 28,
+   "bild": "gespraeche/k27-a25.jpg",
+   "figuren": [
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Elinor hält Marianne im Ballsaal zurück"
+  },
+  {
+   "k": 27,
+   "von": 46,
+   "bis": 66,
+   "bild": "gespraeche/k27-a46.jpg",
+   "figuren": [
+    "elinor",
+    "marianne",
+    "willoughby"
+   ],
+   "titel": "Mariannes Ohnmacht im Ballsaal"
+  },
+  {
+   "k": 28,
+   "von": 5,
+   "bis": 6,
+   "bild": "gespraeche/k28-a5.jpg",
+   "figuren": [
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Marianne weint, Elinor fragt sanft"
+  },
+  {
+   "k": 28,
+   "von": 31,
+   "bis": 49,
+   "bild": "gespraeche/k28-a31.jpg",
+   "figuren": [
+    "elinor",
+    "mrsjennings"
+   ],
+   "titel": "Mrs. Jennings spricht über Mariannes Liebe"
+  },
+  {
+   "k": 28,
+   "von": 101,
+   "bis": 137,
+   "bild": "gespraeche/k28-a101.jpg",
+   "figuren": [
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Mariannes Verzweiflung, Elinors Trost"
+  },
+  {
+   "k": 28,
+   "von": 186,
+   "bis": 217,
+   "bild": "gespraeche/k28-a186.jpg",
+   "figuren": [
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Mariannes Schmerz und Elinors Trost"
+  },
+  {
+   "k": 28,
+   "von": 223,
+   "bis": 247,
+   "bild": "gespraeche/k28-a223.jpg",
+   "figuren": [
+    "marianne",
+    "elinor"
+   ],
+   "titel": "Marianne liest Willoughbys Brief im Schlafzimmer"
+  },
+  {
+   "k": 29,
+   "von": 43,
+   "bis": 109,
+   "bild": "gespraeche/k29-a43.jpg",
+   "figuren": [
+    "elinor",
+    "mrsjennings"
+   ],
+   "titel": "Marianne verlässt das Zimmer"
+  },
+  {
+   "k": 29,
+   "von": 113,
+   "bis": 138,
+   "bild": "gespraeche/k29-a113.jpg",
+   "figuren": [
+    "elinor",
+    "mrsjennings",
+    "marianne"
+   ],
+   "titel": "Mrs. Jennings' Trost, Mariannes Kummer"
+  },
+  {
+   "k": 29,
+   "von": 143,
+   "bis": 149,
+   "bild": "gespraeche/k29-a143.jpg",
+   "figuren": [
+    "elinor",
+    "mrsjennings"
+   ],
+   "titel": "Frau Jennings bringt Constantia-Wein"
+  },
+  {
+   "k": 29,
+   "von": 158,
+   "bis": 197,
+   "bild": "gespraeche/k29-a158.jpg",
+   "figuren": [
+    "elinor",
+    "brandon",
+    "mrsjennings"
+   ],
+   "titel": "Brandon und Elinor beim Tee"
+  },
+  {
+   "k": 30,
+   "von": 64,
+   "bis": 72,
+   "bild": "gespraeche/k30-a64.jpg",
+   "figuren": [
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Marianne erblickt Colonel Brandon"
+  },
+  {
+   "k": 30,
+   "von": 77,
+   "bis": 133,
+   "bild": "gespraeche/k30-a77.jpg",
+   "figuren": [
+    "elinor",
+    "brandon"
+   ],
+   "titel": "Brandon vertraut Elinor sein Geheimnis an"
+  },
+  {
+   "k": 30,
+   "von": 138,
+   "bis": 240,
+   "bild": "gespraeche/k30-a138.jpg",
+   "figuren": [
+    "elinor",
+    "brandon"
+   ],
+   "titel": "Brandon erzählt Elinor sein Leid"
+  },
+  {
+   "k": 31,
+   "von": 53,
+   "bis": 66,
+   "bild": "gespraeche/k31-a53.jpg",
+   "figuren": [
+    "sirjohn",
+    "mrspalmer",
+    "elinor"
+   ],
+   "titel": "Entrüstung über den treulosen Willoughby"
+  },
+  {
+   "k": 31,
+   "von": 114,
+   "bis": 153,
+   "bild": "gespraeche/k31-a114.jpg",
+   "figuren": [
+    "elinor",
+    "lucy",
+    "misssteele"
+   ],
+   "titel": "Lucy Steele drängt Elinor in London"
+  },
+  {
+   "k": 32,
+   "von": 34,
+   "bis": 53,
+   "bild": "gespraeche/k32-a34.jpg",
+   "figuren": [
+    "elinor",
+    "johndashwood"
+   ],
+   "titel": "John Dashwood bespricht eine Petschaft"
+  },
+  {
+   "k": 32,
+   "von": 70,
+   "bis": 142,
+   "bild": "gespraeche/k32-a70.jpg",
+   "figuren": [
+    "elinor",
+    "johndashwood"
+   ],
+   "titel": "Elinor und ihr Bruder auf der Straße"
+  },
+  {
+   "k": 32,
+   "von": 147,
+   "bis": 179,
+   "bild": "gespraeche/k32-a147.jpg",
+   "figuren": [
+    "elinor",
+    "johndashwood"
+   ],
+   "titel": "John Dashwood spricht über Mrs. Jennings' Erbe"
+  },
+  {
+   "k": 33,
+   "von": 128,
+   "bis": 132,
+   "bild": "gespraeche/k33-a128.jpg",
+   "figuren": [
+    "elinor",
+    "marianne",
+    "fanny"
+   ],
+   "titel": "Marianne verteidigt Elinor"
+  },
+  {
+   "k": 34,
+   "von": 14,
+   "bis": 54,
+   "bild": "gespraeche/k34-a14.jpg",
+   "figuren": [
+    "elinor",
+    "lucy"
+   ],
+   "titel": "Lucy prahlt mit Mrs. Ferrars' Gunst"
+  },
+  {
+   "k": 34,
+   "von": 94,
+   "bis": 106,
+   "bild": "gespraeche/k34-a94.jpg",
+   "figuren": [
+    "marianne",
+    "elinor",
+    "edward"
+   ],
+   "titel": "Mariannes Vorwurf im Londoner Salon"
+  },
+  {
+   "k": 34,
+   "von": 110,
+   "bis": 127,
+   "bild": "gespraeche/k34-a110.jpg",
+   "figuren": [
+    "marianne",
+    "lucy",
+    "elinor"
+   ],
+   "titel": "Mariannes Lob, Lucys Stichelei"
+  },
+  {
+   "k": 34,
+   "von": 135,
+   "bis": 142,
+   "bild": "gespraeche/k34-a135.jpg",
+   "figuren": [
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Mariannes Vorwurf an Elinor"
+  },
+  {
+   "k": 35,
+   "von": 144,
+   "bis": 157,
+   "bild": "gespraeche/k35-a144.jpg",
+   "figuren": [
+    "fanny",
+    "johndashwood"
+   ],
+   "titel": "Fanny lehnt die Einladung ab"
+  },
+  {
+   "k": 36,
+   "von": 7,
+   "bis": 72,
+   "bild": "gespraeche/k36-a7.jpg",
+   "figuren": [
+    "elinor",
+    "mrsjennings"
+   ],
+   "titel": "Mrs. Jennings bringt die Neuigkeit"
+  },
+  {
+   "k": 36,
+   "von": 111,
+   "bis": 176,
+   "bild": "gespraeche/k36-a111.jpg",
+   "figuren": [
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Elinors vier Monate des Schweigens"
+  },
+  {
+   "k": 36,
+   "von": 191,
+   "bis": 241,
+   "bild": "gespraeche/k36-a191.jpg",
+   "figuren": [
+    "elinor",
+    "marianne",
+    "mrsjennings"
+   ],
+   "titel": "John Dashwood berichtet von Edwards Weigerung"
+  },
+  {
+   "k": 36,
+   "von": 245,
+   "bis": 286,
+   "bild": "gespraeche/k36-a245.jpg",
+   "figuren": [
+    "johndashwood",
+    "mrsjennings",
+    "elinor"
+   ],
+   "titel": "John Dashwood erklärt Edwards trauriges Los"
+  },
+  {
+   "k": 37,
+   "von": 32,
+   "bis": 145,
+   "bild": "gespraeche/k37-a32.jpg",
+   "figuren": [
+    "elinor",
+    "misssteele",
+    "mrsjennings"
+   ],
+   "titel": "Miss Steele plaudert auf der Straße"
+  },
+  {
+   "k": 38,
+   "von": 14,
+   "bis": 18,
+   "bild": "gespraeche/k38-a14.jpg",
+   "figuren": [
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Marianne weigert sich, nach Cleveland zu gehen"
+  },
+  {
+   "k": 38,
+   "von": 52,
+   "bis": 55,
+   "bild": "gespraeche/k38-a52.jpg",
+   "figuren": [
+    "elinor",
+    "brandon",
+    "marianne"
+   ],
+   "titel": "Elinors Verwunderung über Brandons Worte"
+  },
+  {
+   "k": 39,
+   "von": 0,
+   "bis": 61,
+   "bild": "gespraeche/k39-a0.jpg",
+   "figuren": [
+    "elinor",
+    "mrsjennings"
+   ],
+   "titel": "Mrs. Jennings missversteht Elinors Freude"
+  },
+  {
+   "k": 39,
+   "von": 78,
+   "bis": 94,
+   "bild": "gespraeche/k39-a78.jpg",
+   "figuren": [
+    "elinor",
+    "edward"
+   ],
+   "titel": "Elinor bietet Edward die Pfründe an"
+  },
+  {
+   "k": 39,
+   "von": 98,
+   "bis": 111,
+   "bild": "gespraeche/k39-a98.jpg",
+   "figuren": [
+    "elinor",
+    "edward"
+   ],
+   "titel": "Elinor überbringt Brandons Angebot"
+  },
+  {
+   "k": 39,
+   "von": 116,
+   "bis": 127,
+   "bild": "gespraeche/k39-a116.jpg",
+   "figuren": [
+    "elinor",
+    "edward"
+   ],
+   "titel": "Edward nimmt Abschied von Elinor"
+  },
+  {
+   "k": 39,
+   "von": 137,
+   "bis": 154,
+   "bild": "gespraeche/k39-a137.jpg",
+   "figuren": [
+    "elinor",
+    "mrsjennings"
+   ],
+   "titel": "Mrs. Jennings neckt Elinor über den Colonel"
+  },
+  {
+   "k": 39,
+   "von": 159,
+   "bis": 168,
+   "bild": "gespraeche/k39-a159.jpg",
+   "figuren": [
+    "elinor",
+    "mrsjennings"
+   ],
+   "titel": "Mrs. Jennings plant die Pfarrhaus-Reise"
+  },
+  {
+   "k": 40,
+   "von": 29,
+   "bis": 51,
+   "bild": "gespraeche/k40-a29.jpg",
+   "figuren": [
+    "elinor",
+    "johndashwood"
+   ],
+   "titel": "John Dashwood befragt Elinor im leeren Salon"
+  },
+  {
+   "k": 40,
+   "von": 55,
+   "bis": 98,
+   "bild": "gespraeche/k40-a55.jpg",
+   "figuren": [
+    "elinor",
+    "johndashwood"
+   ],
+   "titel": "Johns vertrauliche Enthüllung an Elinor"
+  },
+  {
+   "k": 40,
+   "von": 119,
+   "bis": 155,
+   "bild": "gespraeche/k40-a119.jpg",
+   "figuren": [
+    "elinor",
+    "johndashwood"
+   ],
+   "titel": "John Dashwood beklagt Edwards Schicksal"
+  },
+  {
+   "k": 42,
+   "von": 76,
+   "bis": 81,
+   "bild": "gespraeche/k42-a76.jpg",
+   "figuren": [
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Mariannes Fieber und Elinors Sorge"
+  },
+  {
+   "k": 43,
+   "von": 3,
+   "bis": 11,
+   "bild": "gespraeche/k43-a3.jpg",
+   "figuren": [
+    "elinor",
+    "willoughby"
+   ],
+   "titel": "Willoughby bittet Elinor zu bleiben"
+  },
+  {
+   "k": 43,
+   "von": 18,
+   "bis": 32,
+   "bild": "gespraeche/k43-a18.jpg",
+   "figuren": [
+    "elinor",
+    "willoughby"
+   ],
+   "titel": "Elinor und Willoughby am Tisch"
+  },
+  {
+   "k": 43,
+   "von": 36,
+   "bis": 42,
+   "bild": "gespraeche/k43-a36.jpg",
+   "figuren": [
+    "elinor",
+    "willoughby"
+   ],
+   "titel": "Willoughbys seltsamer Besuch bei Elinor"
+  },
+  {
+   "k": 43,
+   "von": 46,
+   "bis": 344,
+   "bild": "gespraeche/k43-a46.jpg",
+   "figuren": [
+    "elinor",
+    "willoughby"
+   ],
+   "titel": "Willoughby bittet Elinor um Vergebung"
+  },
+  {
+   "k": 43,
+   "von": 359,
+   "bis": 366,
+   "bild": "gespraeche/k43-a359.jpg",
+   "figuren": [
+    "elinor",
+    "willoughby"
+   ],
+   "titel": "Willoughbys Abschied von Elinor"
+  },
+  {
+   "k": 43,
+   "von": 371,
+   "bis": 387,
+   "bild": "gespraeche/k43-a371.jpg",
+   "figuren": [
+    "elinor",
+    "willoughby"
+   ],
+   "titel": "Elinors sanfte Zurechtweisung im Salon"
+  },
+  {
+   "k": 44,
+   "von": 72,
+   "bis": 133,
+   "bild": "gespraeche/k44-a72.jpg",
+   "figuren": [
+    "elinor",
+    "mrsdashwood"
+   ],
+   "titel": "Mutter und Tochter sprechen über Brandon"
+  },
+  {
+   "k": 45,
+   "von": 88,
+   "bis": 108,
+   "bild": "gespraeche/k45-a88.jpg",
+   "figuren": [
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Marianne zeigt Elinor den Hügel"
+  },
+  {
+   "k": 45,
+   "von": 112,
+   "bis": 152,
+   "bild": "gespraeche/k45-a112.jpg",
+   "figuren": [
+    "elinor",
+    "marianne"
+   ],
+   "titel": "Mariannes Selbstvorwürfe auf dem Spaziergang"
+  },
+  {
+   "k": 46,
+   "von": 21,
+   "bis": 65,
+   "bild": "gespraeche/k46-a21.jpg",
+   "figuren": [
+    "elinor",
+    "marianne",
+    "mrsdashwood"
+   ],
+   "titel": "Marianne verzichtet, Elinor und die Mutter trösten"
+  },
+  {
+   "k": 46,
+   "von": 103,
+   "bis": 126,
+   "bild": "gespraeche/k46-a103.jpg",
+   "figuren": [
+    "elinor",
+    "mrsdashwood"
+   ],
+   "titel": "Die Nachricht von Ferrars' Heirat"
+  },
+  {
+   "k": 46,
+   "von": 132,
+   "bis": 135,
+   "bild": "gespraeche/k46-a132.jpg",
+   "figuren": [
+    "elinor",
+    "mrsdashwood"
+   ],
+   "titel": "Elinor und Mrs. Dashwood hören die Nachricht"
+  },
+  {
+   "k": 47,
+   "von": 25,
+   "bis": 27,
+   "bild": "gespraeche/k47-a25.jpg",
+   "figuren": [
+    "elinor",
+    "mrsdashwood"
+   ],
+   "titel": "Elinor fragt nach Colonel Brandon"
+  },
+  {
+   "k": 47,
+   "von": 63,
+   "bis": 70,
+   "bild": "gespraeche/k47-a63.jpg",
+   "figuren": [
+    "elinor",
+    "marianne",
+    "mrsdashwood"
+   ],
+   "titel": "Verwirrung über Mrs. Robert Ferrars"
+  },
+  {
+   "k": 48,
+   "von": 102,
+   "bis": 111,
+   "bild": "gespraeche/k48-a102.jpg",
+   "figuren": [
+    "elinor",
+    "edward"
+   ],
+   "titel": "Elinor und Edward über Lucys Brief"
+  },
+  {
+   "k": 48,
+   "von": 132,
+   "bis": 143,
+   "bild": "gespraeche/k48-a132.jpg",
+   "figuren": [
+    "elinor",
+    "edward"
+   ],
+   "titel": "Elinor und Edward im Gespräch"
+  },
+  {
+   "k": 48,
+   "von": 148,
+   "bis": 157,
+   "bild": "gespraeche/k48-a148.jpg",
+   "figuren": [
+    "elinor",
+    "edward"
+   ],
+   "titel": "Elinors Vorwurf an Edward"
+  },
+  {
+   "k": 48,
+   "von": 225,
+   "bis": 243,
+   "bild": "gespraeche/k48-a225.jpg",
+   "figuren": [
+    "elinor",
+    "edward"
+   ],
+   "titel": "Elinor rät Edward zur Versöhnung"
+  }
+ ],
+ "austen-persuasion": [
+  {
+   "k": 1,
+   "von": 47,
+   "bis": 58,
+   "bild": "gespraeche/k1-a47.jpg",
+   "figuren": [
+    "sirwalter",
+    "ladyrussell"
+   ],
+   "titel": "Sir Walter lehnt jede Einschränkung ab"
+  },
+  {
+   "k": 2,
+   "von": 0,
+   "bis": 93,
+   "bild": "gespraeche/k2-a0.jpg",
+   "figuren": [
+    "sirwalter",
+    "mrsclay"
+   ],
+   "titel": "Sir Walter spottet über Seeleute"
+  },
+  {
+   "k": 2,
+   "von": 107,
+   "bis": 111,
+   "bild": "gespraeche/k2-a107.jpg",
+   "figuren": [
+    "sirwalter",
+    "anne"
+   ],
+   "titel": "Sir Walter bezweifelt den Admiral"
+  },
+  {
+   "k": 2,
+   "von": 127,
+   "bis": 155,
+   "bild": "gespraeche/k2-a127.jpg",
+   "figuren": [
+    "anne",
+    "sirwalter",
+    "mrsclay"
+   ],
+   "titel": "Anne nennt den Namen Wentworth"
+  },
+  {
+   "k": 4,
+   "von": 33,
+   "bis": 34,
+   "bild": "gespraeche/k4-a33.jpg",
+   "figuren": [
+    "mary",
+    "elizabeth"
+   ],
+   "titel": "Mary verlangt Anne, Elizabeth lehnt ab"
+  },
+  {
+   "k": 4,
+   "von": 59,
+   "bis": 76,
+   "bild": "gespraeche/k4-a59.jpg",
+   "figuren": [
+    "elizabeth",
+    "anne"
+   ],
+   "titel": "Elizabeth weist Annes Zweifel zurück"
+  },
+  {
+   "k": 4,
+   "von": 109,
+   "bis": 173,
+   "bild": "gespraeche/k4-a109.jpg",
+   "figuren": [
+    "anne",
+    "mary"
+   ],
+   "titel": "Mary klagt auf dem Sofa, Anne hört zu"
+  },
+  {
+   "k": 4,
+   "von": 178,
+   "bis": 184,
+   "bild": "gespraeche/k4-a178.jpg",
+   "figuren": [
+    "anne",
+    "mary"
+   ],
+   "titel": "Anne und Mary brechen zum Spaziergang auf"
+  },
+  {
+   "k": 5,
+   "von": 7,
+   "bis": 7,
+   "bild": "gespraeche/k5-a7.jpg",
+   "figuren": [
+    "anne",
+    "mary",
+    "mrsmusgrove"
+   ],
+   "titel": "Anne findet wenig Anteilnahme in Uppercross"
+  },
+  {
+   "k": 5,
+   "von": 37,
+   "bis": 38,
+   "bild": "gespraeche/k5-a37.jpg",
+   "figuren": [
+    "anne",
+    "mary",
+    "charles"
+   ],
+   "titel": "Anne hört beiden Eheleuten schweigend zu"
+  },
+  {
+   "k": 5,
+   "von": 43,
+   "bis": 73,
+   "bild": "gespraeche/k5-a43.jpg",
+   "figuren": [
+    "anne",
+    "mary",
+    "mrsmusgrove"
+   ],
+   "titel": "Anne zwischen Mary und Mrs. Musgrove"
+  },
+  {
+   "k": 6,
+   "von": 36,
+   "bis": 42,
+   "bild": "gespraeche/k6-a36.jpg",
+   "figuren": [
+    "mary",
+    "charles",
+    "anne"
+   ],
+   "titel": "Mary hält Charles ängstlich zurück"
+  },
+  {
+   "k": 6,
+   "von": 58,
+   "bis": 113,
+   "bild": "gespraeche/k6-a58.jpg",
+   "figuren": [
+    "anne",
+    "mary"
+   ],
+   "titel": "Mary geht, Anne bleibt beim kranken Kind"
+  },
+  {
+   "k": 6,
+   "von": 170,
+   "bis": 174,
+   "bild": "gespraeche/k6-a170.jpg",
+   "figuren": [
+    "mary",
+    "anne"
+   ],
+   "titel": "Mary überbringt Annes Kränkung"
+  },
+  {
+   "k": 7,
+   "von": 35,
+   "bis": 85,
+   "bild": "gespraeche/k7-a35.jpg",
+   "figuren": [
+    "wentworth",
+    "louisa",
+    "admiral"
+   ],
+   "titel": "Wentworth erzählt von der alten Asp"
+  },
+  {
+   "k": 7,
+   "von": 91,
+   "bis": 108,
+   "bild": "gespraeche/k7-a91.jpg",
+   "figuren": [
+    "wentworth",
+    "mrsmusgrove"
+   ],
+   "titel": "Wentworth und Mrs. Musgrove im Gespräch"
+  },
+  {
+   "k": 7,
+   "von": 130,
+   "bis": 133,
+   "bild": "gespraeche/k7-a130.jpg",
+   "figuren": [
+    "admiral",
+    "wentworth"
+   ],
+   "titel": "Der Admiral spricht Wentworth an"
+  },
+  {
+   "k": 7,
+   "von": 137,
+   "bis": 200,
+   "bild": "gespraeche/k7-a137.jpg",
+   "figuren": [
+    "wentworth",
+    "mrscroft",
+    "admiral"
+   ],
+   "titel": "Wentworth und Mrs. Croft streiten über Schiffe"
+  },
+  {
+   "k": 8,
+   "von": 43,
+   "bis": 57,
+   "bild": "gespraeche/k8-a43.jpg",
+   "figuren": [
+    "charles",
+    "mary"
+   ],
+   "titel": "Charles und Mary loben Captain Wentworth"
+  },
+  {
+   "k": 8,
+   "von": 62,
+   "bis": 93,
+   "bild": "gespraeche/k8-a62.jpg",
+   "figuren": [
+    "mary",
+    "charles",
+    "anne"
+   ],
+   "titel": "Marys Ärger über Charles Hayter"
+  },
+  {
+   "k": 8,
+   "von": 130,
+   "bis": 135,
+   "bild": "gespraeche/k8-a130.jpg",
+   "figuren": [
+    "anne",
+    "wentworth"
+   ],
+   "titel": "Wentworth am Fenster, Anne verwirrt"
+  },
+  {
+   "k": 8,
+   "von": 156,
+   "bis": 161,
+   "bild": "gespraeche/k8-a156.jpg",
+   "figuren": [
+    "anne",
+    "charles"
+   ],
+   "titel": "Anne und der ungezogene kleine Walter"
+  },
+  {
+   "k": 9,
+   "von": 58,
+   "bis": 68,
+   "bild": "gespraeche/k9-a58.jpg",
+   "figuren": [
+    "wentworth",
+    "louisa"
+   ],
+   "titel": "Louisa spricht mit Begeisterung"
+  },
+  {
+   "k": 9,
+   "von": 82,
+   "bis": 86,
+   "bild": "gespraeche/k9-a82.jpg",
+   "figuren": [
+    "mary",
+    "henrietta",
+    "louisa"
+   ],
+   "titel": "Blick auf Winthrop vom Hügel"
+  },
+  {
+   "k": 9,
+   "von": 121,
+   "bis": 150,
+   "bild": "gespraeche/k9-a121.jpg",
+   "figuren": [
+    "louisa",
+    "wentworth"
+   ],
+   "titel": "Wentworth lobt Louisas festen Sinn"
+  },
+  {
+   "k": 9,
+   "von": 157,
+   "bis": 169,
+   "bild": "gespraeche/k9-a157.jpg",
+   "figuren": [
+    "louisa",
+    "wentworth"
+   ],
+   "titel": "Louisa spricht über Annes Ablehnung"
+  },
+  {
+   "k": 9,
+   "von": 208,
+   "bis": 212,
+   "bild": "gespraeche/k9-a208.jpg",
+   "figuren": [
+    "mrscroft",
+    "anne",
+    "wentworth"
+   ],
+   "titel": "Mrs. Croft lädt Anne in die Kutsche"
+  },
+  {
+   "k": 9,
+   "von": 231,
+   "bis": 249,
+   "bild": "gespraeche/k9-a231.jpg",
+   "figuren": [
+    "anne",
+    "admiral",
+    "mrscroft"
+   ],
+   "titel": "Im Wagen: Gespräch über Frederick"
+  },
+  {
+   "k": 11,
+   "von": 74,
+   "bis": 105,
+   "bild": "gespraeche/k11-a74.jpg",
+   "figuren": [
+    "wentworth",
+    "mary",
+    "anne"
+   ],
+   "titel": "Am Wirtshaustisch: Mr. Elliots Name"
+  },
+  {
+   "k": 11,
+   "von": 129,
+   "bis": 147,
+   "bild": "gespraeche/k11-a129.jpg",
+   "figuren": [
+    "anne",
+    "harville"
+   ],
+   "titel": "Anne und Harville im Gespräch"
+  },
+  {
+   "k": 11,
+   "von": 177,
+   "bis": 185,
+   "bild": "gespraeche/k11-a177.jpg",
+   "figuren": [
+    "anne",
+    "wentworth",
+    "mary"
+   ],
+   "titel": "Wentworth kniet über der ohnmächtigen Louisa"
+  },
+  {
+   "k": 11,
+   "von": 189,
+   "bis": 194,
+   "bild": "gespraeche/k11-a189.jpg",
+   "figuren": [
+    "anne",
+    "wentworth",
+    "louisa"
+   ],
+   "titel": "Louisa fällt, Wentworth verzweifelt"
+  },
+  {
+   "k": 11,
+   "von": 205,
+   "bis": 212,
+   "bild": "gespraeche/k11-a205.jpg",
+   "figuren": [
+    "anne",
+    "wentworth",
+    "charles"
+   ],
+   "titel": "Anne gibt die Anweisungen"
+  },
+  {
+   "k": 11,
+   "von": 262,
+   "bis": 269,
+   "bild": "gespraeche/k11-a262.jpg",
+   "figuren": [
+    "wentworth",
+    "henrietta"
+   ],
+   "titel": "Wentworth drängt zur Abreise nach Uppercross"
+  },
+  {
+   "k": 12,
+   "von": 96,
+   "bis": 101,
+   "bild": "gespraeche/k12-a96.jpg",
+   "figuren": [
+    "anne",
+    "ladyrussell"
+   ],
+   "titel": "Lady Russell kündigt den Besuch an"
+  },
+  {
+   "k": 12,
+   "von": 132,
+   "bis": 173,
+   "bild": "gespraeche/k12-a132.jpg",
+   "figuren": [
+    "anne",
+    "admiral"
+   ],
+   "titel": "Der Admiral plaudert über Kellynch"
+  },
+  {
+   "k": 13,
+   "von": 24,
+   "bis": 39,
+   "bild": "gespraeche/k13-a24.jpg",
+   "figuren": [
+    "anne",
+    "mary",
+    "charles"
+   ],
+   "titel": "Mary klagt über Captain Benwick"
+  },
+  {
+   "k": 13,
+   "von": 45,
+   "bis": 98,
+   "bild": "gespraeche/k13-a45.jpg",
+   "figuren": [
+    "mary",
+    "charles",
+    "ladyrussell"
+   ],
+   "titel": "Gespräch über Captain Benwick in Kellynch"
+  },
+  {
+   "k": 14,
+   "von": 89,
+   "bis": 91,
+   "bild": "gespraeche/k14-a89.jpg",
+   "figuren": [
+    "anne",
+    "elizabeth",
+    "mrsclay"
+   ],
+   "titel": "Ein Blick zwischen Elizabeth und Mrs. Clay"
+  },
+  {
+   "k": 14,
+   "von": 95,
+   "bis": 118,
+   "bild": "gespraeche/k14-a95.jpg",
+   "figuren": [
+    "sirwalter",
+    "elizabeth",
+    "anne"
+   ],
+   "titel": "Sir Walter über Mr. Elliot und die Gesichter von Bath"
+  },
+  {
+   "k": 14,
+   "von": 122,
+   "bis": 135,
+   "bild": "gespraeche/k14-a122.jpg",
+   "figuren": [
+    "sirwalter",
+    "mrsclay",
+    "anne"
+   ],
+   "titel": "Ein Klopfen an der Tür um zehn"
+  },
+  {
+   "k": 14,
+   "von": 140,
+   "bis": 143,
+   "bild": "gespraeche/k14-a140.jpg",
+   "figuren": [
+    "anne",
+    "sirwalter",
+    "mrelliot"
+   ],
+   "titel": "Mr. Elliot wird vorgestellt"
+  },
+  {
+   "k": 15,
+   "von": 4,
+   "bis": 12,
+   "bild": "gespraeche/k15-a4.jpg",
+   "figuren": [
+    "anne",
+    "elizabeth",
+    "sirwalter"
+   ],
+   "titel": "Sir Walter bittet Mrs. Clay zu bleiben"
+  },
+  {
+   "k": 15,
+   "von": 17,
+   "bis": 25,
+   "bild": "gespraeche/k15-a17.jpg",
+   "figuren": [
+    "anne",
+    "sirwalter"
+   ],
+   "titel": "Sir Walter lobt Annes Aussehen"
+  },
+  {
+   "k": 15,
+   "von": 56,
+   "bis": 60,
+   "bild": "gespraeche/k15-a56.jpg",
+   "figuren": [
+    "anne",
+    "ladyrussell"
+   ],
+   "titel": "Ein vorsichtiges Gespräch über Elizabeth"
+  },
+  {
+   "k": 15,
+   "von": 84,
+   "bis": 84,
+   "bild": "gespraeche/k15-a84.jpg",
+   "figuren": [
+    "anne",
+    "sirwalter",
+    "elizabeth"
+   ],
+   "titel": "Die Dalrymples als liebe Cousinen"
+  },
+  {
+   "k": 15,
+   "von": 108,
+   "bis": 108,
+   "bild": "gespraeche/k15-a108.jpg",
+   "figuren": [
+    "sirwalter",
+    "elizabeth",
+    "anne"
+   ],
+   "titel": "Die Karten der Cousinen aus Laura Place"
+  },
+  {
+   "k": 15,
+   "von": 117,
+   "bis": 150,
+   "bild": "gespraeche/k15-a117.jpg",
+   "figuren": [
+    "anne",
+    "mrelliot"
+   ],
+   "titel": "Mr. Elliot über gute Gesellschaft"
+  },
+  {
+   "k": 16,
+   "von": 66,
+   "bis": 93,
+   "bild": "gespraeche/k16-a66.jpg",
+   "figuren": [
+    "anne",
+    "mrssmith"
+   ],
+   "titel": "Anne und Mrs. Smith im Gespräch"
+  },
+  {
+   "k": 16,
+   "von": 113,
+   "bis": 138,
+   "bild": "gespraeche/k16-a113.jpg",
+   "figuren": [
+    "anne",
+    "sirwalter",
+    "elizabeth"
+   ],
+   "titel": "Sir Walter verachtet Mrs. Smith"
+  },
+  {
+   "k": 16,
+   "von": 167,
+   "bis": 179,
+   "bild": "gespraeche/k16-a167.jpg",
+   "figuren": [
+    "anne",
+    "ladyrussell"
+   ],
+   "titel": "Lady Russells leiser Heiratsplan"
+  },
+  {
+   "k": 17,
+   "von": 9,
+   "bis": 17,
+   "bild": "gespraeche/k17-a9.jpg",
+   "figuren": [
+    "sirwalter",
+    "anne"
+   ],
+   "titel": "Die Crofts sind in Bath!"
+  },
+  {
+   "k": 17,
+   "von": 96,
+   "bis": 112,
+   "bild": "gespraeche/k17-a96.jpg",
+   "figuren": [
+    "elizabeth",
+    "sirwalter"
+   ],
+   "titel": "Die Elliots verachten die Crofts"
+  },
+  {
+   "k": 17,
+   "von": 176,
+   "bis": 221,
+   "bild": "gespraeche/k17-a176.jpg",
+   "figuren": [
+    "anne",
+    "admiral"
+   ],
+   "titel": "Der Admiral belustigt über das Bootsbild"
+  },
+  {
+   "k": 17,
+   "von": 225,
+   "bis": 259,
+   "bild": "gespraeche/k17-a225.jpg",
+   "figuren": [
+    "anne",
+    "admiral"
+   ],
+   "titel": "Der Admiral auf dem Weg nach Belmont"
+  },
+  {
+   "k": 17,
+   "von": 264,
+   "bis": 297,
+   "bild": "gespraeche/k17-a264.jpg",
+   "figuren": [
+    "anne",
+    "admiral"
+   ],
+   "titel": "Der Admiral spricht von Frederick"
+  },
+  {
+   "k": 18,
+   "von": 66,
+   "bis": 77,
+   "bild": "gespraeche/k18-a66.jpg",
+   "figuren": [
+    "anne",
+    "wentworth"
+   ],
+   "titel": "Wentworth bietet Anne den Schirm an"
+  },
+  {
+   "k": 18,
+   "von": 85,
+   "bis": 99,
+   "bild": "gespraeche/k18-a85.jpg",
+   "figuren": [
+    "anne",
+    "wentworth",
+    "mrelliot"
+   ],
+   "titel": "Anne geht mit Mr. Elliot fort"
+  },
+  {
+   "k": 18,
+   "von": 135,
+   "bis": 140,
+   "bild": "gespraeche/k18-a135.jpg",
+   "figuren": [
+    "anne",
+    "ladyrussell"
+   ],
+   "titel": "Lady Russell sucht die Vorhänge"
+  },
+  {
+   "k": 19,
+   "von": 17,
+   "bis": 33,
+   "bild": "gespraeche/k19-a17.jpg",
+   "figuren": [
+    "anne",
+    "wentworth"
+   ],
+   "titel": "Wentworth spricht Anne beim Konzert an"
+  },
+  {
+   "k": 19,
+   "von": 55,
+   "bis": 76,
+   "bild": "gespraeche/k19-a55.jpg",
+   "figuren": [
+    "anne",
+    "wentworth"
+   ],
+   "titel": "Gespräch über Lyme vor dem Konzert"
+  },
+  {
+   "k": 19,
+   "von": 130,
+   "bis": 153,
+   "bild": "gespraeche/k19-a130.jpg",
+   "figuren": [
+    "anne",
+    "mrelliot"
+   ],
+   "titel": "Anne und Mr. Elliot beim Konzert"
+  },
+  {
+   "k": 19,
+   "von": 170,
+   "bis": 177,
+   "bild": "gespraeche/k19-a170.jpg",
+   "figuren": [
+    "sirwalter",
+    "ladyrussell"
+   ],
+   "titel": "Sir Walter lobt den Kapitän"
+  },
+  {
+   "k": 19,
+   "von": 236,
+   "bis": 238,
+   "bild": "gespraeche/k19-a236.jpg",
+   "figuren": [
+    "anne",
+    "wentworth"
+   ],
+   "titel": "Wentworths eiliger Abschied beim Konzert"
+  },
+  {
+   "k": 20,
+   "von": 24,
+   "bis": 58,
+   "bild": "gespraeche/k20-a24.jpg",
+   "figuren": [
+    "anne",
+    "mrssmith"
+   ],
+   "titel": "Mrs. Smith durchschaut Annes Gefühle"
+  },
+  {
+   "k": 20,
+   "von": 62,
+   "bis": 128,
+   "bild": "gespraeche/k20-a62.jpg",
+   "figuren": [
+    "anne",
+    "mrssmith"
+   ],
+   "titel": "Mrs. Smiths eindringliche Bitte an Anne"
+  },
+  {
+   "k": 20,
+   "von": 134,
+   "bis": 169,
+   "bild": "gespraeche/k20-a134.jpg",
+   "figuren": [
+    "anne",
+    "mrssmith"
+   ],
+   "titel": "Anne und Mrs. Smith im Gespräch"
+  },
+  {
+   "k": 20,
+   "von": 174,
+   "bis": 312,
+   "bild": "gespraeche/k20-a174.jpg",
+   "figuren": [
+    "anne",
+    "mrssmith"
+   ],
+   "titel": "Mrs. Smith enthüllt Mr. Elliots wahren Charakter"
+  },
+  {
+   "k": 20,
+   "von": 317,
+   "bis": 415,
+   "bild": "gespraeche/k20-a317.jpg",
+   "figuren": [
+    "anne",
+    "mrssmith"
+   ],
+   "titel": "Mrs. Smith enthüllt Mr. Elliots Pläne"
+  },
+  {
+   "k": 20,
+   "von": 469,
+   "bis": 478,
+   "bild": "gespraeche/k20-a469.jpg",
+   "figuren": [
+    "anne",
+    "mrssmith"
+   ],
+   "titel": "Mrs. Smith erklärt Mr. Elliots wahren Charakter"
+  },
+  {
+   "k": 21,
+   "von": 24,
+   "bis": 48,
+   "bild": "gespraeche/k21-a24.jpg",
+   "figuren": [
+    "elizabeth",
+    "mrsclay",
+    "anne"
+   ],
+   "titel": "Einladung für Mr. Elliot"
+  },
+  {
+   "k": 21,
+   "von": 86,
+   "bis": 100,
+   "bild": "gespraeche/k21-a86.jpg",
+   "figuren": [
+    "elizabeth",
+    "anne"
+   ],
+   "titel": "Elisabeths spöttische Botschaft an Lady Russell"
+  },
+  {
+   "k": 21,
+   "von": 136,
+   "bis": 175,
+   "bild": "gespraeche/k21-a136.jpg",
+   "figuren": [
+    "anne",
+    "charles"
+   ],
+   "titel": "Anne und Charles über Henriettas Glück"
+  },
+  {
+   "k": 21,
+   "von": 234,
+   "bis": 247,
+   "bild": "gespraeche/k21-a234.jpg",
+   "figuren": [
+    "anne",
+    "mary"
+   ],
+   "titel": "Mary am Fenster, Anne in Sorge"
+  },
+  {
+   "k": 21,
+   "von": 271,
+   "bis": 306,
+   "bild": "gespraeche/k21-a271.jpg",
+   "figuren": [
+    "mary",
+    "charles",
+    "mrsmusgrove"
+   ],
+   "titel": "Charles lädt zur Komödie ein"
+  },
+  {
+   "k": 21,
+   "von": 314,
+   "bis": 322,
+   "bild": "gespraeche/k21-a314.jpg",
+   "figuren": [
+    "anne",
+    "mrsmusgrove"
+   ],
+   "titel": "Mrs. Musgrove verschiebt das Theatervergnügen"
+  },
+  {
+   "k": 21,
+   "von": 329,
+   "bis": 337,
+   "bild": "gespraeche/k21-a329.jpg",
+   "figuren": [
+    "anne",
+    "wentworth"
+   ],
+   "titel": "Ein Gespräch am Kamin in Bath"
+  },
+  {
+   "k": 22,
+   "von": 32,
+   "bis": 47,
+   "bild": "gespraeche/k22-a32.jpg",
+   "figuren": [
+    "mrsmusgrove",
+    "mrscroft",
+    "anne"
+   ],
+   "titel": "Gespräch über lange Verlobungen in Bath"
+  },
+  {
+   "k": 22,
+   "von": 63,
+   "bis": 112,
+   "bild": "gespraeche/k22-a63.jpg",
+   "figuren": [
+    "anne",
+    "harville"
+   ],
+   "titel": "Harville zeigt Anne das Miniaturbild"
+  },
+  {
+   "k": 22,
+   "von": 118,
+   "bis": 179,
+   "bild": "gespraeche/k22-a118.jpg",
+   "figuren": [
+    "anne",
+    "harville",
+    "wentworth"
+   ],
+   "titel": "Harville, Anne und der Brief"
+  },
+  {
+   "k": 22,
+   "von": 249,
+   "bis": 263,
+   "bild": "gespraeche/k22-a249.jpg",
+   "figuren": [
+    "anne",
+    "mrsmusgrove"
+   ],
+   "titel": "Anne bittet um die Einladung"
+  },
+  {
+   "k": 22,
+   "von": 279,
+   "bis": 288,
+   "bild": "gespraeche/k22-a279.jpg",
+   "figuren": [
+    "anne",
+    "wentworth",
+    "charles"
+   ],
+   "titel": "Wentworth bietet Anne seinen Arm an"
+  },
+  {
+   "k": 22,
+   "von": 383,
+   "bis": 406,
+   "bild": "gespraeche/k22-a383.jpg",
+   "figuren": [
+    "anne",
+    "wentworth"
+   ],
+   "titel": "Wentworths Vorwurf und Annes Erwiderung"
+  },
+  {
+   "k": 22,
+   "von": 427,
+   "bis": 460,
+   "bild": "gespraeche/k22-a427.jpg",
+   "figuren": [
+    "anne",
+    "wentworth"
+   ],
+   "titel": "Gespräch im Gewächshaus über die Vergangenheit"
+  }
+ ],
+ "austen-northanger": [
+  {
+   "k": 1,
+   "von": 88,
+   "bis": 117,
+   "bild": "gespraeche/k1-a88.jpg",
+   "figuren": [
+    "catherine",
+    "mrsallen"
+   ],
+   "titel": "Fremd im überfüllten Ballsaal"
+  },
+  {
+   "k": 1,
+   "von": 122,
+   "bis": 128,
+   "bild": "gespraeche/k1-a122.jpg",
+   "figuren": [
+    "catherine",
+    "mrsallen",
+    "mrallen"
+   ],
+   "titel": "Nach dem Ball in Bath"
+  },
+  {
+   "k": 2,
+   "von": 14,
+   "bis": 111,
+   "bild": "gespraeche/k2-a14.jpg",
+   "figuren": [
+    "catherine",
+    "henry",
+    "mrsallen"
+   ],
+   "titel": "Tilneys Neckerei über Catherines Tagebuch"
+  },
+  {
+   "k": 3,
+   "von": 6,
+   "bis": 8,
+   "bild": "gespraeche/k3-a6.jpg",
+   "figuren": [
+    "mrsallen",
+    "catherine"
+   ],
+   "titel": "Bekanntschaft im Pump Room"
+  },
+  {
+   "k": 3,
+   "von": 25,
+   "bis": 32,
+   "bild": "gespraeche/k3-a25.jpg",
+   "figuren": [
+    "mrsthorpe",
+    "mrsallen",
+    "catherine"
+   ],
+   "titel": "Die Vorstellung der Miss Thorpes"
+  },
+  {
+   "k": 5,
+   "von": 4,
+   "bis": 149,
+   "bild": "gespraeche/k5-a4.jpg",
+   "figuren": [
+    "catherine",
+    "isabella"
+   ],
+   "titel": "Isabella und Catherine im Pump Room"
+  },
+  {
+   "k": 6,
+   "von": 11,
+   "bis": 15,
+   "bild": "gespraeche/k6-a11.jpg",
+   "figuren": [
+    "catherine",
+    "isabella"
+   ],
+   "titel": "Die verhassten Gigs auf der Straße"
+  },
+  {
+   "k": 6,
+   "von": 30,
+   "bis": 69,
+   "bild": "gespraeche/k6-a30.jpg",
+   "figuren": [
+    "catherine",
+    "johnthorpe",
+    "james"
+   ],
+   "titel": "Thorpes Prahlerei mit Kutsche und Pferd"
+  },
+  {
+   "k": 6,
+   "von": 79,
+   "bis": 121,
+   "bild": "gespraeche/k6-a79.jpg",
+   "figuren": [
+    "catherine",
+    "johnthorpe",
+    "isabella"
+   ],
+   "titel": "Thorpes Angebot auf der Straße"
+  },
+  {
+   "k": 6,
+   "von": 142,
+   "bis": 167,
+   "bild": "gespraeche/k6-a142.jpg",
+   "figuren": [
+    "catherine",
+    "james"
+   ],
+   "titel": "James und Catherine auf dem Weg"
+  },
+  {
+   "k": 7,
+   "von": 45,
+   "bis": 58,
+   "bild": "gespraeche/k7-a45.jpg",
+   "figuren": [
+    "catherine",
+    "mrsallen",
+    "henry"
+   ],
+   "titel": "Wiedersehen im Ballsaal von Bath"
+  },
+  {
+   "k": 7,
+   "von": 95,
+   "bis": 129,
+   "bild": "gespraeche/k7-a95.jpg",
+   "figuren": [
+    "catherine",
+    "isabella",
+    "james"
+   ],
+   "titel": "Isabella ergreift Catherines Arm im Ballsaal"
+  },
+  {
+   "k": 7,
+   "von": 134,
+   "bis": 146,
+   "bild": "gespraeche/k7-a134.jpg",
+   "figuren": [
+    "catherine",
+    "isabella",
+    "james"
+   ],
+   "titel": "Isabella weigert sich zu tanzen"
+  },
+  {
+   "k": 7,
+   "von": 152,
+   "bis": 176,
+   "bild": "gespraeche/k7-a152.jpg",
+   "figuren": [
+    "catherine",
+    "mrsallen",
+    "mrsthorpe"
+   ],
+   "titel": "Enttäuschung im Ballsaal"
+  },
+  {
+   "k": 8,
+   "von": 21,
+   "bis": 39,
+   "bild": "gespraeche/k8-a21.jpg",
+   "figuren": [
+    "catherine",
+    "johnthorpe",
+    "mrsallen"
+   ],
+   "titel": "John Thorpe drängt zum Ausflug"
+  },
+  {
+   "k": 8,
+   "von": 45,
+   "bis": 48,
+   "bild": "gespraeche/k8-a45.jpg",
+   "figuren": [
+    "catherine",
+    "mrsallen"
+   ],
+   "titel": "Catherine bittet Mrs. Allen um Erlaubnis"
+  },
+  {
+   "k": 8,
+   "von": 53,
+   "bis": 62,
+   "bild": "gespraeche/k8-a53.jpg",
+   "figuren": [
+    "catherine",
+    "isabella",
+    "johnthorpe"
+   ],
+   "titel": "Isabellas eilige Abschiedsworte an Catherine"
+  },
+  {
+   "k": 8,
+   "von": 78,
+   "bis": 118,
+   "bild": "gespraeche/k8-a78.jpg",
+   "figuren": [
+    "catherine",
+    "johnthorpe"
+   ],
+   "titel": "Thorpes prahlerisches Weingespräch unterwegs"
+  },
+  {
+   "k": 8,
+   "von": 132,
+   "bis": 152,
+   "bild": "gespraeche/k8-a132.jpg",
+   "figuren": [
+    "catherine",
+    "johnthorpe"
+   ],
+   "titel": "Catherine bangt um James' Gig"
+  },
+  {
+   "k": 8,
+   "von": 194,
+   "bis": 223,
+   "bild": "gespraeche/k8-a194.jpg",
+   "figuren": [
+    "catherine",
+    "mrsallen"
+   ],
+   "titel": "Catherine hört Mrs. Allens Bericht"
+  },
+  {
+   "k": 9,
+   "von": 3,
+   "bis": 35,
+   "bild": "gespraeche/k9-a3.jpg",
+   "figuren": [
+    "catherine",
+    "isabella",
+    "james"
+   ],
+   "titel": "Isabella plaudert im Theater mit Catherine"
+  },
+  {
+   "k": 9,
+   "von": 62,
+   "bis": 85,
+   "bild": "gespraeche/k9-a62.jpg",
+   "figuren": [
+    "catherine",
+    "eleanor"
+   ],
+   "titel": "Catherine und Eleanor im Gespräch"
+  },
+  {
+   "k": 9,
+   "von": 133,
+   "bis": 245,
+   "bild": "gespraeche/k9-a133.jpg",
+   "figuren": [
+    "catherine",
+    "henry"
+   ],
+   "titel": "Tanzgespräch im Bath-Ballsaal"
+  },
+  {
+   "k": 9,
+   "von": 252,
+   "bis": 258,
+   "bild": "gespraeche/k9-a252.jpg",
+   "figuren": [
+    "catherine",
+    "henry",
+    "general"
+   ],
+   "titel": "Der General ist Henrys Vater"
+  },
+  {
+   "k": 10,
+   "von": 6,
+   "bis": 26,
+   "bild": "gespraeche/k10-a6.jpg",
+   "figuren": [
+    "catherine",
+    "mrsallen"
+   ],
+   "titel": "Regen in Bath, Catherine ist untröstlich"
+  },
+  {
+   "k": 10,
+   "von": 31,
+   "bis": 37,
+   "bild": "gespraeche/k10-a31.jpg",
+   "figuren": [
+    "catherine",
+    "mrsallen"
+   ],
+   "titel": "Regen in Bath, Catherine gibt auf"
+  },
+  {
+   "k": 10,
+   "von": 47,
+   "bis": 113,
+   "bild": "gespraeche/k10-a47.jpg",
+   "figuren": [
+    "catherine",
+    "isabella",
+    "mrsallen"
+   ],
+   "titel": "Thorpes drängen Catherine zur Kutschfahrt"
+  },
+  {
+   "k": 10,
+   "von": 130,
+   "bis": 138,
+   "bild": "gespraeche/k10-a130.jpg",
+   "figuren": [
+    "catherine",
+    "johnthorpe",
+    "eleanor"
+   ],
+   "titel": "Catherine erblickt Miss Tilney"
+  },
+  {
+   "k": 10,
+   "von": 169,
+   "bis": 185,
+   "bild": "gespraeche/k10-a169.jpg",
+   "figuren": [
+    "catherine",
+    "johnthorpe",
+    "james"
+   ],
+   "titel": "Umkehr auf der Straße nach Keynsham"
+  },
+  {
+   "k": 10,
+   "von": 202,
+   "bis": 229,
+   "bild": "gespraeche/k10-a202.jpg",
+   "figuren": [
+    "isabella",
+    "catherine",
+    "james"
+   ],
+   "titel": "Isabella prahlt mit ihren Karten"
+  },
+  {
+   "k": 11,
+   "von": 0,
+   "bis": 2,
+   "bild": "gespraeche/k11-a0.jpg",
+   "figuren": [
+    "catherine",
+    "mrsallen"
+   ],
+   "titel": "Catherine bittet um Erlaubnis"
+  },
+  {
+   "k": 11,
+   "von": 57,
+   "bis": 70,
+   "bild": "gespraeche/k11-a57.jpg",
+   "figuren": [
+    "catherine",
+    "henry",
+    "mrsallen"
+   ],
+   "titel": "Catherines eifrige Entschuldigung im Theater"
+  },
+  {
+   "k": 11,
+   "von": 74,
+   "bis": 91,
+   "bild": "gespraeche/k11-a74.jpg",
+   "figuren": [
+    "catherine",
+    "henry"
+   ],
+   "titel": "Im Theater: Catherines Vorwurf"
+  },
+  {
+   "k": 11,
+   "von": 108,
+   "bis": 125,
+   "bild": "gespraeche/k11-a108.jpg",
+   "figuren": [
+    "catherine",
+    "johnthorpe"
+   ],
+   "titel": "Thorpe prahlt in der Theaterhalle"
+  },
+  {
+   "k": 12,
+   "von": 18,
+   "bis": 27,
+   "bild": "gespraeche/k12-a18.jpg",
+   "figuren": [
+    "catherine",
+    "isabella"
+   ],
+   "titel": "Catherine weigert sich, Isabella drängt"
+  },
+  {
+   "k": 12,
+   "von": 52,
+   "bis": 65,
+   "bild": "gespraeche/k12-a52.jpg",
+   "figuren": [
+    "catherine",
+    "isabella",
+    "james"
+   ],
+   "titel": "Streit um die Ausfahrt nach Bristol"
+  },
+  {
+   "k": 12,
+   "von": 71,
+   "bis": 91,
+   "bild": "gespraeche/k12-a71.jpg",
+   "figuren": [
+    "catherine",
+    "isabella",
+    "james"
+   ],
+   "titel": "Catherine wehrt sich gegen Thorpes Einmischung"
+  },
+  {
+   "k": 12,
+   "von": 96,
+   "bis": 110,
+   "bild": "gespraeche/k12-a96.jpg",
+   "figuren": [
+    "catherine",
+    "johnthorpe",
+    "james"
+   ],
+   "titel": "Catherine reißt sich los und eilt fort"
+  },
+  {
+   "k": 12,
+   "von": 168,
+   "bis": 200,
+   "bild": "gespraeche/k12-a168.jpg",
+   "figuren": [
+    "catherine",
+    "mrsallen",
+    "mrallen"
+   ],
+   "titel": "Mr. Allens Rat über offene Kutschen"
+  },
+  {
+   "k": 13,
+   "von": 9,
+   "bis": 105,
+   "bild": "gespraeche/k13-a9.jpg",
+   "figuren": [
+    "catherine",
+    "henry",
+    "eleanor"
+   ],
+   "titel": "Spaziergang am Beechen Cliff"
+  },
+  {
+   "k": 13,
+   "von": 142,
+   "bis": 198,
+   "bild": "gespraeche/k13-a142.jpg",
+   "figuren": [
+    "catherine",
+    "eleanor",
+    "henry"
+   ],
+   "titel": "Ein schreckliches Buch aus London"
+  },
+  {
+   "k": 14,
+   "von": 19,
+   "bis": 40,
+   "bild": "gespraeche/k14-a19.jpg",
+   "figuren": [
+    "isabella",
+    "catherine"
+   ],
+   "titel": "Isabella gesteht ihre Liebe zu James"
+  },
+  {
+   "k": 14,
+   "von": 78,
+   "bis": 87,
+   "bild": "gespraeche/k14-a78.jpg",
+   "figuren": [
+    "catherine",
+    "isabella"
+   ],
+   "titel": "Isabella zweifelt, Catherine tröstet"
+  },
+  {
+   "k": 14,
+   "von": 91,
+   "bis": 106,
+   "bild": "gespraeche/k14-a91.jpg",
+   "figuren": [
+    "catherine",
+    "isabella"
+   ],
+   "titel": "Isabellas bescheidene Wünsche in Bath"
+  },
+  {
+   "k": 14,
+   "von": 160,
+   "bis": 219,
+   "bild": "gespraeche/k14-a160.jpg",
+   "figuren": [
+    "catherine",
+    "johnthorpe"
+   ],
+   "titel": "Thorpes Abschied im Wohnzimmer"
+  },
+  {
+   "k": 15,
+   "von": 16,
+   "bis": 51,
+   "bild": "gespraeche/k15-a16.jpg",
+   "figuren": [
+    "catherine",
+    "isabella"
+   ],
+   "titel": "Isabellas empörter Verriss der Tilneys"
+  },
+  {
+   "k": 15,
+   "von": 83,
+   "bis": 102,
+   "bild": "gespraeche/k15-a83.jpg",
+   "figuren": [
+    "catherine",
+    "henry"
+   ],
+   "titel": "Catherine und Henry im Gespräch"
+  },
+  {
+   "k": 15,
+   "von": 110,
+   "bis": 151,
+   "bild": "gespraeche/k15-a110.jpg",
+   "figuren": [
+    "catherine",
+    "isabella"
+   ],
+   "titel": "Isabella erklärt ihren Sinneswandel"
+  },
+  {
+   "k": 15,
+   "von": 164,
+   "bis": 196,
+   "bild": "gespraeche/k15-a164.jpg",
+   "figuren": [
+    "catherine",
+    "isabella",
+    "mrsthorpe"
+   ],
+   "titel": "Isabellas Klage über das kleine Einkommen"
+  },
+  {
+   "k": 16,
+   "von": 15,
+   "bis": 40,
+   "bild": "gespraeche/k16-a15.jpg",
+   "figuren": [
+    "catherine",
+    "eleanor",
+    "general"
+   ],
+   "titel": "Die Einladung nach Northanger Abbey"
+  },
+  {
+   "k": 16,
+   "von": 48,
+   "bis": 51,
+   "bild": "gespraeche/k16-a48.jpg",
+   "figuren": [
+    "catherine",
+    "general"
+   ],
+   "titel": "Catherines freudige Einwilligung in Bath"
+  },
+  {
+   "k": 17,
+   "von": 6,
+   "bis": 42,
+   "bild": "gespraeche/k17-a6.jpg",
+   "figuren": [
+    "catherine",
+    "isabella"
+   ],
+   "titel": "Isabella und Catherine auf der Bank"
+  },
+  {
+   "k": 17,
+   "von": 46,
+   "bis": 99,
+   "bild": "gespraeche/k17-a46.jpg",
+   "figuren": [
+    "catherine",
+    "isabella"
+   ],
+   "titel": "Isabella und Catherine im Gespräch"
+  },
+  {
+   "k": 17,
+   "von": 103,
+   "bis": 117,
+   "bild": "gespraeche/k17-a103.jpg",
+   "figuren": [
+    "catherine",
+    "isabella",
+    "captaintilney"
+   ],
+   "titel": "Isabella und der Kapitän flüstern"
+  },
+  {
+   "k": 18,
+   "von": 30,
+   "bis": 99,
+   "bild": "gespraeche/k18-a30.jpg",
+   "figuren": [
+    "catherine",
+    "henry"
+   ],
+   "titel": "Catherine befragt Henry wegen Isabella"
+  },
+  {
+   "k": 19,
+   "von": 71,
+   "bis": 140,
+   "bild": "gespraeche/k19-a71.jpg",
+   "figuren": [
+    "catherine",
+    "henry"
+   ],
+   "titel": "Tilneys Schauergeschichte in der Kutsche"
+  },
+  {
+   "k": 20,
+   "von": 71,
+   "bis": 73,
+   "bild": "gespraeche/k20-a71.jpg",
+   "figuren": [
+    "catherine",
+    "general"
+   ],
+   "titel": "Catherine bewundert den großen Speisesaal"
+  },
+  {
+   "k": 21,
+   "von": 48,
+   "bis": 68,
+   "bild": "gespraeche/k21-a48.jpg",
+   "figuren": [
+    "catherine",
+    "henry"
+   ],
+   "titel": "Gespräch über Hyazinthen im Morgenlicht"
+  },
+  {
+   "k": 21,
+   "von": 85,
+   "bis": 101,
+   "bild": "gespraeche/k21-a85.jpg",
+   "figuren": [
+    "catherine",
+    "eleanor",
+    "general"
+   ],
+   "titel": "Der General lobt Woodston"
+  },
+  {
+   "k": 21,
+   "von": 150,
+   "bis": 164,
+   "bild": "gespraeche/k21-a150.jpg",
+   "figuren": [
+    "catherine",
+    "general"
+   ],
+   "titel": "Der General prahlt mit seinem Garten"
+  },
+  {
+   "k": 21,
+   "von": 169,
+   "bis": 174,
+   "bild": "gespraeche/k21-a169.jpg",
+   "figuren": [
+    "catherine",
+    "eleanor",
+    "henry"
+   ],
+   "titel": "Der feuchte Pfad zum Teehaus"
+  },
+  {
+   "k": 21,
+   "von": 189,
+   "bis": 208,
+   "bild": "gespraeche/k21-a189.jpg",
+   "figuren": [
+    "catherine",
+    "eleanor"
+   ],
+   "titel": "Erinnerung an die Mutter im Hain"
+  },
+  {
+   "k": 21,
+   "von": 215,
+   "bis": 217,
+   "bild": "gespraeche/k21-a215.jpg",
+   "figuren": [
+    "catherine",
+    "henry"
+   ],
+   "titel": "Catherine fragt nach dem Bildnis"
+  },
+  {
+   "k": 22,
+   "von": 91,
+   "bis": 99,
+   "bild": "gespraeche/k22-a91.jpg",
+   "figuren": [
+    "catherine",
+    "eleanor"
+   ],
+   "titel": "Catherine und Eleanor sprechen über die Mutter"
+  },
+  {
+   "k": 22,
+   "von": 112,
+   "bis": 113,
+   "bild": "gespraeche/k22-a112.jpg",
+   "figuren": [
+    "catherine",
+    "eleanor"
+   ],
+   "titel": "Eleanors Flüstern, Catherines Unruhe"
+  },
+  {
+   "k": 23,
+   "von": 90,
+   "bis": 96,
+   "bild": "gespraeche/k23-a90.jpg",
+   "figuren": [
+    "catherine",
+    "henry"
+   ],
+   "titel": "Catherine erschrickt vor Henrys Ankunft"
+  },
+  {
+   "k": 23,
+   "von": 100,
+   "bis": 122,
+   "bild": "gespraeche/k23-a100.jpg",
+   "figuren": [
+    "catherine",
+    "henry"
+   ],
+   "titel": "Begegnung im Gang von Northanger"
+  },
+  {
+   "k": 23,
+   "von": 126,
+   "bis": 184,
+   "bild": "gespraeche/k23-a126.jpg",
+   "figuren": [
+    "catherine",
+    "henry"
+   ],
+   "titel": "Henry warnt Catherine im Gang"
+  },
+  {
+   "k": 24,
+   "von": 111,
+   "bis": 200,
+   "bild": "gespraeche/k24-a111.jpg",
+   "figuren": [
+    "catherine",
+    "henry",
+    "eleanor"
+   ],
+   "titel": "Die unglückliche Nachricht beim Frühstück"
+  },
+  {
+   "k": 25,
+   "von": 22,
+   "bis": 25,
+   "bild": "gespraeche/k25-a22.jpg",
+   "figuren": [
+    "catherine",
+    "henry"
+   ],
+   "titel": "Heinrich will Fredericks Geständnis nicht vorwegnehmen"
+  },
+  {
+   "k": 25,
+   "von": 39,
+   "bis": 56,
+   "bild": "gespraeche/k25-a39.jpg",
+   "figuren": [
+    "general",
+    "henry",
+    "catherine"
+   ],
+   "titel": "General Tilney plant den Besuch in Woodston"
+  },
+  {
+   "k": 25,
+   "von": 60,
+   "bis": 84,
+   "bild": "gespraeche/k25-a60.jpg",
+   "figuren": [
+    "catherine",
+    "eleanor",
+    "henry"
+   ],
+   "titel": "Heinrichs Abschied vor Woodston"
+  },
+  {
+   "k": 25,
+   "von": 139,
+   "bis": 148,
+   "bild": "gespraeche/k25-a139.jpg",
+   "figuren": [
+    "catherine",
+    "general"
+   ],
+   "titel": "Catherines Bewunderung für das Cottage"
+  },
+  {
+   "k": 26,
+   "von": 48,
+   "bis": 79,
+   "bild": "gespraeche/k26-a48.jpg",
+   "figuren": [
+    "catherine",
+    "henry",
+    "eleanor"
+   ],
+   "titel": "Catherines Empörung über Isabellas Brief"
+  },
+  {
+   "k": 27,
+   "von": 20,
+   "bis": 28,
+   "bild": "gespraeche/k27-a20.jpg",
+   "figuren": [
+    "catherine",
+    "eleanor"
+   ],
+   "titel": "Catherine kündigt ihre Abreise an"
+  },
+  {
+   "k": 27,
+   "von": 67,
+   "bis": 76,
+   "bild": "gespraeche/k27-a67.jpg",
+   "figuren": [
+    "catherine",
+    "eleanor"
+   ],
+   "titel": "Eleanors nächtliche Botschaft im Gang"
+  },
+  {
+   "k": 27,
+   "von": 81,
+   "bis": 144,
+   "bild": "gespraeche/k27-a81.jpg",
+   "figuren": [
+    "catherine",
+    "eleanor"
+   ],
+   "titel": "Eleanors schmerzliche Nachricht"
+  },
+  {
+   "k": 27,
+   "von": 203,
+   "bis": 215,
+   "bild": "gespraeche/k27-a203.jpg",
+   "figuren": [
+    "catherine",
+    "eleanor"
+   ],
+   "titel": "Eleanor bittet Catherine um einen Brief"
+  },
+  {
+   "k": 28,
+   "von": 87,
+   "bis": 101,
+   "bild": "gespraeche/k28-a87.jpg",
+   "figuren": [
+    "catherine",
+    "mrsmorland"
+   ],
+   "titel": "Mutter und Tochter in Fullerton"
+  },
+  {
+   "k": 28,
+   "von": 122,
+   "bis": 128,
+   "bild": "gespraeche/k28-a122.jpg",
+   "figuren": [
+    "catherine",
+    "mrsmorland"
+   ],
+   "titel": "Catherines Brief an Eleanor"
+  },
+  {
+   "k": 28,
+   "von": 161,
+   "bis": 190,
+   "bild": "gespraeche/k28-a161.jpg",
+   "figuren": [
+    "mrsallen",
+    "catherine",
+    "mrsmorland"
+   ],
+   "titel": "Mrs. Allen lobt Bath und die Handschuhe"
+  },
+  {
+   "k": 29,
+   "von": 9,
+   "bis": 25,
+   "bild": "gespraeche/k29-a9.jpg",
+   "figuren": [
+    "catherine",
+    "mrsmorland"
+   ],
+   "titel": "Mrs. Morlands sanfte Ermahnung"
+  }
+ ],
+ "austen-mansfield": [
+  {
+   "k": 0,
+   "von": 55,
+   "bis": 59,
+   "bild": "gespraeche/k0-a55.jpg",
+   "figuren": [
+    "mrsnorris",
+    "ladybertram"
+   ],
+   "titel": "Mrs. Norris schlägt die Aufnahme Fannys vor"
+  },
+  {
+   "k": 0,
+   "von": 66,
+   "bis": 106,
+   "bild": "gespraeche/k0-a66.jpg",
+   "figuren": [
+    "mrsnorris",
+    "sirthomas"
+   ],
+   "titel": "Mrs. Norris überzeugt Sir Thomas"
+  },
+  {
+   "k": 0,
+   "von": 137,
+   "bis": 171,
+   "bild": "gespraeche/k0-a137.jpg",
+   "figuren": [
+    "sirthomas",
+    "mrsnorris"
+   ],
+   "titel": "Beratung über Fanny Prices Aufnahme"
+  },
+  {
+   "k": 1,
+   "von": 73,
+   "bis": 78,
+   "bild": "gespraeche/k1-a73.jpg",
+   "figuren": [
+    "fanny",
+    "edmund"
+   ],
+   "titel": "Edmund tröstet die weinende Fanny"
+  },
+  {
+   "k": 1,
+   "von": 84,
+   "bis": 97,
+   "bild": "gespraeche/k1-a84.jpg",
+   "figuren": [
+    "fanny",
+    "edmund"
+   ],
+   "titel": "Edmund lädt Fanny zum Briefschreiben ein"
+  },
+  {
+   "k": 1,
+   "von": 136,
+   "bis": 161,
+   "bild": "gespraeche/k1-a136.jpg",
+   "figuren": [
+    "maria",
+    "julia",
+    "mrsnorris"
+   ],
+   "titel": "Die Cousinen beklagen Fannys Unwissenheit"
+  },
+  {
+   "k": 2,
+   "von": 35,
+   "bis": 52,
+   "bild": "gespraeche/k2-a35.jpg",
+   "figuren": [
+    "fanny",
+    "ladybertram"
+   ],
+   "titel": "Fanny erfährt vom Fortgehen"
+  },
+  {
+   "k": 2,
+   "von": 56,
+   "bis": 112,
+   "bild": "gespraeche/k2-a56.jpg",
+   "figuren": [
+    "fanny",
+    "edmund"
+   ],
+   "titel": "Fanny und Edmund im Gespräch"
+  },
+  {
+   "k": 2,
+   "von": 123,
+   "bis": 183,
+   "bild": "gespraeche/k2-a123.jpg",
+   "figuren": [
+    "ladybertram",
+    "mrsnorris"
+   ],
+   "titel": "Mrs. Norris lehnt Fanny entschieden ab"
+  },
+  {
+   "k": 3,
+   "von": 176,
+   "bis": 206,
+   "bild": "gespraeche/k3-a176.jpg",
+   "figuren": [
+    "marycrawford",
+    "mrsgrant",
+    "henrycrawford"
+   ],
+   "titel": "Heiratspläne im Pfarrhaus"
+  },
+  {
+   "k": 4,
+   "von": 23,
+   "bis": 85,
+   "bild": "gespraeche/k4-a23.jpg",
+   "figuren": [
+    "marycrawford",
+    "henrycrawford",
+    "mrsgrant"
+   ],
+   "titel": "Heirat, ein gegenseitiger Betrug"
+  },
+  {
+   "k": 4,
+   "von": 124,
+   "bis": 212,
+   "bild": "gespraeche/k4-a124.jpg",
+   "figuren": [
+    "marycrawford",
+    "edmund",
+    "tom"
+   ],
+   "titel": "Miss Crawford fragt, ob Fanny 'out' sei"
+  },
+  {
+   "k": 5,
+   "von": 18,
+   "bis": 67,
+   "bild": "gespraeche/k5-a18.jpg",
+   "figuren": [
+    "rushworth",
+    "mrsnorris",
+    "maria"
+   ],
+   "titel": "Verbesserungen für Sotherton Court"
+  },
+  {
+   "k": 5,
+   "von": 71,
+   "bis": 74,
+   "bild": "gespraeche/k5-a71.jpg",
+   "figuren": [
+    "rushworth",
+    "ladybertram",
+    "mrsnorris"
+   ],
+   "titel": "Rushworths Pläne und Lady Bertrams Rat"
+  },
+  {
+   "k": 5,
+   "von": 81,
+   "bis": 130,
+   "bild": "gespraeche/k5-a81.jpg",
+   "figuren": [
+    "fanny",
+    "edmund",
+    "marycrawford"
+   ],
+   "titel": "Fanny bedauert die gefallenen Alleen"
+  },
+  {
+   "k": 5,
+   "von": 134,
+   "bis": 189,
+   "bild": "gespraeche/k5-a134.jpg",
+   "figuren": [
+    "marycrawford",
+    "edmund",
+    "fanny"
+   ],
+   "titel": "Gespräch über die Harfe"
+  },
+  {
+   "k": 5,
+   "von": 194,
+   "bis": 207,
+   "bild": "gespraeche/k5-a194.jpg",
+   "figuren": [
+    "edmund",
+    "marycrawford",
+    "fanny"
+   ],
+   "titel": "Miss Crawford spricht von Admirälen"
+  },
+  {
+   "k": 5,
+   "von": 211,
+   "bis": 229,
+   "bild": "gespraeche/k5-a211.jpg",
+   "figuren": [
+    "henrycrawford",
+    "mrsgrant",
+    "julia"
+   ],
+   "titel": "Gespräch über Everinghams Verschönerung"
+  },
+  {
+   "k": 6,
+   "von": 0,
+   "bis": 44,
+   "bild": "gespraeche/k6-a0.jpg",
+   "figuren": [
+    "fanny",
+    "edmund"
+   ],
+   "titel": "Fanny und Edmund sprechen über Miss Crawford"
+  },
+  {
+   "k": 6,
+   "von": 120,
+   "bis": 135,
+   "bild": "gespraeche/k6-a120.jpg",
+   "figuren": [
+    "fanny",
+    "marycrawford",
+    "edmund"
+   ],
+   "titel": "Miss Crawford entschuldigt sich bei Fanny"
+  },
+  {
+   "k": 6,
+   "von": 149,
+   "bis": 165,
+   "bild": "gespraeche/k6-a149.jpg",
+   "figuren": [
+    "edmund",
+    "fanny"
+   ],
+   "titel": "Edmund bittet Fanny um die Stute"
+  },
+  {
+   "k": 6,
+   "von": 187,
+   "bis": 253,
+   "bild": "gespraeche/k6-a187.jpg",
+   "figuren": [
+    "fanny",
+    "edmund",
+    "mrsnorris"
+   ],
+   "titel": "Fannys Kopfschmerz im Abendsalon"
+  },
+  {
+   "k": 7,
+   "von": 22,
+   "bis": 37,
+   "bild": "gespraeche/k7-a22.jpg",
+   "figuren": [
+    "mrsnorris",
+    "ladybertram",
+    "maria"
+   ],
+   "titel": "Mrs. Norris lehnt die Einladung ab"
+  },
+  {
+   "k": 7,
+   "von": 49,
+   "bis": 84,
+   "bild": "gespraeche/k7-a49.jpg",
+   "figuren": [
+    "edmund",
+    "mrsnorris",
+    "maria"
+   ],
+   "titel": "Edmund kämpft um Fannys Ausflug"
+  },
+  {
+   "k": 7,
+   "von": 96,
+   "bis": 100,
+   "bild": "gespraeche/k7-a96.jpg",
+   "figuren": [
+    "maria",
+    "julia"
+   ],
+   "titel": "Frau Norris ist verärgert über Fannys Einladung"
+  },
+  {
+   "k": 7,
+   "von": 170,
+   "bis": 176,
+   "bild": "gespraeche/k7-a170.jpg",
+   "figuren": [
+    "fanny",
+    "marycrawford"
+   ],
+   "titel": "Blick auf Haus und Eichenallee"
+  },
+  {
+   "k": 8,
+   "von": 38,
+   "bis": 99,
+   "bild": "gespraeche/k8-a38.jpg",
+   "figuren": [
+    "fanny",
+    "edmund",
+    "marycrawford"
+   ],
+   "titel": "Fannys Enttäuschung in der Kapelle"
+  },
+  {
+   "k": 8,
+   "von": 109,
+   "bis": 113,
+   "bild": "gespraeche/k8-a109.jpg",
+   "figuren": [
+    "marycrawford",
+    "edmund",
+    "fanny"
+   ],
+   "titel": "Miss Crawford erschrickt über Edmunds Berufung"
+  },
+  {
+   "k": 8,
+   "von": 126,
+   "bis": 132,
+   "bild": "gespraeche/k8-a126.jpg",
+   "figuren": [
+    "henrycrawford",
+    "mrsnorris"
+   ],
+   "titel": "Auf dem Rasen von Sotherton"
+  },
+  {
+   "k": 8,
+   "von": 165,
+   "bis": 258,
+   "bild": "gespraeche/k8-a165.jpg",
+   "figuren": [
+    "fanny",
+    "marycrawford",
+    "edmund"
+   ],
+   "titel": "Gespräch über die Kirche im schattigen Hain"
+  },
+  {
+   "k": 8,
+   "von": 262,
+   "bis": 281,
+   "bild": "gespraeche/k8-a262.jpg",
+   "figuren": [
+    "fanny",
+    "edmund",
+    "marycrawford"
+   ],
+   "titel": "Rast auf der Bank am Ha-ha"
+  },
+  {
+   "k": 9,
+   "von": 27,
+   "bis": 75,
+   "bild": "gespraeche/k9-a27.jpg",
+   "figuren": [
+    "maria",
+    "henrycrawford",
+    "fanny"
+   ],
+   "titel": "Maria steigt über das Gitter"
+  },
+  {
+   "k": 9,
+   "von": 84,
+   "bis": 105,
+   "bild": "gespraeche/k9-a84.jpg",
+   "figuren": [
+    "fanny",
+    "julia"
+   ],
+   "titel": "Julia sucht Maria und Crawford"
+  },
+  {
+   "k": 9,
+   "von": 114,
+   "bis": 147,
+   "bild": "gespraeche/k9-a114.jpg",
+   "figuren": [
+    "fanny",
+    "rushworth"
+   ],
+   "titel": "Rushworths Unmut am Gartentor"
+  },
+  {
+   "k": 9,
+   "von": 198,
+   "bis": 224,
+   "bild": "gespraeche/k9-a198.jpg",
+   "figuren": [
+    "mrsnorris",
+    "maria",
+    "fanny"
+   ],
+   "titel": "Heimfahrt mit Käse und Fasaneneiern"
+  },
+  {
+   "k": 10,
+   "von": 29,
+   "bis": 125,
+   "bild": "gespraeche/k10-a29.jpg",
+   "figuren": [
+    "marycrawford",
+    "edmund",
+    "fanny"
+   ],
+   "titel": "Am Fenster im Zwielicht"
+  },
+  {
+   "k": 10,
+   "von": 137,
+   "bis": 158,
+   "bild": "gespraeche/k10-a137.jpg",
+   "figuren": [
+    "fanny",
+    "edmund"
+   ],
+   "titel": "Fanny und Edmund betrachten die Nacht"
+  },
+  {
+   "k": 11,
+   "von": 39,
+   "bis": 54,
+   "bild": "gespraeche/k11-a39.jpg",
+   "figuren": [
+    "fanny",
+    "edmund"
+   ],
+   "titel": "Fanny und Edmund sprechen über Crawford"
+  },
+  {
+   "k": 11,
+   "von": 70,
+   "bis": 80,
+   "bild": "gespraeche/k11-a70.jpg",
+   "figuren": [
+    "mrsnorris",
+    "ladybertram",
+    "fanny"
+   ],
+   "titel": "Klatsch beim Ball in Mansfield Park"
+  },
+  {
+   "k": 11,
+   "von": 84,
+   "bis": 102,
+   "bild": "gespraeche/k11-a84.jpg",
+   "figuren": [
+    "mrsnorris",
+    "ladybertram"
+   ],
+   "titel": "Mrs. Norris kündigt eine zweite Partie an"
+  },
+  {
+   "k": 11,
+   "von": 110,
+   "bis": 143,
+   "bild": "gespraeche/k11-a110.jpg",
+   "figuren": [
+    "fanny",
+    "tom",
+    "mrsnorris"
+   ],
+   "titel": "Tom entzieht sich Tante Norris' Kartentisch"
+  },
+  {
+   "k": 12,
+   "von": 21,
+   "bis": 43,
+   "bild": "gespraeche/k12-a21.jpg",
+   "figuren": [
+    "yates",
+    "tom"
+   ],
+   "titel": "Yates erzählt, Tom schlägt Theater vor"
+  },
+  {
+   "k": 12,
+   "von": 49,
+   "bis": 80,
+   "bild": "gespraeche/k12-a49.jpg",
+   "figuren": [
+    "henrycrawford",
+    "maria"
+   ],
+   "titel": "Theaterpläne im Salon"
+  },
+  {
+   "k": 12,
+   "von": 92,
+   "bis": 119,
+   "bild": "gespraeche/k12-a92.jpg",
+   "figuren": [
+    "tom",
+    "edmund",
+    "fanny"
+   ],
+   "titel": "Tom schlägt ein Theater im Hause vor"
+  },
+  {
+   "k": 12,
+   "von": 124,
+   "bis": 175,
+   "bild": "gespraeche/k12-a124.jpg",
+   "figuren": [
+    "tom",
+    "edmund"
+   ],
+   "titel": "Streit um das Theater im Wohnzimmer"
+  },
+  {
+   "k": 12,
+   "von": 184,
+   "bis": 188,
+   "bild": "gespraeche/k12-a184.jpg",
+   "figuren": [
+    "edmund",
+    "maria",
+    "henrycrawford"
+   ],
+   "titel": "Crawfords Angebot im Salon"
+  },
+  {
+   "k": 13,
+   "von": 22,
+   "bis": 32,
+   "bild": "gespraeche/k13-a22.jpg",
+   "figuren": [
+    "tom",
+    "edmund",
+    "maria"
+   ],
+   "titel": "Beratung über das Theaterstück"
+  },
+  {
+   "k": 13,
+   "von": 100,
+   "bis": 155,
+   "bild": "gespraeche/k13-a100.jpg",
+   "figuren": [
+    "julia",
+    "henrycrawford",
+    "tom"
+   ],
+   "titel": "Heinrich Crawford bittet Julia um Amelia"
+  },
+  {
+   "k": 13,
+   "von": 165,
+   "bis": 173,
+   "bild": "gespraeche/k13-a165.jpg",
+   "figuren": [
+    "julia",
+    "henrycrawford",
+    "tom"
+   ],
+   "titel": "Julia lehnt die Rolle der Amelia ab"
+  },
+  {
+   "k": 14,
+   "von": 16,
+   "bis": 38,
+   "bild": "gespraeche/k14-a16.jpg",
+   "figuren": [
+    "edmund",
+    "rushworth",
+    "maria"
+   ],
+   "titel": "Edmund erfährt vom Theaterplan"
+  },
+  {
+   "k": 14,
+   "von": 42,
+   "bis": 101,
+   "bild": "gespraeche/k14-a42.jpg",
+   "figuren": [
+    "edmund",
+    "maria",
+    "mrsnorris"
+   ],
+   "titel": "Edmunds Einspruch gegen das Theaterstück"
+  },
+  {
+   "k": 14,
+   "von": 128,
+   "bis": 200,
+   "bild": "gespraeche/k14-a128.jpg",
+   "figuren": [
+    "marycrawford",
+    "edmund",
+    "fanny"
+   ],
+   "titel": "Miss Crawford sucht einen Anhalt"
+  },
+  {
+   "k": 14,
+   "von": 206,
+   "bis": 221,
+   "bild": "gespraeche/k14-a206.jpg",
+   "figuren": [
+    "fanny",
+    "mrsnorris",
+    "edmund"
+   ],
+   "titel": "Frau Norris schilt, Miß Crawford tröstet"
+  },
+  {
+   "k": 14,
+   "von": 233,
+   "bis": 246,
+   "bild": "gespraeche/k14-a233.jpg",
+   "figuren": [
+    "marycrawford",
+    "tom",
+    "maria"
+   ],
+   "titel": "Miss Crawford stimmt dem neuen Schauspieler zu"
+  },
+  {
+   "k": 14,
+   "von": 251,
+   "bis": 255,
+   "bild": "gespraeche/k14-a251.jpg",
+   "figuren": [
+    "marycrawford",
+    "fanny",
+    "julia"
+   ],
+   "titel": "Miss Crawfords leises Bedenken gegen das Stück"
+  },
+  {
+   "k": 15,
+   "von": 69,
+   "bis": 155,
+   "bild": "gespraeche/k15-a69.jpg",
+   "figuren": [
+    "fanny",
+    "edmund"
+   ],
+   "titel": "Edmund bittet Fanny um Rat"
+  },
+  {
+   "k": 16,
+   "von": 20,
+   "bis": 24,
+   "bild": "gespraeche/k16-a20.jpg",
+   "figuren": [
+    "tom",
+    "fanny"
+   ],
+   "titel": "Tom bittet Fanny vergebens"
+  },
+  {
+   "k": 16,
+   "von": 74,
+   "bis": 102,
+   "bild": "gespraeche/k16-a74.jpg",
+   "figuren": [
+    "marycrawford",
+    "mrsgrant"
+   ],
+   "titel": "Mary und Mrs. Grant beraten über Henry"
+  },
+  {
+   "k": 17,
+   "von": 56,
+   "bis": 74,
+   "bild": "gespraeche/k17-a56.jpg",
+   "figuren": [
+    "fanny",
+    "mrsnorris",
+    "ladybertram"
+   ],
+   "titel": "Frau Norris gibt Fanny die Näharbeit"
+  },
+  {
+   "k": 17,
+   "von": 94,
+   "bis": 134,
+   "bild": "gespraeche/k17-a94.jpg",
+   "figuren": [
+    "fanny",
+    "marycrawford"
+   ],
+   "titel": "Probe im östlichen Zimmer"
+  },
+  {
+   "k": 17,
+   "von": 188,
+   "bis": 189,
+   "bild": "gespraeche/k17-a188.jpg",
+   "figuren": [
+    "fanny",
+    "edmund",
+    "tom"
+   ],
+   "titel": "Fanny soll die Rolle lesen"
+  },
+  {
+   "k": 17,
+   "von": 196,
+   "bis": 198,
+   "bild": "gespraeche/k17-a196.jpg",
+   "figuren": [
+    "fanny",
+    "henrycrawford",
+    "maria"
+   ],
+   "titel": "Fanny soll die Rolle lesen"
+  },
+  {
+   "k": 18,
+   "von": 119,
+   "bis": 124,
+   "bild": "gespraeche/k18-a119.jpg",
+   "figuren": [
+    "mrsnorris",
+    "sirthomas",
+    "ladybertram"
+   ],
+   "titel": "Suppe statt Tee bei Sir Thomas"
+  },
+  {
+   "k": 18,
+   "von": 130,
+   "bis": 146,
+   "bild": "gespraeche/k18-a130.jpg",
+   "figuren": [
+    "sirthomas",
+    "ladybertram",
+    "tom"
+   ],
+   "titel": "Sir Thomas hört vom Theaterspielen"
+  },
+  {
+   "k": 18,
+   "von": 152,
+   "bis": 159,
+   "bild": "gespraeche/k18-a152.jpg",
+   "figuren": [
+    "edmund",
+    "maria",
+    "fanny"
+   ],
+   "titel": "Ratlosigkeit im Abendzimmer"
+  },
+  {
+   "k": 18,
+   "von": 215,
+   "bis": 245,
+   "bild": "gespraeche/k18-a215.jpg",
+   "figuren": [
+    "sirthomas",
+    "yates",
+    "rushworth"
+   ],
+   "titel": "Sir Thomas beendet die Proben"
+  },
+  {
+   "k": 19,
+   "von": 36,
+   "bis": 74,
+   "bild": "gespraeche/k19-a36.jpg",
+   "figuren": [
+    "mrsnorris",
+    "sirthomas"
+   ],
+   "titel": "Mrs. Norris rühmt sich ihrer Verdienste"
+  },
+  {
+   "k": 19,
+   "von": 124,
+   "bis": 135,
+   "bild": "gespraeche/k19-a124.jpg",
+   "figuren": [
+    "tom",
+    "yates"
+   ],
+   "titel": "Yates bietet sich für das Stück an"
+  },
+  {
+   "k": 20,
+   "von": 8,
+   "bis": 86,
+   "bild": "gespraeche/k20-a8.jpg",
+   "figuren": [
+    "fanny",
+    "edmund"
+   ],
+   "titel": "Edmund und Fanny im Abendgespräch"
+  },
+  {
+   "k": 20,
+   "von": 91,
+   "bis": 98,
+   "bild": "gespraeche/k20-a91.jpg",
+   "figuren": [
+    "fanny",
+    "marycrawford"
+   ],
+   "titel": "Gespräch über Sotherton und Mr. Rushworth"
+  },
+  {
+   "k": 21,
+   "von": 45,
+   "bis": 53,
+   "bild": "gespraeche/k21-a45.jpg",
+   "figuren": [
+    "fanny",
+    "marycrawford"
+   ],
+   "titel": "Miss Crawford bittet Fanny zu bleiben"
+  },
+  {
+   "k": 21,
+   "von": 72,
+   "bis": 143,
+   "bild": "gespraeche/k21-a72.jpg",
+   "figuren": [
+    "fanny",
+    "marycrawford"
+   ],
+   "titel": "Gespräch im Herbstlaub der Shrubbery"
+  },
+  {
+   "k": 21,
+   "von": 149,
+   "bis": 212,
+   "bild": "gespraeche/k21-a149.jpg",
+   "figuren": [
+    "marycrawford",
+    "mrsgrant",
+    "edmund"
+   ],
+   "titel": "Gespräch über Reichtum und Mäßigung"
+  },
+  {
+   "k": 21,
+   "von": 238,
+   "bis": 244,
+   "bild": "gespraeche/k21-a238.jpg",
+   "figuren": [
+    "mrsgrant",
+    "drgrant",
+    "fanny"
+   ],
+   "titel": "Ein freundliches Essen im Pfarrhaus"
+  },
+  {
+   "k": 22,
+   "von": 0,
+   "bis": 21,
+   "bild": "gespraeche/k22-a0.jpg",
+   "figuren": [
+    "ladybertram",
+    "edmund",
+    "fanny"
+   ],
+   "titel": "Lady Bertram zweifelt an Mrs. Grants Einladung"
+  },
+  {
+   "k": 22,
+   "von": 31,
+   "bis": 60,
+   "bild": "gespraeche/k22-a31.jpg",
+   "figuren": [
+    "ladybertram",
+    "sirthomas",
+    "edmund"
+   ],
+   "titel": "Sir Thomas erlaubt Fanny den Besuch"
+  },
+  {
+   "k": 22,
+   "von": 81,
+   "bis": 121,
+   "bild": "gespraeche/k22-a81.jpg",
+   "figuren": [
+    "mrsnorris",
+    "fanny",
+    "sirthomas"
+   ],
+   "titel": "Frau Norris schilt, Sir Thomas kommt"
+  },
+  {
+   "k": 22,
+   "von": 129,
+   "bis": 143,
+   "bild": "gespraeche/k22-a129.jpg",
+   "figuren": [
+    "fanny",
+    "edmund"
+   ],
+   "titel": "Edmund bewundert Fannys weißes Kleid"
+  },
+  {
+   "k": 22,
+   "von": 176,
+   "bis": 217,
+   "bild": "gespraeche/k22-a176.jpg",
+   "figuren": [
+    "fanny",
+    "henrycrawford",
+    "marycrawford"
+   ],
+   "titel": "Crawfords Gespräch mit Fanny im Abendzimmer"
+  },
+  {
+   "k": 22,
+   "von": 227,
+   "bis": 259,
+   "bild": "gespraeche/k22-a227.jpg",
+   "figuren": [
+    "marycrawford",
+    "henrycrawford",
+    "fanny"
+   ],
+   "titel": "Gespräch über Edmunds Pfründe"
+  },
+  {
+   "k": 23,
+   "von": 3,
+   "bis": 63,
+   "bild": "gespraeche/k23-a3.jpg",
+   "figuren": [
+    "henrycrawford",
+    "marycrawford"
+   ],
+   "titel": "Henry will Fanny verlieben"
+  },
+  {
+   "k": 24,
+   "von": 51,
+   "bis": 177,
+   "bild": "gespraeche/k24-a51.jpg",
+   "figuren": [
+    "marycrawford",
+    "edmund",
+    "mrsnorris"
+   ],
+   "titel": "Kartenabend im Pfarrhaus"
+  },
+  {
+   "k": 24,
+   "von": 199,
+   "bis": 226,
+   "bild": "gespraeche/k24-a199.jpg",
+   "figuren": [
+    "sirthomas",
+    "edmund",
+    "henrycrawford"
+   ],
+   "titel": "Thornton Lacey und der Pfarrdienst"
+  },
+  {
+   "k": 24,
+   "von": 246,
+   "bis": 279,
+   "bild": "gespraeche/k24-a246.jpg",
+   "figuren": [
+    "fanny",
+    "william",
+    "sirthomas"
+   ],
+   "titel": "Fanny tröstet William im Abendzimmer"
+  },
+  {
+   "k": 24,
+   "von": 283,
+   "bis": 290,
+   "bild": "gespraeche/k24-a283.jpg",
+   "figuren": [
+    "fanny",
+    "henrycrawford",
+    "william"
+   ],
+   "titel": "Crawford lobt Fanny, die verlegen wegschaut"
+  },
+  {
+   "k": 25,
+   "von": 5,
+   "bis": 22,
+   "bild": "gespraeche/k25-a5.jpg",
+   "figuren": [
+    "sirthomas",
+    "mrsnorris",
+    "william"
+   ],
+   "titel": "Sir Thomas kündigt einen Ball an"
+  },
+  {
+   "k": 25,
+   "von": 157,
+   "bis": 162,
+   "bild": "gespraeche/k25-a157.jpg",
+   "figuren": [
+    "fanny",
+    "marycrawford"
+   ],
+   "titel": "Miss Crawford schenkt Fanny die Halskette"
+  },
+  {
+   "k": 26,
+   "von": 4,
+   "bis": 39,
+   "bild": "gespraeche/k26-a4.jpg",
+   "figuren": [
+    "fanny",
+    "edmund"
+   ],
+   "titel": "Edmund schenkt Fanny die goldene Kette"
+  },
+  {
+   "k": 26,
+   "von": 48,
+   "bis": 72,
+   "bild": "gespraeche/k26-a48.jpg",
+   "figuren": [
+    "fanny",
+    "edmund"
+   ],
+   "titel": "Edmund rät Fanny, die Kette zu tragen"
+  },
+  {
+   "k": 26,
+   "von": 155,
+   "bis": 163,
+   "bild": "gespraeche/k26-a155.jpg",
+   "figuren": [
+    "fanny",
+    "edmund"
+   ],
+   "titel": "Edmund begegnet Fanny im Treppenhaus"
+  },
+  {
+   "k": 26,
+   "von": 168,
+   "bis": 231,
+   "bild": "gespraeche/k26-a168.jpg",
+   "figuren": [
+    "fanny",
+    "edmund"
+   ],
+   "titel": "Edmund und Fanny auf der Treppe"
+  },
+  {
+   "k": 27,
+   "von": 5,
+   "bis": 12,
+   "bild": "gespraeche/k27-a5.jpg",
+   "figuren": [
+    "ladybertram",
+    "mrsnorris",
+    "sirthomas"
+   ],
+   "titel": "Lob für Fanny im Salon"
+  },
+  {
+   "k": 27,
+   "von": 175,
+   "bis": 197,
+   "bild": "gespraeche/k27-a175.jpg",
+   "figuren": [
+    "fanny",
+    "sirthomas",
+    "william"
+   ],
+   "titel": "Drei Uhr morgens im Ballsaal"
+  },
+  {
+   "k": 27,
+   "von": 211,
+   "bis": 212,
+   "bild": "gespraeche/k27-a211.jpg",
+   "figuren": [
+    "fanny",
+    "sirthomas",
+    "henrycrawford"
+   ],
+   "titel": "Fannys Abschied an der Tür"
+  },
+  {
+   "k": 28,
+   "von": 28,
+   "bis": 37,
+   "bild": "gespraeche/k28-a28.jpg",
+   "figuren": [
+    "ladybertram",
+    "fanny",
+    "sirthomas"
+   ],
+   "titel": "Cribbage mit Lady Bertram am Abend"
+  },
+  {
+   "k": 28,
+   "von": 58,
+   "bis": 63,
+   "bild": "gespraeche/k28-a58.jpg",
+   "figuren": [
+    "sirthomas",
+    "ladybertram",
+    "fanny"
+   ],
+   "titel": "Sir Thomas spricht von Edmunds Fortgang"
+  },
+  {
+   "k": 28,
+   "von": 71,
+   "bis": 83,
+   "bild": "gespraeche/k28-a71.jpg",
+   "figuren": [
+    "sirthomas",
+    "ladybertram",
+    "fanny"
+   ],
+   "titel": "Sir Thomas lobt Fanny als unentbehrlich"
+  },
+  {
+   "k": 28,
+   "von": 127,
+   "bis": 207,
+   "bild": "gespraeche/k28-a127.jpg",
+   "figuren": [
+    "fanny",
+    "marycrawford"
+   ],
+   "titel": "Miss Crawford fragt Fanny nach Edmund"
+  },
+  {
+   "k": 29,
+   "von": 9,
+   "bis": 17,
+   "bild": "gespraeche/k29-a9.jpg",
+   "figuren": [
+    "marycrawford",
+    "henrycrawford"
+   ],
+   "titel": "Henry entschlossen, Fanny zu heiraten"
+  },
+  {
+   "k": 29,
+   "von": 25,
+   "bis": 48,
+   "bild": "gespraeche/k29-a25.jpg",
+   "figuren": [
+    "marycrawford",
+    "henrycrawford"
+   ],
+   "titel": "Heinrich gesteht Maria seine Liebe"
+  },
+  {
+   "k": 29,
+   "von": 52,
+   "bis": 79,
+   "bild": "gespraeche/k29-a52.jpg",
+   "figuren": [
+    "henrycrawford",
+    "marycrawford"
+   ],
+   "titel": "Heinrich und Maria über Fanny"
+  },
+  {
+   "k": 29,
+   "von": 101,
+   "bis": 118,
+   "bild": "gespraeche/k29-a101.jpg",
+   "figuren": [
+    "marycrawford",
+    "henrycrawford"
+   ],
+   "titel": "Henry und Mary Crawford im Gespräch"
+  },
+  {
+   "k": 29,
+   "von": 122,
+   "bis": 179,
+   "bild": "gespraeche/k29-a122.jpg",
+   "figuren": [
+    "marycrawford",
+    "henrycrawford"
+   ],
+   "titel": "Heinrich und Maria im Gespräch"
+  },
+  {
+   "k": 30,
+   "von": 4,
+   "bis": 15,
+   "bild": "gespraeche/k30-a4.jpg",
+   "figuren": [
+    "henrycrawford",
+    "fanny"
+   ],
+   "titel": "Henry überbringt Fanny die Nachricht"
+  },
+  {
+   "k": 30,
+   "von": 29,
+   "bis": 55,
+   "bild": "gespraeche/k30-a29.jpg",
+   "figuren": [
+    "fanny",
+    "henrycrawford"
+   ],
+   "titel": "Crawfords eifrige Nachricht an Fanny"
+  },
+  {
+   "k": 30,
+   "von": 166,
+   "bis": 188,
+   "bild": "gespraeche/k30-a166.jpg",
+   "figuren": [
+    "mrsnorris",
+    "ladybertram",
+    "fanny"
+   ],
+   "titel": "Zehn Pfund und Frau Norris' Eifer"
+  },
+  {
+   "k": 30,
+   "von": 210,
+   "bis": 214,
+   "bild": "gespraeche/k30-a210.jpg",
+   "figuren": [
+    "fanny",
+    "henrycrawford"
+   ],
+   "titel": "Fanny eilt fort, um zu schreiben"
+  },
+  {
+   "k": 30,
+   "von": 222,
+   "bis": 235,
+   "bild": "gespraeche/k30-a222.jpg",
+   "figuren": [
+    "fanny",
+    "henrycrawford"
+   ],
+   "titel": "Fanny reicht Crawford zitternd die Antwort"
+  },
+  {
+   "k": 31,
+   "von": 24,
+   "bis": 64,
+   "bild": "gespraeche/k31-a24.jpg",
+   "figuren": [
+    "fanny",
+    "sirthomas"
+   ],
+   "titel": "Sir Thomas bemerkt Fannys kaltes Zimmer"
+  },
+  {
+   "k": 31,
+   "von": 78,
+   "bis": 136,
+   "bild": "gespraeche/k31-a78.jpg",
+   "figuren": [
+    "fanny",
+    "sirthomas"
+   ],
+   "titel": "Sir Thomas drängt Fanny zu Crawford"
+  },
+  {
+   "k": 31,
+   "von": 146,
+   "bis": 158,
+   "bild": "gespraeche/k31-a146.jpg",
+   "figuren": [
+    "sirthomas",
+    "fanny"
+   ],
+   "titel": "Sir Thomas fragt Fanny nach Edmund"
+  },
+  {
+   "k": 31,
+   "von": 162,
+   "bis": 164,
+   "bild": "gespraeche/k31-a162.jpg",
+   "figuren": [
+    "fanny",
+    "sirthomas"
+   ],
+   "titel": "Sir Thomas befragt Fanny im Salon"
+  },
+  {
+   "k": 31,
+   "von": 212,
+   "bis": 215,
+   "bild": "gespraeche/k31-a212.jpg",
+   "figuren": [
+    "fanny",
+    "sirthomas"
+   ],
+   "titel": "Sir Thomas tadelt Fanny unter Tränen"
+  },
+  {
+   "k": 31,
+   "von": 223,
+   "bis": 231,
+   "bild": "gespraeche/k31-a223.jpg",
+   "figuren": [
+    "sirthomas",
+    "fanny"
+   ],
+   "titel": "Sir Thomas drängt Fanny hinunter"
+  },
+  {
+   "k": 31,
+   "von": 296,
+   "bis": 308,
+   "bild": "gespraeche/k31-a296.jpg",
+   "figuren": [
+    "mrsnorris",
+    "sirthomas",
+    "fanny"
+   ],
+   "titel": "Mrs. Norris tadelt Fanny abends"
+  },
+  {
+   "k": 31,
+   "von": 331,
+   "bis": 342,
+   "bild": "gespraeche/k31-a331.jpg",
+   "figuren": [
+    "fanny",
+    "mrsnorris"
+   ],
+   "titel": "Der Butler ruft Fanny zu Sir Thomas"
+  },
+  {
+   "k": 32,
+   "von": 91,
+   "bis": 114,
+   "bild": "gespraeche/k32-a91.jpg",
+   "figuren": [
+    "fanny",
+    "sirthomas"
+   ],
+   "titel": "Sir Thomas schließt das Gespräch"
+  },
+  {
+   "k": 32,
+   "von": 149,
+   "bis": 162,
+   "bild": "gespraeche/k32-a149.jpg",
+   "figuren": [
+    "fanny",
+    "mrsnorris"
+   ],
+   "titel": "Tante Norris überbringt Fanny die Heiratsnachricht"
+  },
+  {
+   "k": 33,
+   "von": 59,
+   "bis": 66,
+   "bild": "gespraeche/k33-a59.jpg",
+   "figuren": [
+    "ladybertram",
+    "fanny",
+    "henrycrawford"
+   ],
+   "titel": "Crawford ergreift Shakespeares Band"
+  },
+  {
+   "k": 33,
+   "von": 94,
+   "bis": 108,
+   "bild": "gespraeche/k33-a94.jpg",
+   "figuren": [
+    "edmund",
+    "henrycrawford",
+    "fanny"
+   ],
+   "titel": "Crawford lobt Shakespeare, Edmund stimmt zu"
+  },
+  {
+   "k": 33,
+   "von": 117,
+   "bis": 127,
+   "bild": "gespraeche/k33-a117.jpg",
+   "figuren": [
+    "marycrawford",
+    "ladybertram",
+    "fanny"
+   ],
+   "titel": "Kein Theater in Everingham"
+  },
+  {
+   "k": 33,
+   "von": 158,
+   "bis": 188,
+   "bild": "gespraeche/k33-a158.jpg",
+   "figuren": [
+    "fanny",
+    "henrycrawford",
+    "edmund"
+   ],
+   "titel": "Crawfords Predigtgespräch mit Fanny"
+  },
+  {
+   "k": 33,
+   "von": 197,
+   "bis": 226,
+   "bild": "gespraeche/k33-a197.jpg",
+   "figuren": [
+    "fanny",
+    "henrycrawford"
+   ],
+   "titel": "Crawford bedrängt Fanny im Salon"
+  },
+  {
+   "k": 34,
+   "von": 12,
+   "bis": 109,
+   "bild": "gespraeche/k34-a12.jpg",
+   "figuren": [
+    "fanny",
+    "edmund"
+   ],
+   "titel": "Edmund und Fanny im Gebüsch"
+  },
+  {
+   "k": 34,
+   "von": 115,
+   "bis": 236,
+   "bild": "gespraeche/k34-a115.jpg",
+   "figuren": [
+    "fanny",
+    "edmund"
+   ],
+   "titel": "Fanny und Edmund im Gespräch"
+  },
+  {
+   "k": 34,
+   "von": 244,
+   "bis": 266,
+   "bild": "gespraeche/k34-a244.jpg",
+   "figuren": [
+    "fanny",
+    "edmund"
+   ],
+   "titel": "Edmund spricht sanft mit Fanny"
+  },
+  {
+   "k": 35,
+   "von": 58,
+   "bis": 102,
+   "bild": "gespraeche/k35-a58.jpg",
+   "figuren": [
+    "marycrawford",
+    "fanny"
+   ],
+   "titel": "Mary Crawfords Abschied von Fanny"
+  },
+  {
+   "k": 35,
+   "von": 106,
+   "bis": 213,
+   "bild": "gespraeche/k35-a106.jpg",
+   "figuren": [
+    "fanny",
+    "marycrawford"
+   ],
+   "titel": "Mary wirbt für Henry im östlichen Zimmer"
+  },
+  {
+   "k": 37,
+   "von": 45,
+   "bis": 54,
+   "bild": "gespraeche/k37-a45.jpg",
+   "figuren": [
+    "fanny",
+    "william"
+   ],
+   "titel": "Ankunft in Portsmouth am Abend"
+  },
+  {
+   "k": 37,
+   "von": 72,
+   "bis": 111,
+   "bild": "gespraeche/k37-a72.jpg",
+   "figuren": [
+    "mrsprice",
+    "fanny"
+   ],
+   "titel": "Ankunft in Portsmouths guter Stube"
+  },
+  {
+   "k": 37,
+   "von": 118,
+   "bis": 142,
+   "bild": "gespraeche/k37-a118.jpg",
+   "figuren": [
+    "fanny",
+    "william",
+    "mrprice"
+   ],
+   "titel": "Wiedersehen im dunklen Zimmer zu Portsmouth"
+  },
+  {
+   "k": 37,
+   "von": 276,
+   "bis": 298,
+   "bild": "gespraeche/k37-a276.jpg",
+   "figuren": [
+    "susan",
+    "mrsprice"
+   ],
+   "titel": "Streit um das Messerchen in Portsmouth"
+  },
+  {
+   "k": 40,
+   "von": 45,
+   "bis": 49,
+   "bild": "gespraeche/k40-a45.jpg",
+   "figuren": [
+    "fanny",
+    "henrycrawford"
+   ],
+   "titel": "Crawford schlägt einen Morgenspaziergang vor"
+  },
+  {
+   "k": 40,
+   "von": 54,
+   "bis": 57,
+   "bild": "gespraeche/k40-a54.jpg",
+   "figuren": [
+    "fanny",
+    "mrsprice",
+    "henrycrawford"
+   ],
+   "titel": "Einladung zum Spaziergang in Portsmouth"
+  },
+  {
+   "k": 41,
+   "von": 45,
+   "bis": 83,
+   "bild": "gespraeche/k41-a45.jpg",
+   "figuren": [
+    "fanny",
+    "henrycrawford",
+    "susan"
+   ],
+   "titel": "Crawfords Sorge um Fanny in Portsmouth"
+  },
+  {
+   "k": 41,
+   "von": 89,
+   "bis": 121,
+   "bild": "gespraeche/k41-a89.jpg",
+   "figuren": [
+    "fanny",
+    "henrycrawford"
+   ],
+   "titel": "Am Haustor in Portsmouth"
+  },
+  {
+   "k": 43,
+   "von": 5,
+   "bis": 115,
+   "bild": "gespraeche/k43-a5.jpg",
+   "figuren": [
+    "fanny",
+    "susan"
+   ],
+   "titel": "Fannys enttäuschter Brief in Portsmouth"
+  },
+  {
+   "k": 44,
+   "von": 54,
+   "bis": 58,
+   "bild": "gespraeche/k44-a54.jpg",
+   "figuren": [
+    "fanny",
+    "mrsnorris"
+   ],
+   "titel": "Tante Norris' Trost in Portsmouth"
+  },
+  {
+   "k": 45,
+   "von": 58,
+   "bis": 59,
+   "bild": "gespraeche/k45-a58.jpg",
+   "figuren": [
+    "fanny",
+    "mrprice"
+   ],
+   "titel": "Fanny nennt die Rushworths"
+  },
+  {
+   "k": 46,
+   "von": 173,
+   "bis": 232,
+   "bild": "gespraeche/k46-a173.jpg",
+   "figuren": [
+    "fanny",
+    "edmund"
+   ],
+   "titel": "Edmunds schmerzliches Geständnis an Fanny"
+  },
+  {
+   "k": 46,
+   "von": 253,
+   "bis": 291,
+   "bild": "gespraeche/k46-a253.jpg",
+   "figuren": [
+    "fanny",
+    "edmund"
+   ],
+   "titel": "Edmunds Bericht an Fanny"
+  }
  ]
 }

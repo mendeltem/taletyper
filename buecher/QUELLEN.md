@@ -127,3 +127,59 @@ des Trainers gebracht, Seitenzahlen, Fußnotenzeichen, Titelblatt und Anmerkunge
 - Datei: `buecher/austen-emma.json`
 - Deutsche Fassung: `buecher/austen-emma-de.json`, maschinell aus dieser Ausgabe übersetzt.
 - Aufnahmen und Bilder liegen in einem eigenen Repository (`taletyper-emma`), siehe dessen README.
+
+## Sense and Sensibility
+
+- Autor: Jane Austen (gestorben 1817)
+- Erstveröffentlichung: 1811
+- Sprache: Englisch
+- Quelle: Standard Ebooks
+- Adresse: https://standardebooks.org/ebooks/jane-austen/sense-and-sensibility
+- Stand der Quelle: e6aa99ad084e9c04464657f289be38852d9641b9
+- Abgerufen am: 2026-12-12
+- Lizenz: Werk gemeinfrei (Autorin seit mehr als 70 Jahren tot). Ausgabe von Standard Ebooks, deren Beiträge unter CC0 1.0 stehen (https://creativecommons.org/publicdomain/zero/1.0/).
+- Datei: `buecher/austen-sense.json`
+- Deutsche Fassung: `buecher/austen-sense-de.json` („Verstand und Gefühl“), maschinell aus dieser Ausgabe übersetzt.
+- Aufnahmen und Bilder liegen in einem eigenen Repository (`taletyper-sense`), siehe dessen README.
+
+## Persuasion
+
+- Autor: Jane Austen (gestorben 1817)
+- Erstveröffentlichung: 1817
+- Sprache: Englisch
+- Quelle: Standard Ebooks
+- Adresse: https://standardebooks.org/ebooks/jane-austen/persuasion
+- Stand der Quelle: bfb6a80fb30d5f5925fcaffc451bb80ac18a9e07
+- Abgerufen am: 2026-12-12
+- Lizenz: Werk gemeinfrei (Autorin seit mehr als 70 Jahren tot). Ausgabe von Standard Ebooks, deren Beiträge unter CC0 1.0 stehen (https://creativecommons.org/publicdomain/zero/1.0/).
+- Datei: `buecher/austen-persuasion.json`
+- Deutsche Fassung: `buecher/austen-persuasion-de.json` („Überredung“), maschinell aus dieser Ausgabe übersetzt.
+- Aufnahmen und Bilder liegen in einem eigenen Repository (`taletyper-persuasion`), siehe dessen README.
+
+## Northanger Abbey
+
+- Autor: Jane Austen (gestorben 1817)
+- Erstveröffentlichung: 1817
+- Sprache: Englisch
+- Quelle: Standard Ebooks
+- Adresse: https://standardebooks.org/ebooks/jane-austen/northanger-abbey
+- Stand der Quelle: 04dd8991635862573deae71bd05f6e8c0a06a720
+- Abgerufen am: 2026-12-12
+- Lizenz: Werk gemeinfrei (Autorin seit mehr als 70 Jahren tot). Ausgabe von Standard Ebooks, deren Beiträge unter CC0 1.0 stehen (https://creativecommons.org/publicdomain/zero/1.0/).
+- Datei: `buecher/austen-northanger.json`
+- Deutsche Fassung: `buecher/austen-northanger-de.json` („Die Abtei von Northanger“), maschinell aus dieser Ausgabe übersetzt.
+- Aufnahmen und Bilder liegen in einem eigenen Repository (`taletyper-northanger`), siehe dessen README.
+
+## Mansfield Park
+
+- Autor: Jane Austen (gestorben 1817)
+- Erstveröffentlichung: 1814
+- Sprache: Englisch
+- Quelle: Standard Ebooks
+- Adresse: https://standardebooks.org/ebooks/jane-austen/mansfield-park
+- Stand der Quelle: e868a48f290f017e071b9c26c3ea62a7dc618e23
+- Abgerufen am: 2026-12-12
+- Lizenz: Werk gemeinfrei (Autorin seit mehr als 70 Jahren tot). Ausgabe von Standard Ebooks, deren Beiträge unter CC0 1.0 stehen (https://creativecommons.org/publicdomain/zero/1.0/).
+- Datei: `buecher/austen-mansfield.json`
+- Deutsche Fassung: `buecher/austen-mansfield-de.json` („Mansfield Park“), maschinell aus dieser Ausgabe übersetzt.
+- Aufnahmen und Bilder liegen in einem eigenen Repository (`taletyper-mansfield`), siehe dessen README.

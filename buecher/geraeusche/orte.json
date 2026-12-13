@@ -132,5 +132,199 @@
   "london-stadthaus": [
    "strasse-pferde"
   ]
+ },
+ "austen-sense": {
+  "norland-salon": [
+   "kaminfeuer"
+  ],
+  "norland-park": [
+   "landschaft-voegel"
+  ],
+  "barton-cottage": [
+   "kaminfeuer"
+  ],
+  "barton-tal": [
+   "wind",
+   "landschaft-voegel"
+  ],
+  "barton-park-salon": [
+   "kaminfeuer"
+  ],
+  "london-jennings": [
+   "kaminfeuer",
+   "strasse-pferde"
+  ],
+  "london-ballsaal": [
+   "ballsaal-stimmen"
+  ],
+  "london-stadthaus": [
+   "strasse-pferde"
+  ],
+  "london-strasse": [
+   "strasse-pferde"
+  ],
+  "cleveland-salon": [
+   "regen-fenster",
+   "kaminfeuer"
+  ],
+  "cleveland-park": [
+   "landschaft-voegel",
+   "wind"
+  ],
+  "schlafzimmer": [
+   "kaminfeuer"
+  ],
+  "kutsche": [
+   "kutsche-fahrt"
+  ],
+  "landstrasse": [
+   "landschaft-voegel",
+   "wind"
+  ]
+ },
+ "austen-persuasion": {
+  "kellynch-salon": [
+   "kaminfeuer"
+  ],
+  "kellynch-park": [
+   "landschaft-voegel"
+  ],
+  "kellynch-lodge": [
+   "kaminfeuer",
+   "regen-fenster"
+  ],
+  "uppercross-cottage": [
+   "kaminfeuer"
+  ],
+  "uppercross-haus": [
+   "kaminfeuer"
+  ],
+  "uppercross-feld": [
+   "landschaft-voegel",
+   "wind"
+  ],
+  "lyme-cobb": [
+   "wind",
+   "fluss-wasser"
+  ],
+  "lyme-gasthof": [
+   "kaminfeuer"
+  ],
+  "bath-camden": [
+   "kaminfeuer"
+  ],
+  "bath-strasse": [
+   "strasse-pferde",
+   "regen-fenster"
+  ],
+  "bath-konzert": [
+   "ballsaal-stimmen"
+  ],
+  "bath-smith": [
+   "kaminfeuer"
+  ],
+  "bath-gasthof": [
+   "gasthaus"
+  ],
+  "kutsche": [
+   "kutsche-fahrt"
+  ],
+  "landstrasse": [
+   "landschaft-voegel",
+   "wind"
+  ]
+ },
+ "austen-northanger": {
+  "fullerton": [
+   "kaminfeuer"
+  ],
+  "fullerton-garten": [
+   "landschaft-voegel"
+  ],
+  "bath-pulteney": [
+   "kaminfeuer"
+  ],
+  "bath-trinkhalle": [
+   "ballsaal-stimmen"
+  ],
+  "bath-ballsaal": [
+   "ballsaal-stimmen"
+  ],
+  "bath-theater": [
+   "ballsaal-stimmen"
+  ],
+  "bath-thorpe": [
+   "kaminfeuer"
+  ],
+  "bath-milsom": [
+   "kaminfeuer"
+  ],
+  "bath-strasse": [
+   "strasse-pferde"
+  ],
+  "beechen-cliff": [
+   "landschaft-voegel",
+   "wind"
+  ],
+  "kutsche": [
+   "kutsche-fahrt"
+  ],
+  "abbey-salon": [
+   "kaminfeuer"
+  ],
+  "abbey-zimmer": [
+   "kaminfeuer",
+   "regen-fenster",
+   "wind"
+  ],
+  "abbey-galerie": [
+   "wind"
+  ],
+  "abbey-garten": [
+   "landschaft-voegel"
+  ],
+  "woodston": [
+   "landschaft-voegel"
+  ]
+ },
+ "austen-mansfield": {
+  "mansfield-salon": [
+   "kaminfeuer"
+  ],
+  "mansfield-ostzimmer": [
+   "wind"
+  ],
+  "mansfield-theater": [
+   "kaminfeuer"
+  ],
+  "mansfield-ballsaal": [
+   "ballsaal-stimmen"
+  ],
+  "mansfield-park": [
+   "landschaft-voegel"
+  ],
+  "mansfield-pfarrhaus": [
+   "kaminfeuer"
+  ],
+  "sotherton-haus": [
+   "wind"
+  ],
+  "sotherton-garten": [
+   "landschaft-voegel"
+  ],
+  "portsmouth-haus": [
+   "gasthaus"
+  ],
+  "portsmouth-hafen": [
+   "wind",
+   "fluss-wasser"
+  ],
+  "kutsche": [
+   "kutsche-fahrt"
+  ],
+  "landstrasse": [
+   "landschaft-voegel",
+   "wind"
+  ]
  }
 }

@@ -882,7 +882,7 @@ body:not(.in-book) .nochmal-row { display: none; }
 const $ = (s) => document.querySelector(s);
 // TaleTyper zeigt nur Geschichten: keine Übungsstufen, keine Browserstimme. Vorerst nur diese Bücher (britisch eingesprochen).
 const STORY = true;
-const STORY_BOOKS = ["austen-pride", "austen-emma", "doyle-sherlock", "austen-pride-de", "austen-emma-de", "doyle-sherlock-de"];
+const STORY_BOOKS = ["austen-pride", "austen-emma", "austen-sense", "austen-persuasion", "austen-northanger", "austen-mansfield", "doyle-sherlock", "austen-pride-de", "austen-emma-de", "austen-sense-de", "austen-persuasion-de", "austen-northanger-de", "austen-mansfield-de", "doyle-sherlock-de"];
 const basisId = (id) => ((BK.list || []).find((b) => b.id === id) || {}).basis || id;   // deutsche Fassung teilt Bilder, Gegenstände, Geräusche mit dem Original
 if (STORY) document.body.classList.add("story-only");
 // Sprache der Bedienung: Deutsch oder Englisch (Umschalter oben, Taste D im Menü). Sie gilt auch für die Übungstexte
@@ -3420,7 +3420,7 @@ function openBook(id) {
   });
 }
 // Bücher der gewählten Sprache, danach die eigenen Texte; die Ziffern 1 bis 9 folgen dieser Reihenfolge
-const BUCHBILD = { "austen-pride": "square-piano-1797.jpg", "doyle-sherlock": "pipe-and-newspaper-1888.jpg", "austen-emma": "hartfield-salon.jpg" };   // Bild im Hauptmenü
+const BUCHBILD = { "austen-pride": "square-piano-1797.jpg", "doyle-sherlock": "pipe-and-newspaper-1888.jpg", "austen-emma": "hartfield-salon.jpg", "austen-sense": "barton-cottage.jpg", "austen-persuasion": "lyme-cobb.jpg", "austen-northanger": "abbey-garten.jpg", "austen-mansfield": "mansfield-park.jpg" };   // Bild im Hauptmenü
 const bookEntries = () => (BK.list || []).filter((b) => (STORY ? STORY_BOOKS.includes(b.id) : true) && b.sprache === S.lang).concat(BK.own || []);
 function renderBooks() {
   for (const b of document.querySelectorAll("#bookLang [data-lang]")) b.setAttribute("aria-pressed", b.dataset.lang === S.lang);

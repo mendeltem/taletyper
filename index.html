@@ -1230,6 +1230,7 @@ const THUMBS = CLASSIC ? CLASSIC_THUMBS : THUMBS_L.concat(THUMBS_L.map((t) => ({
 
 const KEYS = [];      // alle Tasten mit Geometrie
 const CHARMAP = {};   // Zeichen -> { key, shift }
+const ERSATZ = {};    // Zeichen ohne eigene Taste -> Zeichen, mit dem es getippt wird (siehe ersatzEintragen)
 COLS.forEach((col, ci) => col.keys.forEach((key, ri) => {
   const id = key.id || ("k" + ci + "_" + ri);
   const rec = { id, l: key.l, b: key.b, s: key.s, hc: key.hc, sk: key.sk, ag: key.ag || null, f: col.f, cx: col.x, cy: col.ys[ri],
@@ -1257,6 +1258,7 @@ const upper1 = (c) => { const u = c.toUpperCase(); return u.length === 1 ? u : c
 const hasCase = (c) => !!c && upper1(c) !== c;
 function rebuildCharmap() {
   for (const c in CHARMAP) delete CHARMAP[c];
+  for (const c in ERSATZ) delete ERSATZ[c];
   const recs = Object.keys(DEFAULT_KEYDEF).map(keyById);
   for (const r of recs) if (r.b && !CHARMAP[r.b]) CHARMAP[r.b] = { key: r, shift: false };
   for (const r of recs) if (r.s && !CHARMAP[r.s]) CHARMAP[r.s] = { key: r, shift: true, hold: r.hc === r.s };
@@ -2099,6 +2101,16 @@ if (CLASSIC) {
   if (own) own.parentElement.hidden = true;
 }
 
+// Zeichen, die keine Taste des Layouts erzeugt, gelten mit ihrer nächsten Taste als richtig getippt:
+// „ “ » « mit ", ‚ ‘ ’ mit ', – — mit -, ê à é mit dem Grundbuchstaben. Zeichen, die das Layout selbst hat (ä, ö, ü, ß), bleiben streng.
+const ERSATZ_FEST = { "„": '"', "“": '"', "”": '"', "»": '"', "«": '"', "‚": "'", "‘": "'", "’": "'", "–": "-", "—": "-", "…": "." };
+function ersatzEintragen(text) {
+  for (const c of new Set(text)) {
+    if (c === " " || CHARMAP[c]) continue;
+    const e = ERSATZ_FEST[c] || (/\p{L}/u.test(c) ? c.normalize("NFD")[0] : null);
+    if (e && e !== c && CHARMAP[e]) { ERSATZ[c] = e; CHARMAP[c] = CHARMAP[e]; }
+  }
+}
 function keysForChar(ch) {
   if (ch === " ") return { ids: SPACE_IDS, finger: "th", shift: null, label: tr("Leertaste", "Space") };
   const m = CHARMAP[ch];
@@ -2150,6 +2162,7 @@ function newRound(restore) {
   const ueb = !restore && inBook() && BK.uebung; if (ueb) ohne = null;
   if (BK.grubeWieder) { BK.uebung = null; BK.grubeWieder = false; }
   const text = ueb ? ueb.text : ohne ? ohne.text : restore ? restore.text : inBook() ? bookText() : makeText(S.level);
+  ersatzEintragen(text);
   R = { text, pos: 0, wrong: 0, err: new Set(), start: 0, last: 0, lastAny: 0, spans: [], done: false, iv: [], pauseAt: 0, errs: [], sents: ohne ? ohne.sents : splitSentences(text), spoke: new Set(), sentWrong: [], perfect: 0, sentsDone: 0, origSents: ohne ? ohne.keys : null, teile: ohne && ohne.teile || 0, teil: ohne && ohne.teil || 0, alleKeys: ohne && ohne.alleKeys || null, uebung: ueb || null };
   if (ueb) R.sents = [];
   grubeZustand();
@@ -2275,6 +2288,7 @@ function handleChar(ch) {
   R.aktiv = (R.aktiv || 0) + Math.min(now - R.lastAny, 3000);
   R.lastAny = now;
   const target = R.text[R.pos];
+  if (ch !== target && ERSATZ[target] === ch) ch = target;
   // Nach einem Neustart zählen Fehler erst wieder ab dem ersten richtigen Zeichen (Schwung-Tasten werden ignoriert)
   if (R.wartet) { if (ch !== target) return; R.wartet = false; }
   const pressed = keysForChar(ch);
@@ -2864,6 +2878,7 @@ function ohneAnfuehrung(orig) {
   for (let i = 0; i < orig.length; i++) {
     map.push(t.length);
     let c = orig[i];
+    if (c === "\u00ad") continue;   // weiches Trennzeichen: unsichtbar und nicht tippbar
     if (",;:.!?…".includes(c)) pausen.push(t.length + (ok.has(c) || alles ? 1 : 0));   // hier darf ein Stück enden (auch wenn das Zeichen fehlt)
     if (!(alles || c === " " || /\p{L}/u.test(c) || ok.has(c))) { if (!"-–—/".includes(c)) continue; c = " "; }
     if (c === " " && (!t || t.endsWith(" "))) continue;
@@ -3493,6 +3508,7 @@ function zeigeDeUmschalten() { S.zeigeDe = !S.zeigeDe; saveStore(); uebersUpdate
 function szeneUpdate() {
   const el = $("#szene"); if (!el) return;
   if (!inBook() || !BK.at) { el.classList.remove("an"); dingeUpdate(); return; }
+  if (!BK.list) { loadBookList().then(() => BK.list && szeneUpdate(), () => {}); return; }   // nach Neuladen: Liste erst holen (Bildordner und Ort des Buchs stehen darin)
   if (BILDER.liste === null) {
     BILDER.liste = {};
     fetch(BOOK_DIR + "bilder/index.json").then((r) => (r.ok ? r.json() : {})).then((j) => { BILDER.liste = j || {}; szeneUpdate(); }, () => {});

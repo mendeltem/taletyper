@@ -108,7 +108,7 @@ aside { grid-area: side; display: grid; gap: 16px; align-content: start; min-wid
 .stage-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 16px; }
 .stage-head h1 { margin: 0; font: 750 24px/1.15 var(--font-display); font-stretch: 85%; text-wrap: balance; }
 .stage-head .goal { color: var(--muted); font-size: 13px; }
-/* Leben: drei Herzen je Abschnitt, jeder Fehler kostet eins (Nutzer 07.12.) */
+/* Leben: Herzen je Abschnitt (5 bis 2 nach Stufe, 1 im Meister-Modus), jeder Fehler kostet eins */
 .herzen { font-size: 22px; line-height: 1; letter-spacing: 3px; color: #d8344a; margin-right: auto; }
 .herzen .weg { color: var(--muted); opacity: .45; }
 .herzen.trifft { animation: herzweg .45s ease; }
@@ -766,6 +766,7 @@ body:not(.in-book) .nochmal-row { display: none; }
       </div>
       <p class="side-note" id="helpNote"></p>
       <label class="vcheck"><input type="checkbox" id="autoNeu"> Bei zu vielen Fehlern sofort von vorn</label>
+      <label class="vcheck"><input type="checkbox" id="meisterAn"> Meister-Modus: nur ein Herz</label>
       <label class="vcheck"><input type="checkbox" id="fxTon"> Leiser Ton bei Fehlern und beim Neustart</label>
       <label class="vcheck"><input type="checkbox" id="dingeAn"> Gegenstände der Zeit am Rand zeigen</label>
       <label class="vcheck"><input type="checkbox" id="holzAn"> Holzrahmen und Vertäfelung</label>
@@ -897,7 +898,7 @@ function setUi(l) { if (l === UI) return; try { localStorage.setItem(UI_KEY, l);
 // Feste Texte der Seite (HTML oben) auf Englisch: Textknoten und Beschriftungen werden beim Start einmal ersetzt.
 const STATIC_EN = {
   "Zehn-Finger-Hörspiel · QWERTZ": "Touch typing with audio drama", "Bücher wählen (Esc, dann U)": "Choose a book (Esc, then U)", "Hauptmenü": "Main menu", "Zurück ins Buch": "Back to the book",
-  "Sprache der Seite": "Page language", "Einstellungen": "Settings", "Fortschritt sichern": "Save progress", "Eigener Text": "Your own text", "Leiser Ton bei Fehlern und beim Neustart": "Soft sound on errors and on restart", "Gegenstände der Zeit am Rand zeigen": "Show period objects at the edges", "Holzrahmen und Vertäfelung": "Wooden frames and panelling", "⌨ Tasten lernen": "⌨ Learn the keys", "📈 Statistik": "📈 Statistics", "👥 Figuren": "👥 Characters", "Anschläge pro Sekunde": "Keystrokes per second", "🎯 Fehler üben": "🎯 Practise mistakes", "Für Anfänger: erst lernen, wo die Buchstaben liegen": "For beginners: first learn where the letters are", "Neu beim Zehn-Finger-Schreiben? Lerne im Tastatur-Trainer erst, wo die Buchstaben liegen, dann geht es hier mit den Geschichten weiter.": "New to touch typing? First learn where the letters are in the keyboard trainer, then come back for the stories.", "Auf Deutsch (↓)": "In German (↓)", "Bei zu vielen Fehlern sofort von vorn": "Start over at once after too many errors", "Fortschritt laden": "Load progress",
+  "Sprache der Seite": "Page language", "Einstellungen": "Settings", "Fortschritt sichern": "Save progress", "Eigener Text": "Your own text", "Leiser Ton bei Fehlern und beim Neustart": "Soft sound on errors and on restart", "Gegenstände der Zeit am Rand zeigen": "Show period objects at the edges", "Holzrahmen und Vertäfelung": "Wooden frames and panelling", "⌨ Tasten lernen": "⌨ Learn the keys", "📈 Statistik": "📈 Statistics", "👥 Figuren": "👥 Characters", "Anschläge pro Sekunde": "Keystrokes per second", "🎯 Fehler üben": "🎯 Practise mistakes", "Für Anfänger: erst lernen, wo die Buchstaben liegen": "For beginners: first learn where the letters are", "Neu beim Zehn-Finger-Schreiben? Lerne im Tastatur-Trainer erst, wo die Buchstaben liegen, dann geht es hier mit den Geschichten weiter.": "New to touch typing? First learn where the letters are in the keyboard trainer, then come back for the stories.", "Auf Deutsch (↓)": "In German (↓)", "Bei zu vielen Fehlern sofort von vorn": "Start over at once after too many errors", "Meister-Modus: nur ein Herz": "Master mode: one heart only", "Fortschritt laden": "Load progress",
   "Lädt eine kleine Datei mit deinem Lesestand herunter. Wird der Browser gelöscht, spielst du sie hier wieder ein.": "Downloads a small file with your reading position. If the browser data gets deleted, load it here again.", "Heute geübt:": "Practised today:", "von 15 Minuten": "of 15 minutes", "Stufen": "Levels",
   "Übung": "Exercise", "Übungstext": "Exercise text", "Fehler": "Errors", "Genauigkeit": "Accuracy", "Fehlerfreie Sätze": "Error-free sentences",
   "Anschläge pro Minute": "Keystrokes per minute", "Fortschritt": "Progress", "Esc: Menü und Pause": "Esc: menu and pause", "Enter: Abschnitt neu": "Enter: restart passage", "▶ Abschnitt noch einmal anhören": "▶ Listen to the passage again",
@@ -1053,25 +1054,25 @@ const DAILY_GOAL_MIN = 15;
 // Schwerpunkt: "genau" (Standard) verlangt 98 % und nur eine niedrige Tempo-Untergrenze,
 // "ausgewogen" verlangt 95 % und das volle Stufentempo. Beides sind Trainingsregeln, keine Normen.
 const ACC_GOAL = () => (S.focus === "ausgewogen" ? 95 : 98);
-// Schwierigkeit in Stufen (Nutzer 07.12.): am Anfang nur Buchstaben und 3 Herzen; je Stufe kommt genau EINE Neuerung dazu,
-// erst Großbuchstaben (Shift), dann Zeichen für Zeichen die Satz- und Sonderzeichen, zuletzt weniger Herzen.
+// Schwierigkeit in Stufen (Nutzer 07.12.): am Anfang nur Buchstaben; je Stufe kommt eine Neuerung dazu,
+// erst Großbuchstaben (Shift), dann Zeichen für Zeichen die Satz- und Sonderzeichen.
+// Herzen (Nutzer 14.12.): 5 zum Einstieg, dann 4, 3 und zuletzt 2. Ein einziges Herz gibt es nur im Meister-Modus (Einstellungen).
 // ab: so viele geschaffte Abschnitte braucht die Stufe; anfangs kurze Abstände, später längere zum Festigen.
 // max (zur Zeit bei keiner Stufe): längstes Stück zum Tippen; längere Abschnitte würden an Satzzeichen geteilt. Abgeschaltet,
 // weil die Aufnahmen ganze Sätze sind: gesprochen werden soll genau der Text, der dasteht (Nutzer 07.12.).
 const STUFEN = [
-  { ab: 0, zeichen: "", leben: 3, de: "nur Kleinbuchstaben", en: "lower-case letters only" },
-  { ab: 15, zeichen: "", gross: true, leben: 3, de: "neu: Großbuchstaben mit Shift", en: "new: capitals with Shift" },
-  { ab: 35, zeichen: ".,", leben: 3, de: "neu: Punkt und Komma", en: "new: full stop and comma" },
-  { ab: 60, zeichen: "?!", leben: 3, de: "neu: ? und !", en: "new: ? and !" },
-  { ab: 90, zeichen: "'’-–—", leben: 3, de: "neu: Apostroph und Bindestrich", en: "new: apostrophe and hyphen" },
+  { ab: 0, zeichen: "", leben: 5, de: "nur Kleinbuchstaben", en: "lower-case letters only" },
+  { ab: 15, zeichen: "", gross: true, leben: 5, de: "neu: Großbuchstaben mit Shift", en: "new: capitals with Shift" },
+  { ab: 35, zeichen: ".,", leben: 4, de: "neu: Punkt und Komma", en: "new: full stop and comma" },
+  { ab: 60, zeichen: "?!", leben: 4, de: "neu: ? und !", en: "new: ? and !" },
+  { ab: 90, zeichen: "'’-–—", leben: 4, de: "neu: Apostroph und Bindestrich", en: "new: apostrophe and hyphen" },
   { ab: 125, zeichen: ";:", leben: 3, de: "neu: Semikolon und Doppelpunkt", en: "new: semicolon and colon" },
   { ab: 165, zeichen: "\"„“”»«‚‘", leben: 3, de: "neu: Anführungszeichen", en: "new: quotation marks" },
   { ab: 210, zeichen: "*", leben: 3, de: "neu: alle übrigen Zeichen (Ziffern, Klammern)", en: "new: all other characters (digits, brackets)" },
   { ab: 260, zeichen: "*", leben: 2, de: "nur noch 2 Herzen", en: "only 2 hearts now" },
-  { ab: 320, zeichen: "*", leben: 1, de: "nur noch 1 Herz", en: "only 1 heart now" },
 ];
 const stufeNr = () => { const g = S.geschafft || 0; let n = 0; STUFEN.forEach((s, i) => { if (g >= s.ab) n = i; }); return n; };
-const lebenJetzt = () => STUFEN[stufeNr()].leben;
+const lebenJetzt = () => (S.meister ? 1 : STUFEN[stufeNr()].leben);
 const erlaubtFuer = (n) => STORY ? lebenJetzt() - 1 : Math.max(1, Math.floor(n * (100 - ACC_GOAL()) / 100));   // Buch: erlaubte Fehler je Abschnitt, mindestens 1
 const speedGoal = (L) => (S.focus === "ausgewogen" ? L.goal : Math.round((L.goal * 0.6) / 5) * 5);
 const focusName = () => (S.focus === "ausgewogen" ? tr("Ausgewogen", "Balanced") : tr("Genauigkeit zuerst", "Accuracy first"));
@@ -3386,7 +3387,9 @@ function finishPassage(now) {
   if (R.teile && R.teil < R.teile - 1) { BK.teil = R.teil + 1; BK.last = null; renderToday(); newRound(); return; }   // nächstes Stück desselben Abschnitts
   BK.teilVon = null; BK.scheitern = null;
   const stufeVor = stufeNr(); S.geschafft = (S.geschafft || 0) + 1;
-  if (STORY && stufeNr() > stufeVor) { const s = STUFEN[stufeNr()]; toast(tr(`Stufe ${stufeNr() + 1}: ${s.de}`, `Level ${stufeNr() + 1}: ${s.en}`)); }
+  let stufeMeldung = null;   // erst nach newRound zeigen: newRound schreibt das Hinweisfeld neu und würde die Meldung sofort überdecken
+  if (STORY && stufeNr() > stufeVor) { const s = STUFEN[stufeNr()], hz = s.leben !== STUFEN[stufeVor].leben && !/Herz/.test(s.de) ? tr(` · jetzt ${s.leben} Herzen`, ` · ${s.leben} hearts now`) : "";
+    stufeMeldung = tr(`Stufe ${stufeNr() + 1}: ${s.de}${hz}`, `Level ${stufeNr() + 1}: ${s.en}${hz}`); }
   let k = BK.at.k, a = BK.at.a + 1;
   const kapFertig = a >= b.kapitel[k].abschnitte.length, kapAlt = k;
   erfolgAbschnitt(R.wrong === 0);
@@ -3404,6 +3407,7 @@ function finishPassage(now) {
   }
   newRound();
   if (kapFertig) { kapitelAngebot(kapAlt); etappeGeschafft(b, kapAlt); } else wegpunktGeschafft(b, k, a);
+  if (stufeMeldung) toast(stufeMeldung);
 }
 function bookStep(d, chapter) {
   const b = BK.cur; let { k, a } = BK.at;
@@ -3874,7 +3878,8 @@ window.addEventListener("keydown", (e) => {
     else if (k === "ArrowDown" && inBook()) cmd = zeigeDeUmschalten;
     else if (k === "Escape" && AUD.kapitel !== undefined) cmd = () => { stopAudio(); $("#satzInfo").innerHTML = ""; };              // deutsche Übersetzung ein/aus
     else if (k === "Tab" && !e.shiftKey && !inControl) cmd = speakCurrent;
-    else if (k.length === 1) { e.preventDefault(); handleChar(zeichenAusCode(e) || k); return; }
+    else if (k.length === 1) { e.preventDefault(); if (e.repeat) return;   // gehaltene Taste: Wiederholungen zählen nicht, sonst kostet ein Ausrutscher alle Herzen
+      handleChar(zeichenAusCode(e) || k); return; }
   } else if (mode === "menu") {
     if (k === "Escape" || k === "Enter") cmd = closeMenu;
     else if (k.toLowerCase() === "n") cmd = () => newRound();
@@ -4211,6 +4216,8 @@ $("#fxTon").checked = S.fxTon !== false;
 $("#fxTon").addEventListener("change", (e) => { S.fxTon = e.target.checked; saveStore(); e.target.blur(); });
 $("#autoNeu").checked = S.autoNeu !== false;
 $("#autoNeu").addEventListener("change", (e) => { S.autoNeu = e.target.checked; saveStore(); e.target.blur(); });
+$("#meisterAn").checked = !!S.meister;
+$("#meisterAn").addEventListener("change", (e) => { S.meister = e.target.checked; saveStore(); herzenZeigen(); e.target.blur(); });
 $("#voiceName").addEventListener("change", (e) => { S.voice.names[voiceLang()] = e.target.value; saveStore(); speakCurrent(); e.target.blur(); });
 if (TTS) TTS.addEventListener?.("voiceschanged", renderVoice);
 

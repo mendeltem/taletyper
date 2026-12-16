@@ -370,6 +370,9 @@ body.help-aus .kb { opacity: .28; }
 .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
 .seg.seg4 { grid-template-columns: repeat(5, 1fr); }
 .story-only .seg.seg4 { grid-template-columns: repeat(4, 1fr); }
+/* Hauptmenü (Nutzer 16.12.): Kopf ohne Überschrift, Erklärtext, "Eigener Text" und "Tasten lernen" (steht oben in der Leiste); nur "Zurück zum Buch" bleibt */
+.story-only .books .le-head h2, .story-only .books .le-help, .story-only .books .tasten-lernen, .story-only .books #btnOwn { display: none !important; }
+.story-only .books .le-head { justify-content: flex-end; }
 /* Eigener Text: in TaleTyper hinter dem Knopf "Eigener Text" oben in der Bücherwahl */
 .story-only:not(.own-open) .own-part, .story-only:not(.own-open) #ownEmpty, .story-only:not(.own-open) #ownList,
 .story-only:not(.own-open) .own-form, .story-only:not(.own-open) #ownInfo { display: none !important; }

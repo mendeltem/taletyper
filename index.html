@@ -322,6 +322,22 @@ button:disabled { opacity: .5; cursor: not-allowed; }
 .own-form input, .own-form textarea { font: 15px/1.4 var(--font-body); color: var(--ink); background: var(--cap); border: 1px solid var(--line);
   border-radius: 8px; padding: 6px 8px; width: 100%; min-width: 0; }
 .books h3.sub { margin: 6px 0 0; }
+.book-list .autor-gruppe { display: block; grid-column: 1 / -1; }
+.autor { margin: 8px 0 8px; font: 700 21px/1.3 var(--font-display); border-bottom: 1px solid var(--line); padding-bottom: 4px; }
+.autor span { font: 400 15px var(--font-body); color: var(--muted); }
+.werk-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr)); }
+.werk { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 14px; padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--cap); }
+.werk .cover { width: 92px; height: 92px; object-fit: cover; border-radius: 6px; filter: sepia(.25); }
+.werk-txt { display: grid; gap: 6px; align-content: start; min-width: 0; }
+.werk-txt b { font: 700 19px/1.25 var(--font-display); }
+.werk-txt .meta { color: var(--muted); font-size: 12.5px; }
+.ausgabe { display: grid; grid-template-columns: 112px minmax(0, 1fr) auto; gap: 8px; align-items: center; font-size: 12.5px; color: var(--muted); }
+.ausgabe .lang-btn { padding: 5px 10px; font-weight: 600; }
+.ausgabe .lang-btn[aria-current="true"] { background: var(--ink); color: var(--bg); }
+.ausgabe-info { display: grid; gap: 3px; min-width: 0; }
+.ausgabe-info .bar { display: block; height: 5px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.ausgabe-info .bar i { display: block; height: 100%; background: var(--good, #4a8a5a); }
+.reset-mini { font-size: 11.5px; padding: 2px 8px; }
 .le-info.bad { color: var(--bad); }
 .lvl.buch { border-style: double; border-width: 3px; padding-block: 5px; }
 .le-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
@@ -663,7 +679,7 @@ body:not(.in-book) .nochmal-row { display: none; }
       </div>
       <div class="books" id="books" hidden aria-label="Bücher">
         <div class="le-head"><h2>Bücher · lesen und dabei tippen</h2><button type="button" class="own-toggle" id="btnOwn" aria-expanded="false">Eigener Text</button><button type="button" data-act="books-close">Zurück ins Buch</button></div>
-        <p class="le-help">Wähle ein Buch mit seiner Ziffer oder per Klick. Du tippst es Abschnitt für Abschnitt in Lesereihenfolge; der Trainer merkt sich je Buch, wo du aufgehört hast.</p>
+        <p class="le-help">Wähle ein Buch und seine Sprache. Du tippst es Abschnitt für Abschnitt in Lesereihenfolge; der Trainer merkt sich je Buch und Sprache, wo du aufgehört hast.</p>
         <div class="book-lang"><span>Sprache der Bücher und Stimmen (S)</span>
           <div class="seg" role="group" aria-label="Sprache der Texte" id="bookLang">
             <button type="button" data-lang="de">Deutsch</button>
@@ -915,8 +931,8 @@ const STATIC_EN = {
   "Verlauf als Tabelle kopieren": "Copy the history as a table", "Zu „Wo stehst du?“ springen": "Jump to “Where do you stand?”",
   "Zu „So übst du richtig“ springen": "Jump to “How to practise well”", "Nach oben zum Üben": "Back up to practice", "Bild ↑": "Page ↑", "Bild ↓": "Page ↓",
   "Seite blättern": "Scroll the page", "Bücher": "Books", "Bücher · lesen und dabei tippen": "Books · read while typing", "Schließen (Esc)": "Close (Esc)",
-  "Wähle ein Buch mit seiner Ziffer oder per Klick. Du tippst es Abschnitt für Abschnitt in Lesereihenfolge; der Trainer merkt sich je Buch, wo du aufgehört hast.":
-    "Choose a book by its number or with a click. You type it passage by passage in reading order; the trainer remembers where you stopped in each book.",
+  "Wähle ein Buch und seine Sprache. Du tippst es Abschnitt für Abschnitt in Lesereihenfolge; der Trainer merkt sich je Buch und Sprache, wo du aufgehört hast.":
+    "Choose a book and its language. You type it passage by passage in reading order; the trainer remembers where you stopped in each book and language.",
   "Sprache der Texte (S)": "Language of the books (S)", "Sprache der Bücher und Stimmen (S)": "Language of books and voices (S)", "Sprache der Texte": "Language of the books", "Deutsch": "German", "Englisch": "English",
   "Zurück zu den Stufen (0)": "Back to the levels (0)", "Eigener Text": "Your own text",
   "Noch kein eigener Text. Lade unten eine .txt-Datei oder füge Text ein.": "No text of your own yet. Load a .txt file below or paste text.",
@@ -3446,7 +3462,43 @@ function openBook(id) {
 // Bücher der gewählten Sprache, danach die eigenen Texte; die Ziffern 1 bis 9 folgen dieser Reihenfolge
 const BUCHBILD = { "austen-pride": "square-piano-1797.jpg", "doyle-sherlock": "pipe-and-newspaper-1888.jpg", "austen-emma": "hartfield-salon.jpg", "austen-sense": "barton-cottage.jpg", "austen-persuasion": "lyme-cobb.jpg", "austen-northanger": "abbey-garten.jpg", "austen-mansfield": "mansfield-park.jpg" };   // Bild im Hauptmenü
 const bookEntries = () => (BK.list || []).filter((b) => (STORY ? STORY_BOOKS.includes(b.id) : true) && b.sprache === S.lang).concat(BK.own || []);
+// Hauptmenü (Nutzer 16.12.): nach Autor gruppiert, je Autor ein Thema; je Werk eine Karte mit English- und Deutsch-Knopf.
+// Der frühere globale Sprachschalter (S) ist versteckt; ein Klick auf eine Sprache setzt S.lang mit.
+const AUTOR_THEMA = {
+  "Jane Austen": { de: "Romane über Liebe, Geld und Gesellschaft", en: "Novels of love, money and society" },
+  "Arthur Conan Doyle": { de: "Detektivgeschichten mit Sherlock Holmes", en: "Detective stories with Sherlock Holmes" },
+};
+function renderStoryMenu() {
+  const alle = (BK.list || []).filter((b) => STORY_BOOKS.includes(b.id)), werke = new Map();
+  for (const b of alle) { const w = b.basis || b.id; if (!werke.has(w)) werke.set(w, {}); werke.get(w)[b.sprache] = b; }
+  const autoren = new Map();
+  for (const [w, ed] of werke) { const a = (ed.en || ed.de).autor; if (!autoren.has(a)) autoren.set(a, []); autoren.get(a).push([w, ed]); }
+  const ausgabe = (b) => {
+    if (!b) return "";
+    const st = S.books[b.id], p = st ? st.p || 0 : 0, read = st && st.k >= b.kapitel;
+    const stand = !st ? tr("noch nicht begonnen", "not started yet") : read ? tr("zu Ende gelesen", "finished")
+      : tr(`${pct(p)} % · Kapitel ${st.k + 1} von ${b.kapitel}`, `${pct(p)} % · chapter ${st.k + 1} of ${b.kapitel}`);
+    const name = b.sprache === "en" ? "English" : "Deutsch";
+    return `<div class="ausgabe"><button type="button" class="lang-btn" data-book="${escH(b.id)}" aria-current="${inBook() && BK.cur.id === b.id}" lang="${b.sprache}">▶ ${name}</button>
+      <span class="ausgabe-info"><span class="bar"><i style="width:${read ? 100 : p}%"></i></span>${stand}${b.hinweis ? ` · ${escH(tr(b.hinweis, b.hinweis === "Maschinelle Übersetzung" ? "machine translation" : "modern translation"))}` : ""}</span>${
+      st ? `<button type="button" class="reset-mini" data-reset="${escH(b.id)}">${BK.resetArm === b.id ? tr("Wirklich von vorn? Noch einmal klicken", "Really start over? Click again") : tr("von vorn", "start over")}</button>` : ""}</div>`;
+  };
+  let h = "";
+  for (const [autor, liste] of autoren) {
+    const th = AUTOR_THEMA[autor];
+    h += `<li class="autor-gruppe"><h3 class="autor">${escH(autor)}${th ? ` <span>· ${escH(tr(th.de, th.en))}</span>` : ""}</h3><ol class="werk-list">`;
+    for (const [w, ed] of liste) {
+      const vorne = EN ? (ed.en || ed.de) : (ed.de || ed.en), bild = BUCHBILD[w];
+      h += `<li class="werk">${bild ? `<img class="cover" alt="" src="${buchOrt(w)}bilder/${w}/${bild}">` : ""}<div class="werk-txt"><b>${escH(vorne.titel)}</b>
+        <span class="meta">${escH(vorne.autor)}, ${vorne.jahr} · ${fmt(vorne.abschnitte)} ${tr("Abschnitte", "passages")}${(ed.en || ed.de).hoerspiel ? tr(" · Hörspiel", " · audio drama") : ""}</span>
+        ${ausgabe(ed.en)}${ausgabe(ed.de)}</div></li>`;
+    }
+    h += `</ol></li>`;
+  }
+  $("#bookList").innerHTML = h;
+}
 function renderBooks() {
+  if (STORY) { const bl = document.querySelector(".book-lang"); if (bl) bl.hidden = true; }
   for (const b of document.querySelectorAll("#bookLang [data-lang]")) b.setAttribute("aria-pressed", b.dataset.lang === S.lang);
   const entry = (b, i) => {
     const st = S.books[b.id], p = st ? st.p || 0 : 0, read = st && st.k >= b.kapitel;
@@ -3463,7 +3515,7 @@ function renderBooks() {
       isOwn(b.id) ? `<p class="own-note">${escH(b.fremd)} <button type="button" data-own-del="${escH(b.id)}">${tr("Entfernen", "Remove")}</button></p>` : ""}</li>`;
   };
   const books = (BK.list || []).filter((b) => (STORY ? STORY_BOOKS.includes(b.id) : true) && b.sprache === S.lang), own = BK.own || [];
-  $("#bookList").innerHTML = books.map(entry).join("");
+  if (STORY && BK.list) renderStoryMenu(); else $("#bookList").innerHTML = books.map(entry).join("");
   const ef = $("#erfolgeBox"); if (ef) ef.innerHTML = STORY ? erfolgeHtml() : "";
   $("#ownList").innerHTML = own.map((b, i) => entry(b, books.length + i)).join("");
   $("#ownEmpty").hidden = own.length > 0;
@@ -3473,8 +3525,9 @@ function renderBooks() {
 function setBookLang(lang) { S.lang = lang; saveStore(); renderBooks(); }
 function openBooks() {
   if (R && R.start && !R.done && !R.pauseAt) R.pauseAt = performance.now();
+  if (STORY) stopAudio();                              // Hauptmenü: die Stimme verstummt (Nutzer 16.12.)
   $("#menu").hidden = true;
-  BK.open = true; $("#books").hidden = false; syncFull();
+  BK.open = true; $("#books").hidden = false; $("#books").scrollTop = 0; syncFull();
   renderBooks();
   $("#bookInfo").textContent = BK.list ? "" : tr("Bücherliste wird geladen …", "Loading the book list …");
   loadBookList().then(() => {
@@ -3615,7 +3668,7 @@ $("#books").addEventListener("click", (e) => {
   const reset = e.target.closest("[data-reset]");
   if (reset) { bookReset(reset.dataset.reset); return; }
   if (del) ownRemove(del.dataset.ownDel);
-  else if (book) openBook(book.dataset.book);
+  else if (book) { if (STORY && BK.list) { const b = BK.list.find((x) => x.id === book.dataset.book); if (b && b.sprache !== S.lang) { S.lang = b.sprache; saveStore(); } } openBook(book.dataset.book); }
   else if (lang) setBookLang(lang.dataset.lang);
   else if (act && act.dataset.act === "books-close") closeBooks();
   else if (act && act.dataset.act === "books-leave") leaveBook();

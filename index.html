@@ -2968,6 +2968,8 @@ function fxTon(art) {
       o.connect(g).connect(c.destination); o.start(t0 + start); o.stop(t0 + start + dauer + 0.02);
     };
     if (art === "fehler") note(190, 140, 0, 0.09, 0.07, "triangle");                 // leises "tock"
+    else if (art === "hover-holmes") { note(220, 220, 0, 0.7, 0.035); note(330, 330, 0.05, 0.8, 0.025); note(440, 440, 0.1, 0.9, 0.012); }   // Hauptmenü: tiefer, ruhiger Klang (Nutzer 16.12.)
+    else if (art === "hover-austen") { note(784, 784, 0, 0.55, 0.03); note(1175, 1175, 0.07, 0.6, 0.02); note(1568, 1568, 0.12, 0.5, 0.008); }   // heller, leichter Klang
     else if (art === "erfolg") { note(523, 523, 0, 0.18, 0.06); note(659, 659, 0.12, 0.18, 0.06); note(784, 784, 0.24, 0.35, 0.06); }   // drei Töne aufwärts
     else { note(330, 300, 0, 0.22, 0.06); note(262, 235, 0.22, 0.22, 0.06); note(196, 150, 0.44, 0.55, 0.06); }   // "verloren": drei Töne abwärts
   } catch (e) { /* ohne Ton weiter */ }
@@ -3691,6 +3693,17 @@ function booksKey(e) {
   else if (!STORY && k === "0" && inBook()) leaveBook();
   else if (/^[1-9]$/.test(k) && bookEntries()[+k - 1]) openBook(bookEntries()[+k - 1].id);
 }
+// Hover-Klang auf den Reihen-Kacheln (Nutzer 16.12.): leise, höchstens einmal je Betreten; schweigt, wenn die Rückmeldetöne aus sind
+let hoverReihe = null;
+function reiheKlang(e) {
+  const r = e.target.closest && e.target.closest("[data-reihe]");
+  if (!r) { if (e.type === "mouseover") hoverReihe = null; return; }
+  if (hoverReihe === r) return; hoverReihe = r;
+  fxTon(r.dataset.reihe === "Jane Austen" ? "hover-austen" : "hover-holmes");
+}
+$("#books").addEventListener("mouseover", reiheKlang);
+$("#books").addEventListener("focusin", reiheKlang);
+$("#books").addEventListener("mouseleave", () => { hoverReihe = null; });
 $("#books").addEventListener("click", (e) => {
   const book = e.target.closest("[data-book]"), act = e.target.closest("[data-act]"), lang = e.target.closest("[data-lang]"), del = e.target.closest("[data-own-del]");
   const reset = e.target.closest("[data-reset]"), reihe = e.target.closest("[data-reihe]");

@@ -3650,8 +3650,15 @@ function tuerTon(alt, neu) {
   const orte = (ORT_TON.liste || {})[basisId(BK.cur.id)] || {}, innen = (o) => (orte[o] || []).includes("kaminfeuer");
   if (!innen(alt) && !innen(neu)) return;
   const spiel = (name, laut) => { const a = new Audio(`${BOOK_DIR}geraeusche/${name}.ogg`); a.volume = laut; const p = a.play(); if (p && p.catch) p.catch(() => {}); };
-  spiel("tuer-auf", 0.5); setTimeout(() => spiel("tuer-zu", 0.45), 1400);
+  // Nutzer 16.12.: Tür und Stimme nie gleichzeitig, immer abwechselnd. Spricht gerade die Stimme, kommt die Tür danach;
+  // sonst kommt die Tür sofort und die Stimme wartet, bis sie zu ist (TUER.bis, geprüft in nextAudio).
+  const tuer = () => { spiel("tuer-auf", 0.5); setTimeout(() => spiel("tuer-zu", 0.45), 1400); TUER.bis = performance.now() + 3500; };   // tuer-auf ist bis 3,35 s hörbar, tuer-zu (ab 1,4 s) bis 3,25 s (gemessen 16.12.)
+  const a = AUD.el, laeuft = a && a.pause && !a.paused;
+  if (laeuft && performance.now() - (AUD.seit || 0) < 1200 && AUD.jetzt) {   // die Stimme des neuen Raums hat gerade erst begonnen: anhalten, Tür zuerst, dann von vorn
+    a.onended = a.onerror = null; a.pause(); AUD.q.unshift(AUD.jetzt); AUD.el = null; tuer(); nextAudio();
+  } else if (laeuft) TUER.warte = tuer; else tuer();
 }
+const TUER = { bis: 0, warte: null };
 const DINGE = { liste: null };
 function dingeUpdate(ort) {
   const box = $("#dinge"); if (!box) return;
@@ -4087,17 +4094,21 @@ function markReading(i) {
   const [a, b] = R.sents[i]; for (let j = a; j < b; j++) R.spans[j] && R.spans[j].classList.add("reading");
 }
 function stopAudio() {
-  AUD.q = []; AUD.kapitel = undefined;
+  AUD.q = []; AUD.kapitel = undefined; TUER.warte = null;
   if (AUD.el) { if (AUD.el.pause) { AUD.el.onended = AUD.el.onerror = null; AUD.el.pause(); } else if (TTS) { TTS.cancel(); voiceQueue = 0; } AUD.el = null; }
   markReading();
 }
 function nextAudio() {
+  if (TUER.warte) { const f = TUER.warte; TUER.warte = null; f(); }   // eine Aufnahme ist zu Ende: jetzt die wartende Tür, danach weiter
+  const warten = TUER.bis - performance.now();
+  if (warten > 0 && AUD.q.length) { const tok = {}; AUD.el = tok; setTimeout(() => { if (AUD.el === tok) { AUD.el = null; nextAudio(); } }, warten); return; }   // erst die Tür, dann die Stimme
   const it = AUD.q.shift();
   if (!it) { AUD.el = null; markReading(); return; }
   if (it.i !== undefined) markReading(it.i);
   const sprich = () => { const tok = {}; AUD.el = tok; speak(it.txt, { onend: () => { if (AUD.el === tok) nextAudio(); } }); };
   if (!it.url) { sprich(); return; }                    // nicht eingesprochen: Browserstimme, danach geht es weiter
   const a = new Audio(it.url), fallback = () => { if (AUD.el !== a) return; sprich(); };
+  AUD.seit = performance.now(); AUD.jetzt = it;
   a.playbackRate = S.voice.rate || 1;
   AUD.el = a; a.onended = () => { if (AUD.el === a) nextAudio(); }; a.onerror = fallback;
   const p = a.play(); if (p && p.catch) p.catch(fallback);

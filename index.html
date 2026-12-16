@@ -338,6 +338,16 @@ button:disabled { opacity: .5; cursor: not-allowed; }
 .ausgabe-info .bar { display: block; height: 5px; border-radius: 3px; background: var(--line); overflow: hidden; }
 .ausgabe-info .bar i { display: block; height: 100%; background: var(--good, #4a8a5a); }
 .reset-mini { font-size: 11.5px; padding: 2px 8px; }
+.book-list .reihen { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 22px; margin-top: 6px; }
+.reihe { position: relative; display: block; padding: 0; overflow: hidden; border-radius: 12px; border: 2px solid var(--line); background: #000; cursor: pointer; aspect-ratio: 4 / 3; }
+.reihe img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .25s ease, opacity .25s; opacity: .92; }
+.reihe:hover img, .reihe:focus-visible img { transform: scale(1.03); opacity: 1; }
+.reihe-txt { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 18px 14px; text-align: left; color: #fbf3e2;
+  background: linear-gradient(to top, rgba(20,12,6,.88), rgba(20,12,6,.55) 60%, transparent); display: grid; gap: 2px; }
+.reihe-txt b { font: 700 30px/1.15 var(--font-display); }
+.reihe-txt span { font-size: 15px; opacity: .9; }
+.book-list .reihe-zurueck { grid-column: 1 / -1; display: block; }
+.reihe-zurueck button { padding: 4px 12px; font-size: 14px; }
 .le-info.bad { color: var(--bad); }
 .lvl.buch { border-style: double; border-width: 3px; padding-block: 5px; }
 .le-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
@@ -3474,7 +3484,17 @@ const AUTOR_THEMA = {
   "Jane Austen": { de: "Romane über Liebe, Geld und Gesellschaft", en: "Novels of love, money and society" },
   "Arthur Conan Doyle": { de: "Detektivgeschichten mit Sherlock Holmes", en: "Detective stories with Sherlock Holmes" },
 };
+// Erste Ebene (Nutzer 16.12.): zwei große Kacheln je Reihe; erst ein Klick darauf zeigt die Bücher (zweite Ebene).
+const REIHEN = [
+  { autor: "Arthur Conan Doyle", titel: "Sherlock Holmes", bild: "hauptmenue/sherlock-holmes.jpg" },
+  { autor: "Jane Austen", titel: "Jane Austen", bild: "hauptmenue/jane-austen.jpg" },
+];
 function renderStoryMenu() {
+  if (!BK.reihe) {
+    $("#bookList").innerHTML = `<li class="reihen">${REIHEN.map((r) => { const th = AUTOR_THEMA[r.autor];
+      return `<button type="button" class="reihe" data-reihe="${escH(r.autor)}"><img alt="" src="${BOOK_DIR}bilder/${r.bild}"><span class="reihe-txt"><b>${escH(r.titel)}</b>${th ? `<span>${escH(tr(th.de, th.en))}</span>` : ""}</span></button>`; }).join("")}</li>`;
+    return;
+  }
   const alle = (BK.list || []).filter((b) => STORY_BOOKS.includes(b.id)), werke = new Map();
   for (const b of alle) { const w = b.basis || b.id; if (!werke.has(w)) werke.set(w, {}); werke.get(w)[b.sprache] = b; }
   const autoren = new Map();
@@ -3490,7 +3510,9 @@ function renderStoryMenu() {
       st ? `<button type="button" class="reset-mini" data-reset="${escH(b.id)}">${BK.resetArm === b.id ? tr("Wirklich von vorn? Noch einmal klicken", "Really start over? Click again") : tr("von vorn", "start over")}</button>` : ""}</div>`;
   };
   let h = "";
+  h += `<li class="reihe-zurueck"><button type="button" data-act="reihen">← ${tr("Alle Reihen", "All series")}</button></li>`;
   for (const [autor, liste] of autoren) {
+    if (autor !== BK.reihe) continue;
     const th = AUTOR_THEMA[autor];
     h += `<li class="autor-gruppe"><h3 class="autor">${escH(autor)}${th ? ` <span>· ${escH(tr(th.de, th.en))}</span>` : ""}</h3><ol class="werk-list">`;
     for (const [w, ed] of liste) {
@@ -3522,7 +3544,7 @@ function renderBooks() {
   };
   const books = (BK.list || []).filter((b) => (STORY ? STORY_BOOKS.includes(b.id) : true) && b.sprache === S.lang), own = BK.own || [];
   if (STORY && BK.list) renderStoryMenu(); else $("#bookList").innerHTML = books.map(entry).join("");
-  const ef = $("#erfolgeBox"); if (ef) ef.innerHTML = STORY ? erfolgeHtml() : "";
+  const ef = $("#erfolgeBox"); if (ef) ef.innerHTML = STORY && !BK.reihe ? erfolgeHtml() : "";
   $("#ownList").innerHTML = own.map((b, i) => entry(b, books.length + i)).join("");
   $("#ownEmpty").hidden = own.length > 0;
   $("#btnLeaveBook").hidden = !inBook();
@@ -3531,7 +3553,7 @@ function renderBooks() {
 function setBookLang(lang) { S.lang = lang; saveStore(); renderBooks(); }
 function openBooks() {
   if (R && R.start && !R.done && !R.pauseAt) R.pauseAt = performance.now();
-  if (STORY) stopAudio();                              // Hauptmenü: die Stimme verstummt (Nutzer 16.12.)
+  if (STORY) { stopAudio(); BK.reihe = null; }        // Hauptmenü: die Stimme verstummt, Start auf der Ebene der Reihen (Nutzer 16.12.)
   $("#menu").hidden = true;
   BK.open = true; $("#books").hidden = false; $("#books").scrollTop = 0; syncFull();
   renderBooks();
@@ -3664,15 +3686,17 @@ function booksKey(e) {
   if (e.target.closest && e.target.closest("button, a") && (k === "Enter" || k === " ")) return;   // fokussierte Knöpfe normal bedienen
   if (k === "Tab") return;
   e.preventDefault();
-  if (k === "Escape") closeBooks();
+  if (k === "Escape") { if (STORY && BK.reihe) { BK.reihe = null; renderBooks(); } else closeBooks(); }
   else if (k.toLowerCase() === "s") setBookLang(S.lang === "de" ? "en" : "de");
   else if (!STORY && k === "0" && inBook()) leaveBook();
   else if (/^[1-9]$/.test(k) && bookEntries()[+k - 1]) openBook(bookEntries()[+k - 1].id);
 }
 $("#books").addEventListener("click", (e) => {
   const book = e.target.closest("[data-book]"), act = e.target.closest("[data-act]"), lang = e.target.closest("[data-lang]"), del = e.target.closest("[data-own-del]");
-  const reset = e.target.closest("[data-reset]");
+  const reset = e.target.closest("[data-reset]"), reihe = e.target.closest("[data-reihe]");
   if (reset) { bookReset(reset.dataset.reset); return; }
+  if (reihe) { BK.reihe = reihe.dataset.reihe; renderBooks(); $("#books").scrollTop = 0; return; }
+  if (act && act.dataset.act === "reihen") { BK.reihe = null; renderBooks(); $("#books").scrollTop = 0; return; }
   if (del) ownRemove(del.dataset.ownDel);
   else if (book) { if (STORY && BK.list) { const b = BK.list.find((x) => x.id === book.dataset.book); if (b && b.sprache !== S.lang) { S.lang = b.sprache; saveStore(); } } openBook(book.dataset.book); }
   else if (lang) setBookLang(lang.dataset.lang);

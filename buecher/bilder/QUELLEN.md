@@ -96,3 +96,8 @@ Erzeugt für TaleTyper mit Z-Image Turbo (Tongyi-MAI, Apache-2.0) über stable-d
 - `doyle-sherlock/themse-kai.jpg`
 - `doyle-sherlock/laden.jpg`
 - `doyle-sherlock/east-end-gasse.jpg`
+
+## Hauptmenü (16.12.2026)
+
+- `hauptmenue/sherlock-holmes.jpg`: erzeugt mit Z-Image Turbo (Apache-2.0) über stable-diffusion.cpp, Holmes nach dem Porträt `doyle-sherlock/figuren/holmes.jpg`; eigenes Werk.
+- `hauptmenue/jane-austen.jpg`: Cassandra Austen, Bildnis Jane Austen, um 1810, Bleistift und Aquarell, National Portrait Gallery London. Gemeinfrei (Künstlerin gest. 1845); Vorlage: https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg (Ausschnitt, verkleinert). Für die Reproduktion meldet Commons Ansprüche Dritter; nach § 68 UrhG genießen Vervielfältigungen gemeinfreier visueller Werke keinen Schutz.

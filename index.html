@@ -1069,10 +1069,14 @@ const STUFEN = [
   { ab: 125, zeichen: ";:", leben: 3, de: "neu: Semikolon und Doppelpunkt", en: "new: semicolon and colon" },
   { ab: 165, zeichen: "\"„“”»«‚‘", leben: 3, de: "neu: Anführungszeichen", en: "new: quotation marks" },
   { ab: 210, zeichen: "*", leben: 3, de: "neu: alle übrigen Zeichen (Ziffern, Klammern)", en: "new: all other characters (digits, brackets)" },
-  { ab: 260, zeichen: "*", leben: 2, de: "nur noch 2 Herzen", en: "only 2 hearts now" },
+  { ab: 260, zeichen: "*", leben: 2, de: "letzte Stufe: alle Zeichen", en: "final level: all characters" },
 ];
 const stufeNr = () => { const g = S.geschafft || 0; let n = 0; STUFEN.forEach((s, i) => { if (g >= s.ab) n = i; }); return n; };
-const lebenJetzt = () => (S.meister ? 1 : STUFEN[stufeNr()].leben);
+// Herzen (Nutzer 16.12.): sie folgen dem Fortschritt im AKTUELLEN Buch (g = geschaffte Abschnitte darin), damit jedes neue Buch
+// mit 5 Herzen beginnt; Buchstaben und Satzzeichen bleiben auf der Gesamtstufe (S.geschafft), ein neues Buch fällt nicht zurück.
+const stufeVon = (g) => { let n = 0; STUFEN.forEach((s, i) => { if (g >= s.ab) n = i; }); return n; };
+const buchGeschafft = () => (inBook() ? bookPos(BK.cur.id).g || 0 : S.geschafft || 0);
+const lebenJetzt = () => (S.meister ? 1 : STUFEN[stufeVon(buchGeschafft())].leben);
 const erlaubtFuer = (n) => STORY ? lebenJetzt() - 1 : Math.max(1, Math.floor(n * (100 - ACC_GOAL()) / 100));   // Buch: erlaubte Fehler je Abschnitt, mindestens 1
 const speedGoal = (L) => (S.focus === "ausgewogen" ? L.goal : Math.round((L.goal * 0.6) / 5) * 5);
 const focusName = () => (S.focus === "ausgewogen" ? tr("Ausgewogen", "Balanced") : tr("Genauigkeit zuerst", "Accuracy first"));
@@ -3386,17 +3390,17 @@ function finishPassage(now) {
   }
   if (R.teile && R.teil < R.teile - 1) { BK.teil = R.teil + 1; BK.last = null; renderToday(); newRound(); return; }   // nächstes Stück desselben Abschnitts
   BK.teilVon = null; BK.scheitern = null;
-  const stufeVor = stufeNr(); S.geschafft = (S.geschafft || 0) + 1;
+  const stufeVor = stufeNr(), lebenVor = lebenJetzt(); S.geschafft = (S.geschafft || 0) + 1;
   let stufeMeldung = null;   // erst nach newRound zeigen: newRound schreibt das Hinweisfeld neu und würde die Meldung sofort überdecken
-  if (STORY && stufeNr() > stufeVor) { const s = STUFEN[stufeNr()], hz = s.leben !== STUFEN[stufeVor].leben && !/Herz/.test(s.de) ? tr(` · jetzt ${s.leben} Herzen`, ` · ${s.leben} hearts now`) : "";
-    stufeMeldung = tr(`Stufe ${stufeNr() + 1}: ${s.de}${hz}`, `Level ${stufeNr() + 1}: ${s.en}${hz}`); }
+  if (STORY && stufeNr() > stufeVor) { const s = STUFEN[stufeNr()];   // Herzen melden sich unten selbst (je Buch)
+    stufeMeldung = tr(`Stufe ${stufeNr() + 1}: ${s.de}`, `Level ${stufeNr() + 1}: ${s.en}`); }
   let k = BK.at.k, a = BK.at.a + 1;
   const kapFertig = a >= b.kapitel[k].abschnitte.length, kapAlt = k;
   erfolgAbschnitt(R.wrong === 0);
   if (kapFertig) { k += 1; a = 0; }
   const mk0 = st.mk ?? st.k ?? 0, ma0 = st.ma ?? st.a ?? 0;
   const weiter = (k > mk0 || (k === mk0 && a > ma0)) ? { mk: k, ma: a } : {};   // weitester geschaffter Stand
-  setBookPos(k, a, { n: (st.n || 0) + 1, z: (st.z || 0) + R.text.length, f: (st.f || 0) + R.wrong, ms: (st.ms || 0) + ms, ...weiter });
+  setBookPos(k, a, { g: (st.g || 0) + 1, n: (st.n || 0) + 1, z: (st.z || 0) + R.text.length, f: (st.f || 0) + R.wrong, ms: (st.ms || 0) + ms, ...weiter });
   renderWeak(); renderToday();
   if (kapFertig) erfolgKapitel(b, kapAlt, k >= b.kapitel.length);
   if (k >= b.kapitel.length) {            // letzte Seite: zurück zu den Stufen, die Auswahl zeigt das Buch als gelesen
@@ -3407,6 +3411,7 @@ function finishPassage(now) {
   }
   newRound();
   if (kapFertig) { kapitelAngebot(kapAlt); etappeGeschafft(b, kapAlt); } else wegpunktGeschafft(b, k, a);
+  if (STORY && !S.meister && lebenJetzt() < lebenVor) { const h = lebenJetzt(); stufeMeldung = (stufeMeldung ? stufeMeldung + " · " : "") + tr(`in diesem Buch jetzt ${h} Herzen`, `${h} hearts now in this book`); }
   if (stufeMeldung) toast(stufeMeldung);
 }
 function bookStep(d, chapter) {

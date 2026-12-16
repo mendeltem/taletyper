@@ -326,7 +326,12 @@ button:disabled { opacity: .5; cursor: not-allowed; }
 .autor { margin: 8px 0 8px; font: 700 21px/1.3 var(--font-display); border-bottom: 1px solid var(--line); padding-bottom: 4px; }
 .autor span { font: 400 15px var(--font-body); color: var(--muted); }
 .werk-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr)); }
-.werk { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 14px; padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--cap); }
+.werk { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 14px; padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--cap);
+  transition: transform .18s ease, box-shadow .18s ease; }
+.werk:hover { transform: translateY(-2px); box-shadow: 0 6px 14px rgba(0,0,0,.25); }
+.ausgabe .lang-btn { transition: transform .12s ease; }
+.ausgabe .lang-btn:hover { transform: translateX(2px) scale(1.03); }
+@media (prefers-reduced-motion: reduce) { .werk, .werk:hover, .ausgabe .lang-btn:hover { transform: none; transition: none; } }
 .werk .cover { width: 92px; height: 92px; object-fit: cover; border-radius: 6px; filter: sepia(.25); }
 .werk-txt { display: grid; gap: 6px; align-content: start; min-width: 0; }
 .werk-txt b { font: 700 19px/1.25 var(--font-display); }
@@ -2968,6 +2973,13 @@ function fxTon(art) {
       o.connect(g).connect(c.destination); o.start(t0 + start); o.stop(t0 + start + dauer + 0.02);
     };
     if (art === "fehler") note(190, 140, 0, 0.09, 0.07, "triangle");                 // leises "tock"
+    else if (art === "holz" || art === "holz-klein") {   // Hauptmenü (Nutzer 16.12.): kurzes hölzernes "tock" beim Überfahren einer Buchkarte / eines Sprachknopfs
+      const klein = art === "holz-klein", n = c.createBufferSource(), b = c.createBuffer(1, Math.round(c.sampleRate * 0.05), c.sampleRate), d = b.getChannelData(0);
+      for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.exp(-i / (c.sampleRate * 0.008));
+      const bp = c.createBiquadFilter(), g = c.createGain(); bp.type = "bandpass"; bp.frequency.value = klein ? 1500 : 850; bp.Q.value = 6; g.gain.value = klein ? 0.25 : 0.4;
+      n.buffer = b; n.connect(bp).connect(g).connect(c.destination); n.start(t0);
+      note(klein ? 700 : 420, klein ? 560 : 330, 0, 0.07, klein ? 0.02 : 0.035, "triangle");
+    }
     else if (art === "hover-holmes") { note(220, 220, 0, 0.7, 0.035); note(330, 330, 0.05, 0.8, 0.025); note(440, 440, 0.1, 0.9, 0.012); }   // Hauptmenü: tiefer, ruhiger Klang (Nutzer 16.12.)
     else if (art === "hover-austen") { note(784, 784, 0, 0.55, 0.03); note(1175, 1175, 0.07, 0.6, 0.02); note(1568, 1568, 0.12, 0.5, 0.008); }   // heller, leichter Klang
     else if (art === "erfolg") { note(523, 523, 0, 0.18, 0.06); note(659, 659, 0.12, 0.18, 0.06); note(784, 784, 0.24, 0.35, 0.06); }   // drei Töne aufwärts
@@ -3703,6 +3715,11 @@ function booksKey(e) {
 // Hover-Klang auf den Reihen-Kacheln (Nutzer 16.12.): leise, höchstens einmal je Betreten; schweigt, wenn die Rückmeldetöne aus sind
 let hoverReihe = null;
 function reiheKlang(e) {
+  const w = e.target.closest && (e.target.closest(".ausgabe .lang-btn") || e.target.closest(".werk"));
+  if (w && !(e.target.closest && e.target.closest("[data-reihe]"))) {   // Buchkarte oder Sprachknopf: hölzernes Klopfen, einmal je Betreten
+    if (hoverReihe !== w) { const vorher = hoverReihe; hoverReihe = w; if (!(vorher && vorher.classList && vorher.classList.contains("lang-btn") && w.classList.contains("werk") && w.contains(vorher))) fxTon(w.classList.contains("lang-btn") ? "holz-klein" : "holz"); }
+    return;
+  }
   const r = e.target.closest && e.target.closest("[data-reihe]");
   if (!r) { if (e.type === "mouseover") hoverReihe = null; return; }
   if (hoverReihe === r) return; hoverReihe = r;

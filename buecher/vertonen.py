@@ -282,6 +282,28 @@ DE_PAARE = [("seine gemahlin", "mrsbennet"), ("ihr gemahl", "mrbennet"), ("ihr g
 NAMEN["austen-pride-de"] = {**NAMEN["austen-pride"], "paare": NAMEN["austen-pride"]["paare"] + DE_PAARE}
 NAMEN["doyle-sherlock-de"] = {**NAMEN["doyle-sherlock"], "paare": NAMEN["doyle-sherlock"]["paare"] + [("meine frau", "maryw"), ("der könig", "koenig"),
     ("eure majestät", "koenig"), ("ihre majestät", "koenig"), ("frau hudson", "mrshudson"), ("fräulein stoner", "helen"), ("fräulein hunter", "violet")]}
+# The Hound of the Baskervilles (Arthur Conan Doyle, 16.12.): Watson erzählt mit seiner Stimme wie in den Adventures, jede Figur mit eigener Stimme
+BESETZUNG["doyle-hound"] = {
+    "erzaehler": ("bm_george", 1.00, 1.00), "holmes": ("bm_lewis", 1.00, 1.00), "mann": ("bm_daniel", 1.00, 1.00), "frau": ("bf_emma", 1.00, 1.00),
+    "lestrade": ("bm_fable", 1.00, 1.04), "henry": ("bm_daniel,bm_fable", 1.02, 1.05), "mortimer": ("bm_fable", 1.06, 1.08),
+    "stapleton": ("bm_daniel,bm_lewis", 0.97, 1.00), "barrymore": ("bm_george,bm_daniel", 0.90, 0.92), "frankland": ("bm_george,bm_fable", 1.03, 1.08),
+    "beryl": ("bf_lily", 1.00, 1.00), "mrsbarrymore": ("bf_emma,bf_isabella", 0.95, 0.95), "lauralyons": ("bf_alice", 1.00, 1.00)}
+NAMEN["doyle-hound"] = {
+    "paare": [("sir henry baskerville", "henry"), ("sir henry", "henry"), ("dr. mortimer", "mortimer"), ("dr. james mortimer", "mortimer"),
+              ("miss stapleton", "beryl"), ("mrs. stapleton", "beryl"), ("mr. stapleton", "stapleton"), ("mrs. barrymore", "mrsbarrymore"),
+              ("mrs. laura lyons", "lauralyons"), ("laura lyons", "lauralyons"), ("mrs. lyons", "lauralyons"), ("mr. frankland", "frankland"),
+              ("mrs. hudson", "frau"), ("the baronet", "henry"), ("the butler", "barrymore"), ("his wife", "mrsbarrymore"), ("my wife", "mrsbarrymore")],
+    "woerter": {"henry": "henry", "mortimer": "mortimer", "stapleton": "stapleton", "beryl": "beryl", "barrymore": "barrymore",
+                "mrsbarrymore": "mrsbarrymore", "lauralyons": "lauralyons", "frankland": "frankland", "lestrade": "lestrade"},
+    "maennlich": {"henry", "mortimer", "stapleton", "barrymore", "frankland", "lestrade"}, "ich_erzaehler": True}
+BESETZUNG["doyle-hound-de"] = {   # Watson und Holmes wie in doyle-sherlock-de; keine Ramona (wird am schlechtesten verstanden), kein pavoque (NC)
+    "erzaehler": ("thorsten", 1.00, 1.00), "holmes": ("karlsson", 1.00, 1.00), "mann": ("thorsten-m", 0.92, 1.00), "frau": ("kerstin", 1.00, 1.00),
+    "lestrade": ("emo:neutral", 1.08, 1.06), "henry": ("emo:neutral", 1.00, 1.02), "mortimer": ("thorsten-m", 1.06, 1.06),
+    "stapleton": ("emo:amused", 0.97, 1.00), "barrymore": ("thorsten-m", 0.86, 0.92), "frankland": ("karlsson", 0.90, 1.08),
+    "beryl": ("eva", 1.00, 1.00), "mrsbarrymore": ("kerstin", 0.92, 0.95), "lauralyons": ("eva", 0.95, 0.98),
+    "tief": ("thorsten-m", 0.85, 0.94), "kobold": ("karlsson", 1.10, 1.04), "alt": ("kerstin", 0.88, 0.92), "kind": ("eva", 1.12, 1.04)}
+NAMEN["doyle-hound-de"] = {**NAMEN["doyle-hound"], "paare": NAMEN["doyle-hound"]["paare"] + [("frau barrymore", "mrsbarrymore"), ("fräulein stapleton", "beryl"),
+    ("frau lyons", "lauralyons"), ("frau laura lyons", "lauralyons"), ("herr frankland", "frankland"), ("herr stapleton", "stapleton"), ("seine frau", "mrsbarrymore"), ("meine frau", "mrsbarrymore")]}
 PAARE = []
 SPRECHER = {}
 ICH_ERZAEHLER = [True]
@@ -415,7 +437,12 @@ AUSSPRACHE_DE = {
     "Susan": "Suhsen", "Yates": "Jehts", "Sotherton": "Sasserten", "Price": "Preis", "Betsey": "Bettsi", "Thornton": "Thornten", "Lacey": "Lehssi",
     "Everingham": "Everingäm", "Northamptonshire": "Norssämptenschir", "Northampton": "Norssämpten", "Ecclesford": "Eckelsford", "Wimpole": "Wimpohl",
     "Maddox": "Mäddox", "Ravenshaw": "Rehvenschoh", "Baddeley": "Bäddli", "Chapman": "Tschäpmen", "Owen": "Ohen", "Fraser": "Frehser", "Twickenham": "Twickenäm",
-    "Thrush": "Thrasch", "Lee": "Lie", "Thomas": "Tommes"}
+    "Thrush": "Thrasch", "Lee": "Lie", "Thomas": "Tommes",
+    "Baskerville": "Bäskerwill", "Baskervilles": "Bäskerwills", "Stapleton": "Stehpelten", "Beryl": "Berril", "Barrymore": "Bärrimor", "Frankland": "Fränklend",
+    "Lyons": "Laiens", "Laura": "Lohra", "Coombe": "Kuhm", "Tracey": "Trehssi", "Merripit": "Merripitt", "Princetown": "Prinstaun", "Clayton": "Klehten",
+    "Cartwright": "Kartrait", "Northumberland": "Norssamberländ", "Paddington": "Päddingten", "Perkins": "Pörkins", "Yorkshire": "Jorkschir",
+    "Charing": "Tschäring", "Oxford": "Oxferd", "Jack": "Dschäck", "Hudson": "Hadsen", "Vandeleur": "Wändelör", "Desmond": "Desmend", "Rodger": "Rodscher",
+    "Anthony": "Äntoni", "Mire": "Maier", "Times": "Taims", "Gentleman": "Dschentelmen"}
 _AUS_RE = re.compile(r"\b(" + "|".join(sorted(AUSSPRACHE_DE, key=len, reverse=True)) + r")(s?)\b")
 def sprechtext(t, lang):
     """Der Text, den die Stimme bekommt."""
@@ -425,6 +452,8 @@ def sprechtext(t, lang):
         t = re.sub(r"\bMrs\.", "Missis", t); t = re.sub(r"\bMr\.", "Mister", t); t = re.sub(r"\bDr\.", "Doktor", t)
         t = re.sub(r"\bSt\. (?=[A-ZÄÖÜ])", "Sankt ", t); t = re.sub(r"\bNr\. ", "Nummer ", t); t = re.sub(r"\bMc(?=[A-Z])", "Mäc", t)
         t = re.sub(r"\bMiss Steele(s?)\b", r"Miss-tiel\1", t)             # sonst "Schtiel": die Stimme spricht st am Wortanfang deutsch
+        t = re.sub(r"\b(Mister|Missis|Miss) Stapleton(s?)\b", lambda m: {"Mister": "Misters", "Missis": "Mississ", "Miss": "Miss"}[m.group(1)] + "-tehpelten" + m.group(2), t)   # sonst "Schteh-": st am Wortanfang
+        t = re.sub(r"\bRegent Street\b", "Riedschent Street", t); t = re.sub(r"\b(\w+) Street\b", r"\1s-triet", t)   # "Street" sonst "Schtreet"
         t = re.sub(r"\b(Mister|Missis) Allen(s?)\b", r"\1 Ällen\2", t); t = re.sub(r"\bAllens\b", "Ällens", t)   # nicht das deutsche Wort "allen"
         t = _AUS_RE.sub(lambda m: AUSSPRACHE_DE[m.group(1)] + m.group(2), t)
     return t

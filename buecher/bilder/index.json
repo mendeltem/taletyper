@@ -4070,5 +4070,325 @@
    "bild": "mansfield-pfarrhaus.jpg",
    "art": "raum"
   }
+ ],
+ "doyle-hound": [
+  {
+   "ab": 0,
+   "a": 0,
+   "bild": "baker-street.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 4,
+   "a": 206,
+   "bild": "london-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 5,
+   "a": 5,
+   "bild": "hotel.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 5,
+   "a": 192,
+   "bild": "baker-street.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 6,
+   "a": 0,
+   "bild": "zugabteil.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 6,
+   "a": 75,
+   "bild": "moor-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 6,
+   "a": 149,
+   "bild": "hall-halle.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 6,
+   "a": 218,
+   "bild": "hall-zimmer.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 7,
+   "a": 0,
+   "bild": "hall-halle.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 7,
+   "a": 19,
+   "bild": "hall-zimmer.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 7,
+   "a": 35,
+   "bild": "moor.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 7,
+   "a": 124,
+   "bild": "grimpen-moor.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 7,
+   "a": 234,
+   "bild": "moor.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 7,
+   "a": 266,
+   "bild": "merripit-haus.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 7,
+   "a": 325,
+   "bild": "moor.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 8,
+   "a": 0,
+   "bild": "hall-halle.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 8,
+   "a": 2,
+   "bild": "moor.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 8,
+   "a": 59,
+   "bild": "merripit-haus.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 8,
+   "a": 72,
+   "bild": "hall-halle.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 8,
+   "a": 75,
+   "bild": "eibenallee.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 8,
+   "a": 91,
+   "bild": "moor.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 8,
+   "a": 115,
+   "bild": "hall-halle.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 8,
+   "a": 140,
+   "bild": "hall-zimmer.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 8,
+   "a": 163,
+   "bild": "hall-halle.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 9,
+   "a": 0,
+   "bild": "hall-zimmer.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 9,
+   "a": 43,
+   "bild": "hall-halle.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 9,
+   "a": 68,
+   "bild": "moor.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 9,
+   "a": 169,
+   "bild": "hall-halle.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 9,
+   "a": 193,
+   "bild": "hall-zimmer.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 9,
+   "a": 331,
+   "bild": "moor-nacht.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 9,
+   "a": 342,
+   "bild": "moor-nacht.jpg",
+   "art": "raum",
+   "ton": [
+    "wind",
+    "hund-heulen"
+   ]
+  },
+  {
+   "ab": 10,
+   "a": 0,
+   "bild": "hall-halle.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 10,
+   "a": 155,
+   "bild": "moor.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 10,
+   "a": 171,
+   "bild": "moor-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 10,
+   "a": 217,
+   "bild": "hall-halle.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 11,
+   "a": 0,
+   "bild": "coombe-tracey.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 11,
+   "a": 146,
+   "bild": "moor.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 11,
+   "a": 162,
+   "bild": "coombe-tracey.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 11,
+   "a": 244,
+   "bild": "moor.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 11,
+   "a": 283,
+   "bild": "steinhuette.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 12,
+   "a": 147,
+   "bild": "moor-nacht.jpg",
+   "art": "raum",
+   "ton": [
+    "wind",
+    "hund-heulen"
+   ]
+  },
+  {
+   "ab": 12,
+   "a": 344,
+   "bild": "hall-halle.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 13,
+   "a": 160,
+   "bild": "zugabteil.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 13,
+   "a": 181,
+   "bild": "coombe-tracey.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 13,
+   "a": 250,
+   "bild": "zugabteil.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 14,
+   "a": 0,
+   "bild": "moor-strasse.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 14,
+   "a": 16,
+   "bild": "moor-nacht.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 14,
+   "a": 114,
+   "bild": "moor-nacht.jpg",
+   "art": "raum",
+   "ton": [
+    "wind",
+    "hund-heulen"
+   ]
+  },
+  {
+   "ab": 14,
+   "a": 175,
+   "bild": "merripit-haus.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 14,
+   "a": 256,
+   "bild": "grimpen-moor.jpg",
+   "art": "raum"
+  },
+  {
+   "ab": 15,
+   "a": 0,
+   "bild": "baker-street.jpg",
+   "art": "raum"
+  }
  ]
 }

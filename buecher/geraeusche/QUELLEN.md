@@ -10,6 +10,7 @@ Erzeugt von `buecher/geraeusche.py`; die Dateien sind die Vorschauen in hoher Qu
 - `fluss-wasser.ogg`: [Venise_small_Boat_Lapping_water](https://freesound.org/people/nicotep/sounds/843246/) von nicotep, 185 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - `gasthaus.ogg`: [Family Restaurant/Bar/Grill - Chatter/Ambience](https://freesound.org/people/ChristopherJngs/sounds/829383/) von ChristopherJngs, 111 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - `husten.ogg`: [Cough cough](https://freesound.org/people/1980supra/sounds/326096/) von 1980supra, 1 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+- `hund-heulen.ogg`: [R01-12-Hound Dog Baying and Howling.wav](https://freesound.org/people/craigsmith/sounds/479618/) von craigsmith, 11 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/); mit Whisper geprüft: keine gesprochene Ansage
 - `kaminfeuer.ogg`: [Fireplace_Outside_Fire_3](https://freesound.org/people/SMKoski02/sounds/868895/) von SMKoski02, 33 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - `klopfen.ogg`: [Knock on Door/Wood | Knocking 3 Times on Wood.mp3](https://freesound.org/people/sukondi/sounds/553297/) von sukondi, 2 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
 - `kutsche.ogg`: [R23-54-Horse Carriage in Distance.wav](https://freesound.org/people/craigsmith/sounds/479797/) von craigsmith, 19 s, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/); die ersten 3,2 s (gesprochene Ansage „8-7“ der Aufnahme) abgeschnitten

@@ -326,5 +326,53 @@
    "landschaft-voegel",
    "wind"
   ]
+ },
+ "doyle-hound": {
+  "baker-street": [
+   "kaminfeuer"
+  ],
+  "london-strasse": [
+   "strasse-pferde"
+  ],
+  "hotel": [
+   "kaminfeuer"
+  ],
+  "zugabteil": [
+   "zug-fahrt"
+  ],
+  "moor-strasse": [
+   "kutsche-fahrt",
+   "wind"
+  ],
+  "hall-halle": [
+   "kaminfeuer"
+  ],
+  "hall-zimmer": [
+   "kaminfeuer",
+   "wind"
+  ],
+  "eibenallee": [
+   "wind"
+  ],
+  "moor": [
+   "wind"
+  ],
+  "moor-nacht": [
+   "wind"
+  ],
+  "grimpen-moor": [
+   "wind",
+   "bach"
+  ],
+  "merripit-haus": [
+   "kaminfeuer"
+  ],
+  "steinhuette": [
+   "kaminfeuer",
+   "wind"
+  ],
+  "coombe-tracey": [
+   "kaminfeuer"
+  ]
  }
 }

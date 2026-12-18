@@ -600,5 +600,73 @@
    "de": "Fannys Vater, Leutnant außer Dienst, laut und grob.",
    "en": "Fanny's father, a retired lieutenant, loud and coarse."
   }
+ ],
+ "doyle-hound": [
+  {
+   "id": "holmes",
+   "name": "Sherlock Holmes",
+   "de": "Beratender Detektiv in der Baker Street, beobachtet alles.",
+   "en": "Consulting detective in Baker Street, notices everything."
+  },
+  {
+   "id": "watson",
+   "name": "Dr. John Watson",
+   "de": "Arzt, Holmes' Freund und der Erzähler; schickt Berichte aus dem Moor.",
+   "en": "Doctor, Holmes's friend and the narrator; sends reports from the moor."
+  },
+  {
+   "id": "henry",
+   "name": "Sir Henry Baskerville",
+   "de": "Der junge Erbe von Baskerville Hall, aus Kanada zurück; mutig und gerade heraus.",
+   "en": "The young heir of Baskerville Hall, back from Canada; brave and outspoken."
+  },
+  {
+   "id": "mortimer",
+   "name": "Dr. James Mortimer",
+   "de": "Landarzt aus Grimpen und Freund des toten Sir Charles; bringt Holmes die alte Handschrift.",
+   "en": "Country doctor of Grimpen and friend of the late Sir Charles; brings Holmes the old manuscript."
+  },
+  {
+   "id": "stapleton",
+   "name": "Jack Stapleton",
+   "de": "Naturforscher in Merripit House, jagt Schmetterlinge im Moor.",
+   "en": "A naturalist at Merripit House who hunts butterflies on the moor."
+  },
+  {
+   "id": "beryl",
+   "name": "Beryl Stapleton",
+   "de": "Gilt als Stapletons Schwester; schön, ernst und voller Warnungen.",
+   "en": "Passes as Stapleton's sister; beautiful, grave and full of warnings."
+  },
+  {
+   "id": "barrymore",
+   "name": "John Barrymore",
+   "de": "Der Butler von Baskerville Hall, verschlossen, mit schwarzem Bart.",
+   "en": "The butler of Baskerville Hall, close-mouthed, with a black beard."
+  },
+  {
+   "id": "mrsbarrymore",
+   "name": "Eliza Barrymore",
+   "de": "Die Haushälterin, seine Frau; weint nachts heimlich.",
+   "en": "The housekeeper, his wife; weeps secretly at night."
+  },
+  {
+   "id": "lauralyons",
+   "name": "Laura Lyons",
+   "de": "Lebt in Coombe Tracey, schrieb Sir Charles einen Brief.",
+   "en": "Lives in Coombe Tracey and wrote Sir Charles a letter."
+  },
+  {
+   "id": "frankland",
+   "name": "Mr. Frankland",
+   "de": "Alter Herr auf Lafter Hall, streitet vor Gericht und schaut durchs Fernrohr.",
+   "en": "Old gentleman of Lafter Hall who goes to law and watches through his telescope."
+  },
+  {
+   "id": "lestrade",
+   "name": "Inspector Lestrade",
+   "de": "Inspektor von Scotland Yard, kommt zum Schluss ins Moor.",
+   "en": "Scotland Yard inspector who comes to the moor at the end."
+  }
  ]
 }

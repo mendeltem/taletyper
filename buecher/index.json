@@ -280,5 +280,35 @@
   "hinweis": "Maschinelle Übersetzung",
   "ort": "../taletyper-mansfield/",
   "ton": 10446
+ },
+ {
+  "id": "doyle-hound",
+  "titel": "The Hound of the Baskervilles",
+  "autor": "Arthur Conan Doyle",
+  "sprache": "en",
+  "jahr": 1902,
+  "kapitel": 16,
+  "abschnitte": 4325,
+  "zeichen": 311624,
+  "thema": "viktorianisch",
+  "ton": 4277,
+  "uebersetzung": "de",
+  "ort": "../taletyper-hound/"
+ },
+ {
+  "id": "doyle-hound-de",
+  "titel": "Der Hund der Baskervilles",
+  "autor": "Arthur Conan Doyle",
+  "sprache": "de",
+  "jahr": 1902,
+  "kapitel": 16,
+  "abschnitte": 4325,
+  "zeichen": 353008,
+  "thema": "viktorianisch",
+  "uebersetzung": "en",
+  "basis": "doyle-hound",
+  "hinweis": "Maschinelle Übersetzung",
+  "ort": "../taletyper-hound/",
+  "ton": 4286
  }
 ]

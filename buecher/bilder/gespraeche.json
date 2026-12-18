@@ -9846,5 +9846,834 @@
    ],
    "titel": "Edmunds Bericht an Fanny"
   }
+ ],
+ "doyle-hound": [
+  {
+   "k": 1,
+   "von": 3,
+   "bis": 31,
+   "bild": "gespraeche/k1-a3.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Watson untersucht den Stock des Besuchers"
+  },
+  {
+   "k": 1,
+   "von": 38,
+   "bis": 82,
+   "bild": "gespraeche/k1-a38.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes raucht, Watson lacht ungläubig"
+  },
+  {
+   "k": 1,
+   "von": 86,
+   "bis": 104,
+   "bild": "gespraeche/k1-a86.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes deutet den Stock des Landarztes"
+  },
+  {
+   "k": 1,
+   "von": 108,
+   "bis": 115,
+   "bild": "gespraeche/k1-a108.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes lauscht an der Tür"
+  },
+  {
+   "k": 1,
+   "von": 122,
+   "bis": 154,
+   "bild": "gespraeche/k1-a122.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "mortimer"
+   ],
+   "titel": "Der Stock und Doktor Mortimers Schädel"
+  },
+  {
+   "k": 1,
+   "von": 158,
+   "bis": 169,
+   "bild": "gespraeche/k1-a158.jpg",
+   "figuren": [
+    "holmes",
+    "mortimer"
+   ],
+   "titel": "Holmes und Mortimer in der Baker Street"
+  },
+  {
+   "k": 2,
+   "von": 0,
+   "bis": 225,
+   "bild": "gespraeche/k2-a0.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "mortimer"
+   ],
+   "titel": "Mortimer liest die Baskerville-Legende vor"
+  },
+  {
+   "k": 3,
+   "von": 3,
+   "bis": 159,
+   "bild": "gespraeche/k3-a3.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "mortimer"
+   ],
+   "titel": "Holmes befragt Mortimer über die Moorlegende"
+  },
+  {
+   "k": 3,
+   "von": 169,
+   "bis": 260,
+   "bild": "gespraeche/k3-a169.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes studiert die Karte von Devonshire"
+  },
+  {
+   "k": 4,
+   "von": 7,
+   "bis": 27,
+   "bild": "gespraeche/k4-a7.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "henry"
+   ],
+   "titel": "Der Brief an Sir Henry"
+  },
+  {
+   "k": 4,
+   "von": 33,
+   "bis": 209,
+   "bild": "gespraeche/k4-a33.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "henry"
+   ],
+   "titel": "Die Zeitungslettern verraten den Absender"
+  },
+  {
+   "k": 4,
+   "von": 213,
+   "bis": 216,
+   "bild": "gespraeche/k4-a213.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes und Watson folgen den Freunden"
+  },
+  {
+   "k": 4,
+   "von": 229,
+   "bis": 309,
+   "bild": "gespraeche/k4-a229.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes verliert den Verfolger"
+  },
+  {
+   "k": 5,
+   "von": 5,
+   "bis": 28,
+   "bild": "gespraeche/k5-a5.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes prüft das Hotelregister"
+  },
+  {
+   "k": 5,
+   "von": 33,
+   "bis": 186,
+   "bild": "gespraeche/k5-a33.jpg",
+   "figuren": [
+    "henry",
+    "holmes",
+    "watson"
+   ],
+   "titel": "Der wiedergefundene braune Stiefel"
+  },
+  {
+   "k": 5,
+   "von": 200,
+   "bis": 235,
+   "bild": "gespraeche/k5-a200.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Der Kutscher nennt Holmes' Namen"
+  },
+  {
+   "k": 5,
+   "von": 239,
+   "bis": 291,
+   "bild": "gespraeche/k5-a239.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes von einem Gegner überlistet"
+  },
+  {
+   "k": 6,
+   "von": 2,
+   "bis": 47,
+   "bild": "gespraeche/k6-a2.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "henry"
+   ],
+   "titel": "Abschied am Bahnsteig nach Devonshire"
+  },
+  {
+   "k": 6,
+   "von": 55,
+   "bis": 65,
+   "bild": "gespraeche/k6-a55.jpg",
+   "figuren": [
+    "watson",
+    "henry",
+    "mortimer"
+   ],
+   "titel": "Erster Blick auf das Moor"
+  },
+  {
+   "k": 6,
+   "von": 137,
+   "bis": 143,
+   "bild": "gespraeche/k6-a137.jpg",
+   "figuren": [
+    "henry",
+    "watson"
+   ],
+   "titel": "Düstere Allee vor Baskerville Hall"
+  },
+  {
+   "k": 6,
+   "von": 156,
+   "bis": 162,
+   "bild": "gespraeche/k6-a156.jpg",
+   "figuren": [
+    "mortimer",
+    "henry"
+   ],
+   "titel": "Mortimer verabschiedet sich von Sir Henry"
+  },
+  {
+   "k": 6,
+   "von": 178,
+   "bis": 199,
+   "bild": "gespraeche/k6-a178.jpg",
+   "figuren": [
+    "henry",
+    "barrymore",
+    "watson"
+   ],
+   "titel": "Barrymore kündigt seinen Abschied an"
+  },
+  {
+   "k": 7,
+   "von": 5,
+   "bis": 18,
+   "bild": "gespraeche/k7-a5.jpg",
+   "figuren": [
+    "henry",
+    "watson",
+    "barrymore"
+   ],
+   "titel": "Morgenlicht in der Halle von Baskerville"
+  },
+  {
+   "k": 7,
+   "von": 74,
+   "bis": 123,
+   "bild": "gespraeche/k7-a74.jpg",
+   "figuren": [
+    "watson",
+    "stapleton"
+   ],
+   "titel": "Watson trifft Stapleton auf dem Moor"
+  },
+  {
+   "k": 7,
+   "von": 135,
+   "bis": 161,
+   "bild": "gespraeche/k7-a135.jpg",
+   "figuren": [
+    "watson",
+    "stapleton"
+   ],
+   "titel": "Stapleton erklärt das Grimpen-Moor"
+  },
+  {
+   "k": 7,
+   "von": 165,
+   "bis": 185,
+   "bild": "gespraeche/k7-a165.jpg",
+   "figuren": [
+    "stapleton",
+    "watson"
+   ],
+   "titel": "Im großen Grimpen-Moor"
+  },
+  {
+   "k": 7,
+   "von": 190,
+   "bis": 228,
+   "bild": "gespraeche/k7-a190.jpg",
+   "figuren": [
+    "watson",
+    "stapleton"
+   ],
+   "titel": "Seltsame Geräusche auf dem Moor"
+  },
+  {
+   "k": 7,
+   "von": 246,
+   "bis": 286,
+   "bild": "gespraeche/k7-a246.jpg",
+   "figuren": [
+    "watson",
+    "beryl",
+    "stapleton"
+   ],
+   "titel": "Warnung auf dem Moor"
+  },
+  {
+   "k": 7,
+   "von": 294,
+   "bis": 319,
+   "bild": "gespraeche/k7-a294.jpg",
+   "figuren": [
+    "stapleton",
+    "beryl",
+    "watson"
+   ],
+   "titel": "Stapletons Einladung im Merripit House"
+  },
+  {
+   "k": 7,
+   "von": 329,
+   "bis": 373,
+   "bild": "gespraeche/k7-a329.jpg",
+   "figuren": [
+    "watson",
+    "beryl"
+   ],
+   "titel": "Watsons Gespräch mit Miss Stapleton"
+  },
+  {
+   "k": 8,
+   "von": 120,
+   "bis": 127,
+   "bild": "gespraeche/k8-a120.jpg",
+   "figuren": [
+    "henry",
+    "barrymore"
+   ],
+   "titel": "Sir Henry befragt den Butler"
+  },
+  {
+   "k": 9,
+   "von": 27,
+   "bis": 38,
+   "bild": "gespraeche/k9-a27.jpg",
+   "figuren": [
+    "watson",
+    "henry"
+   ],
+   "titel": "Watson und Sir Henry beraten"
+  },
+  {
+   "k": 9,
+   "von": 52,
+   "bis": 62,
+   "bild": "gespraeche/k9-a52.jpg",
+   "figuren": [
+    "watson",
+    "henry"
+   ],
+   "titel": "Sir Henry geht allein hinaus"
+  },
+  {
+   "k": 9,
+   "von": 117,
+   "bis": 161,
+   "bild": "gespraeche/k9-a117.jpg",
+   "figuren": [
+    "henry",
+    "watson"
+   ],
+   "titel": "Sir Henrys ratlose Klage auf dem Moor"
+  },
+  {
+   "k": 9,
+   "von": 170,
+   "bis": 185,
+   "bild": "gespraeche/k9-a170.jpg",
+   "figuren": [
+    "henry",
+    "watson"
+   ],
+   "titel": "Versöhnung mit Stapleton im Studierzimmer"
+  },
+  {
+   "k": 9,
+   "von": 219,
+   "bis": 240,
+   "bild": "gespraeche/k9-a219.jpg",
+   "figuren": [
+    "henry",
+    "barrymore",
+    "watson"
+   ],
+   "titel": "Das Zeichen am Fenster"
+  },
+  {
+   "k": 9,
+   "von": 245,
+   "bis": 279,
+   "bild": "gespraeche/k9-a245.jpg",
+   "figuren": [
+    "henry",
+    "barrymore",
+    "mrsbarrymore"
+   ],
+   "titel": "Das Signal am Fenster"
+  },
+  {
+   "k": 9,
+   "von": 283,
+   "bis": 304,
+   "bild": "gespraeche/k9-a283.jpg",
+   "figuren": [
+    "henry",
+    "barrymore",
+    "mrsbarrymore"
+   ],
+   "titel": "Mrs. Barrymores Geständnis in der Halle"
+  },
+  {
+   "k": 9,
+   "von": 308,
+   "bis": 317,
+   "bild": "gespraeche/k9-a308.jpg",
+   "figuren": [
+    "henry",
+    "watson"
+   ],
+   "titel": "Sir Henry will dem Licht entgegen"
+  },
+  {
+   "k": 9,
+   "von": 347,
+   "bis": 396,
+   "bild": "gespraeche/k9-a347.jpg",
+   "figuren": [
+    "watson",
+    "henry"
+   ],
+   "titel": "Der Schrei des Hundes in der Nacht"
+  },
+  {
+   "k": 9,
+   "von": 406,
+   "bis": 409,
+   "bild": "gespraeche/k9-a406.jpg",
+   "figuren": [
+    "henry",
+    "watson"
+   ],
+   "titel": "Das einsame Licht im Moor"
+  },
+  {
+   "k": 10,
+   "von": 51,
+   "bis": 148,
+   "bild": "gespraeche/k10-a51.jpg",
+   "figuren": [
+    "henry",
+    "barrymore",
+    "watson"
+   ],
+   "titel": "Barrymores Geständnis über den Brief"
+  },
+  {
+   "k": 10,
+   "von": 178,
+   "bis": 207,
+   "bild": "gespraeche/k10-a178.jpg",
+   "figuren": [
+    "watson",
+    "mortimer"
+   ],
+   "titel": "Kutsche auf dem Moor, Gespräch über Laura Lyons"
+  },
+  {
+   "k": 10,
+   "von": 220,
+   "bis": 269,
+   "bild": "gespraeche/k10-a220.jpg",
+   "figuren": [
+    "watson",
+    "barrymore"
+   ],
+   "titel": "Watson und Barrymore im Bibliothekszimmer"
+  },
+  {
+   "k": 11,
+   "von": 29,
+   "bis": 131,
+   "bild": "gespraeche/k11-a29.jpg",
+   "figuren": [
+    "watson",
+    "lauralyons"
+   ],
+   "titel": "Watson befragt Mrs. Lyons in Coombe Tracey"
+  },
+  {
+   "k": 11,
+   "von": 170,
+   "bis": 212,
+   "bild": "gespraeche/k11-a170.jpg",
+   "figuren": [
+    "watson",
+    "frankland"
+   ],
+   "titel": "Frankland verrät den Boten des Sträflings"
+  },
+  {
+   "k": 11,
+   "von": 226,
+   "bis": 246,
+   "bild": "gespraeche/k11-a226.jpg",
+   "figuren": [
+    "watson",
+    "frankland"
+   ],
+   "titel": "Frankland entdeckt den Jungen am Hang"
+  },
+  {
+   "k": 11,
+   "von": 251,
+   "bis": 265,
+   "bild": "gespraeche/k11-a251.jpg",
+   "figuren": [
+    "frankland",
+    "watson"
+   ],
+   "titel": "Frankland und Watson auf dem Hügel"
+  },
+  {
+   "k": 12,
+   "von": 12,
+   "bis": 77,
+   "bild": "gespraeche/k12-a12.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes im Moorversteck enthüllt sich"
+  },
+  {
+   "k": 12,
+   "von": 82,
+   "bis": 100,
+   "bild": "gespraeche/k12-a82.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes enthüllt Stapletons Geheimnis"
+  },
+  {
+   "k": 12,
+   "von": 104,
+   "bis": 164,
+   "bild": "gespraeche/k12-a104.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Der Schrei auf dem Moor"
+  },
+  {
+   "k": 12,
+   "von": 177,
+   "bis": 182,
+   "bild": "gespraeche/k12-a177.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes verzweifelt auf der nächtlichen Heide"
+  },
+  {
+   "k": 12,
+   "von": 186,
+   "bis": 188,
+   "bild": "gespraeche/k12-a186.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Lauschen in der finsteren Nacht"
+  },
+  {
+   "k": 12,
+   "von": 248,
+   "bis": 252,
+   "bild": "gespraeche/k12-a248.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes lacht auf dem Moor"
+  },
+  {
+   "k": 12,
+   "von": 262,
+   "bis": 284,
+   "bild": "gespraeche/k12-a262.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "stapleton"
+   ],
+   "titel": "Nächtliche Begegnung auf dem Moor"
+  },
+  {
+   "k": 12,
+   "von": 288,
+   "bis": 337,
+   "bild": "gespraeche/k12-a288.jpg",
+   "figuren": [
+    "watson",
+    "stapleton",
+    "holmes"
+   ],
+   "titel": "Stapletons Schreck auf dem Moor"
+  },
+  {
+   "k": 12,
+   "von": 347,
+   "bis": 398,
+   "bild": "gespraeche/k12-a347.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes und Watson auf dem Moor"
+  },
+  {
+   "k": 13,
+   "von": 9,
+   "bis": 67,
+   "bild": "gespraeche/k13-a9.jpg",
+   "figuren": [
+    "holmes",
+    "henry",
+    "watson"
+   ],
+   "titel": "Holmes bewundert die Ahnengalerie"
+  },
+  {
+   "k": 13,
+   "von": 76,
+   "bis": 96,
+   "bild": "gespraeche/k13-a76.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Stapletons Gesicht im Ahnenbild"
+  },
+  {
+   "k": 13,
+   "von": 100,
+   "bis": 154,
+   "bild": "gespraeche/k13-a100.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "henry"
+   ],
+   "titel": "Holmes' Schlachtplan im Morgengrauen"
+  },
+  {
+   "k": 13,
+   "von": 162,
+   "bis": 167,
+   "bild": "gespraeche/k13-a162.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Anweisungen am Bahnhof von Coombe Tracey"
+  },
+  {
+   "k": 14,
+   "von": 17,
+   "bis": 44,
+   "bild": "gespraeche/k14-a17.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "lestrade"
+   ],
+   "titel": "Hinter Felsen vor Merripit House"
+  },
+  {
+   "k": 14,
+   "von": 60,
+   "bis": 64,
+   "bild": "gespraeche/k14-a60.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes fragt Watson nach der Dame"
+  },
+  {
+   "k": 14,
+   "von": 69,
+   "bis": 74,
+   "bild": "gespraeche/k14-a69.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Der Nebel zieht über das Moor"
+  },
+  {
+   "k": 14,
+   "von": 88,
+   "bis": 98,
+   "bild": "gespraeche/k14-a88.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes lauscht im Nebel"
+  },
+  {
+   "k": 14,
+   "von": 154,
+   "bis": 180,
+   "bild": "gespraeche/k14-a154.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "henry"
+   ],
+   "titel": "Phosphor auf der nächtlichen Heide"
+  },
+  {
+   "k": 14,
+   "von": 210,
+   "bis": 245,
+   "bild": "gespraeche/k14-a210.jpg",
+   "figuren": [
+    "holmes",
+    "beryl"
+   ],
+   "titel": "Die verratene Frau lacht im Lampenlicht"
+  },
+  {
+   "k": 14,
+   "von": 271,
+   "bis": 279,
+   "bild": "gespraeche/k14-a271.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes birgt den Stiefel aus dem Moor"
+  },
+  {
+   "k": 15,
+   "von": 13,
+   "bis": 237,
+   "bild": "gespraeche/k15-a13.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes rekapituliert den Fall"
+  },
+  {
+   "k": 12,
+   "von": 3,
+   "bis": 5,
+   "bild": "gespraeche/k12-a3.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Holmes in der Steinhütte"
+  },
+  {
+   "k": 12,
+   "von": 231,
+   "bis": 243,
+   "bild": "gespraeche/k12-a231.jpg",
+   "figuren": [
+    "holmes",
+    "watson"
+   ],
+   "titel": "Der Tote unter der Klippe"
+  },
+  {
+   "k": 13,
+   "von": 182,
+   "bis": 255,
+   "bild": "gespraeche/k13-a182.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "lauralyons"
+   ],
+   "titel": "Holmes entlarvt Stapletons Lüge"
+  },
+  {
+   "k": 13,
+   "von": 259,
+   "bis": 265,
+   "bild": "gespraeche/k13-a259.jpg",
+   "figuren": [
+    "holmes",
+    "watson",
+    "lestrade"
+   ],
+   "titel": "Ankunft Lestrades am Bahnhof"
+  }
  ]
 }

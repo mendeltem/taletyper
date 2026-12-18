@@ -44,6 +44,7 @@ LISTE = {
     "bach": ("stream brook", 30, 300, "loop"),
     "gasthaus": ("tavern ambience", 30, 300, "loop"),
     "kutsche-fahrt": ("horse carriage ride", 20, 300, "loop"),
+    "hund-heulen": ("#479618", 2, 40, "fx"),                # Hound Dog Baying and Howling (von Hand gewählt, Hound of the Baskervilles)
 }
 
 def holen(url):

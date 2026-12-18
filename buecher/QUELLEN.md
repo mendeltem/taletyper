@@ -183,3 +183,17 @@ des Trainers gebracht, Seitenzahlen, Fußnotenzeichen, Titelblatt und Anmerkunge
 - Datei: `buecher/austen-mansfield.json`
 - Deutsche Fassung: `buecher/austen-mansfield-de.json` („Mansfield Park“), maschinell aus dieser Ausgabe übersetzt.
 - Aufnahmen und Bilder liegen in einem eigenen Repository (`taletyper-mansfield`), siehe dessen README.
+
+## The Hound of the Baskervilles
+
+- Autor: Arthur Conan Doyle (gestorben 1930)
+- Erstveröffentlichung: 1902
+- Sprache: Englisch
+- Quelle: Standard Ebooks
+- Adresse: https://standardebooks.org/ebooks/arthur-conan-doyle/the-hound-of-the-baskervilles
+- Stand der Quelle: fee16ecc2adbcbcfcb877ce61002c9cf7d21b45b
+- Abgerufen am: 2026-12-16
+- Lizenz: Werk gemeinfrei (Autor seit mehr als 70 Jahren tot). Ausgabe von Standard Ebooks, deren Beiträge unter CC0 1.0 stehen (https://creativecommons.org/publicdomain/zero/1.0/).
+- Datei: `buecher/doyle-hound.json`
+- Deutsche Fassung: `buecher/doyle-hound-de.json` („Der Hund der Baskervilles“), maschinell aus dieser Ausgabe übersetzt.
+- Aufnahmen und Bilder liegen in einem eigenen Repository (`taletyper-hound`), siehe dessen README.

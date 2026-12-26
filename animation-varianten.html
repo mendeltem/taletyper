@@ -10,6 +10,7 @@ button, select { font: inherit; padding: 6px 14px; border-radius: 6px; border: 2
 /* Comic-Rahmen wie im Spiel */
 .comic { margin: 0; padding: 6px; background: #fdfaf2; border: 3px solid #1d1712; border-radius: 4px; box-shadow: 4px 4px 0 #1d1712; transform: rotate(.4deg); }
 .fenster { position: relative; overflow: hidden; border: 2px solid #1d1712; aspect-ratio: 1344 / 768; }
+.fenster video { display: block; width: 100%; height: 100%; object-fit: cover; }
 .fenster img { display: block; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 50%; will-change: transform; }
 .pausiert .fenster img, .pausiert .fenster .fx, .pausiert.comic { animation-play-state: paused !important; }
 .fenster .fx { position: absolute; inset: 0; pointer-events: none; }
@@ -43,7 +44,7 @@ button, select { font: inherit; padding: 6px 14px; border-radius: 6px; border: 2
 .pausiert .fehler-hinweis { display: block; }
 @media (prefers-reduced-motion: reduce) { .fenster img, .fx, .comic { animation: none !important; } }
 </style></head><body>
-<h1>Comic-Animation: fünf Varianten zum Vergleichen</h1>
+<h1>Comic-Animation: sechs Varianten zum Vergleichen</h1>
 <p class="lead">Alle Varianten laufen gleichzeitig mit demselben Bild. „Tippfehler vorführen“ hält alle Bewegungen 1,5 Sekunden an, so wäre es im Spiel bei jedem Fehler. Mit „weniger Bewegung“ im Betriebssystem steht alles still.</p>
 <div class="leiste">
   <label>Bild: <select id="wahl">
@@ -65,13 +66,15 @@ button, select { font: inherit; padding: 6px 14px; border-radius: 6px; border: 2
     <figure class="comic vD"><div class="fenster"><img alt=""><span class="fehler-hinweis">Fehler: Pause</span></div></figure></div>
   <div class="karte"><h2>E · Hängendes Blatt</h2><p>Der ganze Comic-Rahmen schwingt minimal wie ein aufgehängtes Blatt, das Bild atmet dazu.</p>
     <figure class="comic vE"><div class="fenster"><img alt=""><span class="fehler-hinweis">Fehler: Pause</span></div></figure></div>
+  <div class="karte"><h2>F · Echter Clip (Stufe 3, nur Schlüsselszenen)</h2><p>Lokal erzeugt mit Wan 2.2 (Apache-2.0): Holmes nimmt die Pfeife aus dem Mund, Rauch steigt, das Feuer flackert. 2 s vor und zurück als Schleife, 0,4 MB. Hält bei Fehlern an.</p>
+    <figure class="comic vF"><div class="fenster"><video id="clipF" src="buecher/clips/doyle-sherlock/k4-a311.webm" muted loop playsinline autoplay></video><span class="fehler-hinweis">Fehler: Pause</span></div></figure></div>
 </div>
 <script>
 const imgs = document.querySelectorAll(".fenster img"), wahl = document.getElementById("wahl");
 const setz = () => imgs.forEach((i) => (i.src = wahl.value)); wahl.onchange = setz; setz();
 let uhr; document.getElementById("fehler").onclick = () => {
-  document.querySelectorAll(".comic").forEach((c) => c.classList.add("pausiert"));
-  clearTimeout(uhr); uhr = setTimeout(() => document.querySelectorAll(".comic").forEach((c) => c.classList.remove("pausiert")), 1500);
+  document.querySelectorAll(".comic").forEach((c) => c.classList.add("pausiert")); const v = document.getElementById("clipF"); v.pause();
+  clearTimeout(uhr); uhr = setTimeout(() => document.querySelectorAll(".comic").forEach((c) => c.classList.remove("pausiert")) || document.getElementById("clipF").play(), 1500);
 };
 </script>
 </body></html>

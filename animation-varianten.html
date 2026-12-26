@@ -67,11 +67,12 @@ button, select { font: inherit; padding: 6px 14px; border-radius: 6px; border: 2
   <div class="karte"><h2>E · Hängendes Blatt</h2><p>Der ganze Comic-Rahmen schwingt minimal wie ein aufgehängtes Blatt, das Bild atmet dazu.</p>
     <figure class="comic vE"><div class="fenster"><img alt=""><span class="fehler-hinweis">Fehler: Pause</span></div></figure></div>
   <div class="karte"><h2>F · Echter Clip (Stufe 3, nur Schlüsselszenen)</h2><p>Lokal erzeugt mit Wan 2.2 (Apache-2.0): Holmes nimmt die Pfeife aus dem Mund, Rauch steigt, das Feuer flackert. 2 s vor und zurück als Schleife, 0,4 MB. Hält bei Fehlern an.</p>
-    <figure class="comic vF"><div class="fenster"><video id="clipF" src="buecher/clips/doyle-sherlock/k4-a311.webm" muted loop playsinline autoplay></video><span class="fehler-hinweis">Fehler: Pause</span></div></figure></div>
+    <figure class="comic vF"><div class="fenster"><video id="clipF" muted loop playsinline autoplay preload="auto"><source src="buecher/clips/doyle-sherlock/k4-a311.mp4" type="video/mp4"><source src="buecher/clips/doyle-sherlock/k4-a311.webm" type="video/webm"></video><span class="fehler-hinweis">Fehler: Pause</span></div></figure></div>
 </div>
 <script>
 const imgs = document.querySelectorAll(".fenster img"), wahl = document.getElementById("wahl");
-const setz = () => imgs.forEach((i) => (i.src = wahl.value)); wahl.onchange = setz; setz();
+const setz = () => imgs.forEach((i) => (i.src = wahl.value));
+const clip = document.getElementById("clipF"); clip.muted = true; const los = () => clip.play().catch(() => {}); los(); let gestartet = false; clip.addEventListener("playing", () => (gestartet = true)); document.addEventListener("click", (e) => { if (!gestartet && !e.target.closest("#fehler")) los(); });   // manche Browser starten erst nach einem Klick wahl.onchange = setz; setz();
 let uhr; document.getElementById("fehler").onclick = () => {
   document.querySelectorAll(".comic").forEach((c) => c.classList.add("pausiert")); const v = document.getElementById("clipF"); v.pause();
   clearTimeout(uhr); uhr = setTimeout(() => document.querySelectorAll(".comic").forEach((c) => c.classList.remove("pausiert")) || document.getElementById("clipF").play(), 1500);

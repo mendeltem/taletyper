@@ -423,14 +423,22 @@ body.help-aus .kb { opacity: .28; }
 .comic { margin: 2px 0 8px 10px; padding: 6px; background: #fdfaf2; border: 3px solid #1d1712; border-radius: 4px; box-shadow: 4px 4px 0 #1d1712; transform: rotate(.4deg); }
 .comic[hidden] { display: none; }
 .comic-fenster { position: relative; overflow: hidden; border: 2px solid #1d1712; aspect-ratio: 1344 / 768; }
-.comic img { display: block; width: 100%; height: 100%; object-fit: cover; transition: opacity .5s; transform-origin: 50% 50%; animation: comicFahrt 24s ease-in-out infinite alternate; }
-/* leichte Bewegung (Nutzer 26.12., Variante A): langsamer Zoom und Schwenk; in Feuerszenen flackerndes Kaminlicht; bei jedem Tippfehler 1,5 s Pause */
-@keyframes comicFahrt { 0% { transform: scale(1.02) translate(0, 0); } 100% { transform: scale(1.14) translate(-3%, -1.5%); } }
+.comic img { display: block; width: 100%; height: 100%; object-fit: cover; transition: opacity .5s; transform-origin: 50% 50%; animation: comicBlick 30s ease-in-out infinite; }
+/* leichte Bewegung (Nutzer 26.12., Varianten D + E + C): Blick wandert links - rechts - ganz, der Rahmen schwingt minimal,
+   in Feuerszenen Kaminlicht und Rauch; bei jedem Tippfehler 1,5 s Pause, still bei „weniger Bewegung“ */
+@keyframes comicBlick { 0%, 6% { transform: scale(1.02) translate(0, 0); } 18%, 36% { transform: scale(1.35) translate(13%, 4%); } 48%, 66% { transform: scale(1.35) translate(-13%, 4%); } 78%, 100% { transform: scale(1.02) translate(0, 0); } }
+@keyframes comicSchwingen { 0%, 100% { transform: rotate(.4deg) translateY(0); } 50% { transform: rotate(-.35deg) translateY(-3px); } }
+body.mit-comic .comic { animation: comicSchwingen 6s ease-in-out infinite; transform-origin: 50% -40%; }
+.comic-rauch { position: absolute; inset: 0; pointer-events: none; display: none; }
+.comic.feuer .comic-rauch { display: block; }
+.comic-rauch span { position: absolute; bottom: 30%; left: 22%; width: 70px; height: 70px; border-radius: 50%; background: radial-gradient(circle, rgba(235,235,245,.38), rgba(235,235,245,0) 70%); animation: comicRauch 7s linear infinite; }
+.comic-rauch span + span { left: 70%; animation-delay: 3.5s; }
+@keyframes comicRauch { 0% { transform: translate(0, 0) scale(.5); opacity: 0 } 15% { opacity: .9 } 100% { transform: translate(40px, -220px) scale(2.4); opacity: 0 } }
 .comic-licht { position: absolute; inset: 0; pointer-events: none; display: none; background: radial-gradient(ellipse 55% 60% at 50% 72%, rgba(255,150,50,.75), rgba(255,120,30,0) 70%); mix-blend-mode: screen; animation: comicFlackern 2.7s steps(1, end) infinite; }
 .comic.feuer .comic-licht { display: block; }
 @keyframes comicFlackern { 0%,100% { opacity: .30 } 13% { opacity: .42 } 27% { opacity: .26 } 41% { opacity: .38 } 58% { opacity: .29 } 72% { opacity: .44 } 86% { opacity: .33 } }
-.comic.halt img, .comic.halt .comic-licht { animation-play-state: paused; }
-@media (prefers-reduced-motion: reduce) { .comic img, .comic-licht { animation: none; } }
+.comic.halt, .comic.halt img, .comic.halt .comic-licht, .comic.halt .comic-rauch span { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { body.mit-comic .comic, .comic img, .comic-licht, .comic-rauch span { animation: none; } .comic-rauch { display: none !important; } }
 .comic img.weg { opacity: 0; }
 .comic figcaption { margin: 6px 2px 0; font: 600 14px/1.3 "Comic Sans MS", "Comic Neue", system-ui, sans-serif; color: #1d1712; background: #f6e7a8; border: 2px solid #1d1712; padding: 3px 8px; display: inline-block; }
 .comic.jetzt { box-shadow: 4px 4px 0 #1d1712, 0 0 0 3px #e0a526; }
@@ -659,7 +667,7 @@ body:not(.in-book) .nochmal-row { display: none; }
         <span class="goal" id="lvlGoal"></span>
       </div>
       <div class="etappen-box" id="etappenBox" hidden><div class="etappen" id="etappen" role="img"></div><p class="etappen-txt" id="etappenTxt"></p><div class="wegpunkt" id="wegpunkt"></div></div>
-      <figure class="comic" id="comic" hidden><div class="comic-fenster"><img id="comicImg" alt=""><div class="comic-licht"></div></div><figcaption id="comicTxt"></figcaption></figure>
+      <figure class="comic" id="comic" hidden><div class="comic-fenster"><img id="comicImg" alt=""><div class="comic-licht"></div><div class="comic-rauch"><span></span><span></span></div></div><figcaption id="comicTxt"></figcaption></figure>
       <p class="note" id="lvlNote"></p>
       <div class="text" id="text" aria-label="Übungstext"></div>
       <div class="de-row" id="deRow" hidden><button type="button" id="btnDe" aria-pressed="false">Auf Deutsch (↓)</button><p class="uebers" id="uebers" lang="de" hidden></p></div>

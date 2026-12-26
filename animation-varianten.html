@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>TaleTyper: Comic-Animation, Varianten</title>
+<style>
+body { margin: 0; padding: 20px 28px; background: #2a1f17; color: #f3e9d6; font: 15px/1.45 system-ui, sans-serif; }
+h1 { font-size: 22px; margin: 0 0 4px; } p.lead { margin: 0 0 14px; color: #d8c9ad; max-width: 900px; }
+.leiste { display: flex; gap: 10px; align-items: center; margin-bottom: 18px; flex-wrap: wrap; }
+button, select { font: inherit; padding: 6px 14px; border-radius: 6px; border: 2px solid #1d1712; background: #f6e7a8; color: #1d1712; cursor: pointer; }
+.raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(520px, 1fr)); gap: 26px; }
+.karte h2 { font-size: 17px; margin: 0 0 2px; } .karte p { margin: 0 0 8px; color: #d8c9ad; font-size: 14px; }
+/* Comic-Rahmen wie im Spiel */
+.comic { margin: 0; padding: 6px; background: #fdfaf2; border: 3px solid #1d1712; border-radius: 4px; box-shadow: 4px 4px 0 #1d1712; transform: rotate(.4deg); }
+.fenster { position: relative; overflow: hidden; border: 2px solid #1d1712; aspect-ratio: 1344 / 768; }
+.fenster img { display: block; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 50%; will-change: transform; }
+.pausiert .fenster img, .pausiert .fenster .fx, .pausiert.comic { animation-play-state: paused !important; }
+.fenster .fx { position: absolute; inset: 0; pointer-events: none; }
+
+/* A: Kamerafahrt (Ken Burns) */
+@keyframes kb { 0% { transform: scale(1.02) translate(0, 0); } 100% { transform: scale(1.14) translate(-3%, -1.5%); } }
+.vA img { animation: kb 24s ease-in-out infinite alternate; }
+
+/* B: Atmen */
+@keyframes atmen { 0%, 100% { transform: scale(1.01); } 50% { transform: scale(1.045); } }
+.vB img { animation: atmen 9s ease-in-out infinite; }
+
+/* C: Kamerafahrt + Kaminlicht + Rauch */
+.vC img { animation: kb 24s ease-in-out infinite alternate; }
+@keyframes flackern { 0%,100% { opacity: .30 } 13% { opacity: .42 } 27% { opacity: .26 } 41% { opacity: .38 } 58% { opacity: .29 } 72% { opacity: .44 } 86% { opacity: .33 } }
+.vC .licht { background: radial-gradient(ellipse 55% 60% at 50% 72%, rgba(255,150,50,.75), rgba(255,120,30,0) 70%); mix-blend-mode: screen; animation: flackern 2.7s steps(1, end) infinite, flackernSanft 2.7s ease-in-out infinite; }
+@keyframes flackernSanft { 0%,100% { filter: blur(0) } 50% { filter: blur(2px) } }
+.vC .rauch span { position: absolute; bottom: 30%; width: 70px; height: 70px; border-radius: 50%; background: radial-gradient(circle, rgba(235,235,245,.38), rgba(235,235,245,0) 70%); animation: rauch 7s linear infinite; }
+@keyframes rauch { 0% { transform: translate(0, 0) scale(.5); opacity: 0 } 15% { opacity: .9 } 100% { transform: translate(40px, -220px) scale(2.4); opacity: 0 } }
+
+/* D: Blickwechsel - links, rechts, ganz */
+@keyframes blick { 0%, 6% { transform: scale(1.02) translate(0, 0); } 18%, 36% { transform: scale(1.35) translate(13%, 4%); } 48%, 66% { transform: scale(1.35) translate(-13%, 4%); } 78%, 100% { transform: scale(1.02) translate(0, 0); } }
+.vD img { animation: blick 30s ease-in-out infinite; }
+
+/* E: Hängendes Blatt - Rahmen schwingt minimal */
+@keyframes schwingen { 0%, 100% { transform: rotate(.4deg) translateY(0); } 50% { transform: rotate(-.35deg) translateY(-3px); } }
+.vE.comic { animation: schwingen 6s ease-in-out infinite; transform-origin: 50% -40%; }
+.vE img { animation: atmen 9s ease-in-out infinite; }
+
+.fehler-hinweis { position: absolute; top: 8px; right: 8px; background: #b3261e; color: #fff; font-size: 12px; padding: 2px 8px; border-radius: 4px; display: none; }
+.pausiert .fehler-hinweis { display: block; }
+@media (prefers-reduced-motion: reduce) { .fenster img, .fx, .comic { animation: none !important; } }
+</style></head><body>
+<h1>Comic-Animation: fünf Varianten zum Vergleichen</h1>
+<p class="lead">Alle Varianten laufen gleichzeitig mit demselben Bild. „Tippfehler vorführen“ hält alle Bewegungen 1,5 Sekunden an, so wäre es im Spiel bei jedem Fehler. Mit „weniger Bewegung“ im Betriebssystem steht alles still.</p>
+<div class="leiste">
+  <label>Bild: <select id="wahl">
+    <option value="buecher/bilder/doyle-sherlock/gespraeche/k4-a311.jpg">Sherlock: Holmes und Watson am Kamin</option>
+    <option value="buecher/bilder/austen-pride/gespraeche/k0-a4.jpg">Austen: Mrs. und Mr. Bennet</option>
+    <option value="buecher/bilder/austen-pride/gespraeche/k7-a122.jpg">Austen: im Salon</option>
+    <option value="buecher/bilder/doyle-sherlock/gespraeche/k11-a540.jpg">Sherlock: Die Blutbuchen</option>
+  </select></label>
+  <button id="fehler">Tippfehler vorführen</button>
+</div>
+<div class="raster">
+  <div class="karte"><h2>A · Kamerafahrt</h2><p>Langsamer Zoom und Schwenk, 24 s hin und zurück. Klassisch, ruhig.</p>
+    <figure class="comic vA"><div class="fenster"><img alt=""><span class="fehler-hinweis">Fehler: Pause</span></div></figure></div>
+  <div class="karte"><h2>B · Atmen</h2><p>Kaum sichtbar: das Bild wird in 9 s etwas größer und wieder kleiner. Am wenigsten Ablenkung.</p>
+    <figure class="comic vB"><div class="fenster"><img alt=""><span class="fehler-hinweis">Fehler: Pause</span></div></figure></div>
+  <div class="karte"><h2>C · Kamerafahrt + Licht und Rauch</h2><p>Wie A, dazu flackerndes Kaminlicht und aufsteigender Rauch. Im Spiel nur, wo die Szene Feuer hat.</p>
+    <figure class="comic vC"><div class="fenster"><img alt=""><div class="fx licht"></div><div class="fx rauch"><span style="left:22%"></span><span style="left:70%;animation-delay:3.5s"></span></div><span class="fehler-hinweis">Fehler: Pause</span></div></figure></div>
+  <div class="karte"><h2>D · Blickwechsel</h2><p>Die Kamera schaut erst auf die eine Figur, dann auf die andere, dann aufs ganze Bild, wie bei einem Gespräch. 30 s.</p>
+    <figure class="comic vD"><div class="fenster"><img alt=""><span class="fehler-hinweis">Fehler: Pause</span></div></figure></div>
+  <div class="karte"><h2>E · Hängendes Blatt</h2><p>Der ganze Comic-Rahmen schwingt minimal wie ein aufgehängtes Blatt, das Bild atmet dazu.</p>
+    <figure class="comic vE"><div class="fenster"><img alt=""><span class="fehler-hinweis">Fehler: Pause</span></div></figure></div>
+</div>
+<script>
+const imgs = document.querySelectorAll(".fenster img"), wahl = document.getElementById("wahl");
+const setz = () => imgs.forEach((i) => (i.src = wahl.value)); wahl.onchange = setz; setz();
+let uhr; document.getElementById("fehler").onclick = () => {
+  document.querySelectorAll(".comic").forEach((c) => c.classList.add("pausiert"));
+  clearTimeout(uhr); uhr = setTimeout(() => document.querySelectorAll(".comic").forEach((c) => c.classList.remove("pausiert")), 1500);
+};
+</script>
+</body></html>

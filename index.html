@@ -422,7 +422,15 @@ body.help-aus .kb { opacity: .28; }
 .stat-fazit { font-size: 16px; margin: 0 0 12px; padding: 8px 12px; border-left: 4px solid var(--c2, #e76624); background: color-mix(in srgb, currentColor 6%, transparent); border-radius: 4px; }
 .comic { margin: 2px 0 8px 10px; padding: 6px; background: #fdfaf2; border: 3px solid #1d1712; border-radius: 4px; box-shadow: 4px 4px 0 #1d1712; transform: rotate(.4deg); }
 .comic[hidden] { display: none; }
-.comic img { display: block; width: 100%; aspect-ratio: 1344 / 768; object-fit: cover; border: 2px solid #1d1712; transition: opacity .5s; }
+.comic-fenster { position: relative; overflow: hidden; border: 2px solid #1d1712; aspect-ratio: 1344 / 768; }
+.comic img { display: block; width: 100%; height: 100%; object-fit: cover; transition: opacity .5s; transform-origin: 50% 50%; animation: comicFahrt 24s ease-in-out infinite alternate; }
+/* leichte Bewegung (Nutzer 26.12., Variante A): langsamer Zoom und Schwenk; in Feuerszenen flackerndes Kaminlicht; bei jedem Tippfehler 1,5 s Pause */
+@keyframes comicFahrt { 0% { transform: scale(1.02) translate(0, 0); } 100% { transform: scale(1.14) translate(-3%, -1.5%); } }
+.comic-licht { position: absolute; inset: 0; pointer-events: none; display: none; background: radial-gradient(ellipse 55% 60% at 50% 72%, rgba(255,150,50,.75), rgba(255,120,30,0) 70%); mix-blend-mode: screen; animation: comicFlackern 2.7s steps(1, end) infinite; }
+.comic.feuer .comic-licht { display: block; }
+@keyframes comicFlackern { 0%,100% { opacity: .30 } 13% { opacity: .42 } 27% { opacity: .26 } 41% { opacity: .38 } 58% { opacity: .29 } 72% { opacity: .44 } 86% { opacity: .33 } }
+.comic.halt img, .comic.halt .comic-licht { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .comic img, .comic-licht { animation: none; } }
 .comic img.weg { opacity: 0; }
 .comic figcaption { margin: 6px 2px 0; font: 600 14px/1.3 "Comic Sans MS", "Comic Neue", system-ui, sans-serif; color: #1d1712; background: #f6e7a8; border: 2px solid #1d1712; padding: 3px 8px; display: inline-block; }
 .comic.jetzt { box-shadow: 4px 4px 0 #1d1712, 0 0 0 3px #e0a526; }
@@ -651,7 +659,7 @@ body:not(.in-book) .nochmal-row { display: none; }
         <span class="goal" id="lvlGoal"></span>
       </div>
       <div class="etappen-box" id="etappenBox" hidden><div class="etappen" id="etappen" role="img"></div><p class="etappen-txt" id="etappenTxt"></p><div class="wegpunkt" id="wegpunkt"></div></div>
-      <figure class="comic" id="comic" hidden><img id="comicImg" alt=""><figcaption id="comicTxt"></figcaption></figure>
+      <figure class="comic" id="comic" hidden><div class="comic-fenster"><img id="comicImg" alt=""><div class="comic-licht"></div></div><figcaption id="comicTxt"></figcaption></figure>
       <p class="note" id="lvlNote"></p>
       <div class="text" id="text" aria-label="Übungstext"></div>
       <div class="de-row" id="deRow" hidden><button type="button" id="btnDe" aria-pressed="false">Auf Deutsch (↓)</button><p class="uebers" id="uebers" lang="de" hidden></p></div>
@@ -2348,7 +2356,7 @@ function handleChar(ch) {
   } else {
     if (pressed) pressed.ids.forEach((id) => flash(id, "miss"));
     R.wrong += 1;
-    if (inBook()) { fxTon("fehler"); erfolgFehler(); }
+    if (inBook()) { fxTon("fehler"); erfolgFehler(); comicHalt(); }
     const si = sentIndexAt(R.pos); if (si >= 0) R.sentWrong[si] = (R.sentWrong[si] || 0) + 1;
     const cat = classifyError(target, ch, R.text[R.pos + 1]);
     R.errs.push({ pos: R.pos, exp: target, got: ch, cat });
@@ -3651,10 +3659,19 @@ function comicUpdate(ortBild) {
   const url = `${buchOrt(basisId(BK.cur.id))}bilder/${basisId(BK.cur.id)}/${bild}`, img = $("#comicImg");
   $("#comicTxt").textContent = gs && !EN ? gs.titel || "" : "";
   $("#comicTxt").hidden = !$("#comicTxt").textContent;
+  if (ORT_TON.liste === null) {                  // Schauplatz-Geräusche auch ohne Atmosphäre laden: daran erkennt der Comic Feuerszenen
+    ORT_TON.liste = {}; fetch(BOOK_DIR + "geraeusche/orte.json").then((r) => (r.ok ? r.json() : {})).then((j) => { ORT_TON.liste = j || {}; delete $("#comicImg").dataset.url; comicUpdate(ortBild); atmoUpdate(); }, () => {});
+  }
+  const orte = (ORT_TON.liste || {})[basisId(BK.cur.id)] || {}; fig.classList.toggle("feuer", gs ? !!gs.feuer : (orte[BILDER.ort] || []).includes("kaminfeuer"));
   fig.classList.toggle("jetzt", !!jetzt); fig.hidden = false; document.body.classList.add("mit-comic");
   if (img.dataset.url === url) return;
   img.dataset.url = url; img.classList.add("weg");
   const neu = new Image(); neu.onload = () => { img.src = url; img.alt = (gs && gs.titel) || ""; requestAnimationFrame(() => img.classList.remove("weg")); }; neu.src = url;
+}
+let comicUhr = 0;
+function comicHalt() {                            // Tippfehler: Comic hält kurz an, der Blick gehört der Taste
+  const fig = $("#comic"); if (!fig || fig.hidden) return;
+  fig.classList.add("halt"); clearTimeout(comicUhr); comicUhr = setTimeout(() => fig.classList.remove("halt"), 1500);
 }
 // Raumwechsel: Tür auf, kurz danach zu; nur wenn ein Innenraum beteiligt ist (Innenräume haben Kaminfeuer) und die Atmosphäre an ist
 function tuerTon(alt, neu) {

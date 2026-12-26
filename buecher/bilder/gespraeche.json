@@ -21,7 +21,8 @@
     "elizabeth",
     "mrsbennet"
    ],
-   "titel": "Mr. Bennet hat Mr. Bingley besucht"
+   "titel": "Mr. Bennet hat Mr. Bingley besucht",
+   "feuer": true
   },
   {
    "k": 2,
@@ -33,7 +34,8 @@
     "bingley",
     "elizabeth"
    ],
-   "titel": "Darcy verschmäht Elizabeth beim Ball"
+   "titel": "Darcy verschmäht Elizabeth beim Ball",
+   "feuer": true
   },
   {
    "k": 2,
@@ -197,7 +199,8 @@
     "missbingley",
     "darcy"
    ],
-   "titel": "Gespräch über die vollkommene Dame"
+   "titel": "Gespräch über die vollkommene Dame",
+   "feuer": true
   },
   {
    "k": 7,
@@ -208,7 +211,8 @@
     "missbingley",
     "darcy"
    ],
-   "titel": "Caroline und Darcy über Elizabeth"
+   "titel": "Caroline und Darcy über Elizabeth",
+   "feuer": true
   },
   {
    "k": 8,
@@ -232,7 +236,8 @@
     "mrsbennet",
     "bingley"
    ],
-   "titel": "Mrs. Bennet prahlt im Salon"
+   "titel": "Mrs. Bennet prahlt im Salon",
+   "feuer": true
   },
   {
    "k": 8,
@@ -267,7 +272,8 @@
     "elizabeth",
     "darcy"
    ],
-   "titel": "Darcy fragt Elizabeth nach dem Reel"
+   "titel": "Darcy fragt Elizabeth nach dem Reel",
+   "feuer": true
   },
   {
    "k": 9,
@@ -303,7 +309,8 @@
     "bingley",
     "darcy"
    ],
-   "titel": "Caroline missbilligt den Ball"
+   "titel": "Caroline missbilligt den Ball",
+   "feuer": true
   },
   {
    "k": 10,
@@ -315,7 +322,8 @@
     "missbingley",
     "darcy"
    ],
-   "titel": "Elizabeth und Darcy necken sich"
+   "titel": "Elizabeth und Darcy necken sich",
+   "feuer": true
   },
   {
    "k": 12,
@@ -452,7 +460,8 @@
     "elizabeth",
     "charlotte"
    ],
-   "titel": "Elizabeth ärgert sich, Charlotte tröstet"
+   "titel": "Elizabeth ärgert sich, Charlotte tröstet",
+   "feuer": true
   },
   {
    "k": 17,
@@ -463,7 +472,8 @@
     "elizabeth",
     "darcy"
    ],
-   "titel": "Elizabeth neckt Darcy beim Tanz"
+   "titel": "Elizabeth neckt Darcy beim Tanz",
+   "feuer": true
   },
   {
    "k": 17,
@@ -474,7 +484,8 @@
     "darcy",
     "elizabeth"
    ],
-   "titel": "Elizabeth verteidigt Wickham gegen Darcy"
+   "titel": "Elizabeth verteidigt Wickham gegen Darcy",
+   "feuer": true
   },
   {
    "k": 17,
@@ -485,7 +496,8 @@
     "elizabeth",
     "darcy"
    ],
-   "titel": "Elizabeth mustert Darcys Charakter im Ballsaal"
+   "titel": "Elizabeth mustert Darcys Charakter im Ballsaal",
+   "feuer": true
   },
   {
    "k": 17,
@@ -700,7 +712,8 @@
     "charlotte",
     "elizabeth"
    ],
-   "titel": "Mr. Collins preist Lady Catherine"
+   "titel": "Mr. Collins preist Lady Catherine",
+   "feuer": true
   },
   {
    "k": 27,
@@ -844,7 +857,8 @@
     "ladycatherine",
     "collins"
    ],
-   "titel": "Lady Catherine besteht auf Verlängerung"
+   "titel": "Lady Catherine besteht auf Verlängerung",
+   "feuer": true
   },
   {
    "k": 37,
@@ -1343,7 +1357,8 @@
     "mrsbennet",
     "kitty"
    ],
-   "titel": "Mrs. Bennet ruft Lizzy hinaus"
+   "titel": "Mrs. Bennet ruft Lizzy hinaus",
+   "feuer": true
   },
   {
    "k": 54,
@@ -1354,7 +1369,8 @@
     "elizabeth",
     "bingley"
    ],
-   "titel": "Bingley sucht Elizabeths Schwester"
+   "titel": "Bingley sucht Elizabeths Schwester",
+   "feuer": true
   },
   {
    "k": 54,
@@ -1511,7 +1527,8 @@
     "elizabeth",
     "jane"
    ],
-   "titel": "Lizzy gesteht Jane ihre Verlobung"
+   "titel": "Lizzy gesteht Jane ihre Verlobung",
+   "feuer": true
   },
   {
    "k": 58,
@@ -1580,7 +1597,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Holmes erklärt seine Deduktionen"
+   "titel": "Holmes erklärt seine Deduktionen",
+   "feuer": true
   },
   {
    "k": 0,
@@ -1627,7 +1645,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Holmes lacht über seinen Morgen"
+   "titel": "Holmes lacht über seinen Morgen",
+   "feuer": true
   },
   {
    "k": 0,
@@ -1861,7 +1880,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Holmes reicht Watson die Schnupftabakdose"
+   "titel": "Holmes reicht Watson die Schnupftabakdose",
+   "feuer": true
   },
   {
    "k": 2,
@@ -2052,7 +2072,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Ein Klient im Sturm"
+   "titel": "Ein Klient im Sturm",
+   "feuer": true
   },
   {
    "k": 4,
@@ -2063,7 +2084,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Der nasse Besucher am Kaminfeuer"
+   "titel": "Der nasse Besucher am Kaminfeuer",
+   "feuer": true
   },
   {
    "k": 4,
@@ -2106,7 +2128,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Holmes und Watson beraten über den Ku-Klux-Klan"
+   "titel": "Holmes und Watson beraten über den Ku-Klux-Klan",
+   "feuer": true
   },
   {
    "k": 4,
@@ -2183,7 +2206,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Holmes prüft den Brief des Vermissten"
+   "titel": "Holmes prüft den Brief des Vermissten",
+   "feuer": true
   },
   {
    "k": 5,
@@ -2251,7 +2275,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Holmes untersucht den alten Filzhut"
+   "titel": "Holmes untersucht den alten Filzhut",
+   "feuer": true
   },
   {
    "k": 6,
@@ -2273,7 +2298,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Der blaue Karfunkel im Kerzenlicht"
+   "titel": "Der blaue Karfunkel im Kerzenlicht",
+   "feuer": true
   },
   {
    "k": 6,
@@ -2284,7 +2310,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Watson kommt zu Holmes' Besuch"
+   "titel": "Watson kommt zu Holmes' Besuch",
+   "feuer": true
   },
   {
    "k": 6,
@@ -2350,7 +2377,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Holmes, Watson und der nervöse Mr. Ryder"
+   "titel": "Holmes, Watson und der nervöse Mr. Ryder",
+   "feuer": true
   },
   {
    "k": 6,
@@ -2361,7 +2389,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Holmes zeigt den blauen Karfunkel"
+   "titel": "Holmes zeigt den blauen Karfunkel",
+   "feuer": true
   },
   {
    "k": 6,
@@ -2406,7 +2435,8 @@
     "watson",
     "helen"
    ],
-   "titel": "Die verschleierte Dame im Wohnzimmer"
+   "titel": "Die verschleierte Dame im Wohnzimmer",
+   "feuer": true
   },
   {
    "k": 7,
@@ -2429,7 +2459,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Holmes richtet den Schürhaken wieder auf"
+   "titel": "Holmes richtet den Schürhaken wieder auf",
+   "feuer": true
   },
   {
    "k": 7,
@@ -2606,7 +2637,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Das brennende Haus auf dem Hügel"
+   "titel": "Das brennende Haus auf dem Hügel",
+   "feuer": true
   },
   {
    "k": 8,
@@ -2650,7 +2682,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Watson liest Holmes die Zeitungsnotizen vor"
+   "titel": "Watson liest Holmes die Zeitungsnotizen vor",
+   "feuer": true
   },
   {
    "k": 9,
@@ -2672,7 +2705,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Lord St. Simon besucht Holmes in der Baker Street"
+   "titel": "Lord St. Simon besucht Holmes in der Baker Street",
+   "feuer": true
   },
   {
    "k": 9,
@@ -2696,7 +2730,8 @@
     "lestrade",
     "watson"
    ],
-   "titel": "Lestrade, Holmes und das Hochzeitskleid"
+   "titel": "Lestrade, Holmes und das Hochzeitskleid",
+   "feuer": true
   },
   {
    "k": 9,
@@ -2708,7 +2743,8 @@
     "watson",
     "lestrade"
    ],
-   "titel": "Lestrade verlässt verärgert die Baker Street"
+   "titel": "Lestrade verlässt verärgert die Baker Street",
+   "feuer": true
   },
   {
    "k": 9,
@@ -2731,7 +2767,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Holmes greift zur Geige am Kamin"
+   "titel": "Holmes greift zur Geige am Kamin",
+   "feuer": true
   },
   {
    "k": 10,
@@ -2774,7 +2811,8 @@
    "figuren": [
     "holmes"
    ],
-   "titel": "Holmes hört dem verzweifelten Bankier zu"
+   "titel": "Holmes hört dem verzweifelten Bankier zu",
+   "feuer": true
   },
   {
    "k": 10,
@@ -2850,7 +2888,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Holmes zündet die Pfeife an"
+   "titel": "Holmes zündet die Pfeife an",
+   "feuer": true
   },
   {
    "k": 11,
@@ -2861,7 +2900,8 @@
     "holmes",
     "watson"
    ],
-   "titel": "Holmes wirft Watson den Brief zu"
+   "titel": "Holmes wirft Watson den Brief zu",
+   "feuer": true
   },
   {
    "k": 11,
@@ -2908,7 +2948,8 @@
     "watson",
     "violet"
    ],
-   "titel": "Holmes und Watson hören Miss Hunter zu"
+   "titel": "Holmes und Watson hören Miss Hunter zu",
+   "feuer": true
   },
   {
    "k": 11,
